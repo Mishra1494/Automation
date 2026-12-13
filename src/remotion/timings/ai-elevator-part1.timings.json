@@ -1,0 +1,675 @@
+{
+  "id": "ai-elevator-part1",
+  "fps": 30,
+  "durationSeconds": 44.942,
+  "durationInFrames": 1348,
+  "audioFile": "audio/ai-elevator-part1.mp3",
+  "voiceId": "en-IN-PrabhatNeural",
+  "modelId": "edge-tts:+5%",
+  "generatedAt": "2026-12-05T12:01:11.166Z",
+  "mode": "edge-tts",
+  "cues": {
+    "s1_a": {
+      "id": "s1_a",
+      "text": "Is your elevator AI? Many people think so.",
+      "startSec": 0,
+      "endSec": 4.608,
+      "startFrame": 0,
+      "endFrame": 138
+    },
+    "s1_b": {
+      "id": "s1_b",
+      "text": "A basic elevator follows fixed rules. If button five is pressed, go to floor five.",
+      "startSec": 4.608,
+      "endSec": 11.712,
+      "startFrame": 138,
+      "endFrame": 351
+    },
+    "s2_left": {
+      "id": "s2_left",
+      "text": "Automation gives the same output for the same input, every time.",
+      "startSec": 11.712,
+      "endSec": 16.68,
+      "startFrame": 351,
+      "endFrame": 500
+    },
+    "s2_right": {
+      "id": "s2_right",
+      "text": "AI learns from data. Your phone's face unlock gets better as it sees more of your face.",
+      "startSec": 16.68,
+      "endSec": 24.336,
+      "startFrame": 500,
+      "endFrame": 730
+    },
+    "s2_highlight": {
+      "id": "s2_highlight",
+      "text": "Automation: fixed if-then rules. AI: learns from examples.",
+      "startSec": 24.336,
+      "endSec": 30.192,
+      "startFrame": 730,
+      "endFrame": 906
+    },
+    "s3_a": {
+      "id": "s3_a",
+      "text": "Simple test: does it improve with more data? If not, it's automation.",
+      "startSec": 30.192,
+      "endSec": 36.432,
+      "startFrame": 906,
+      "endFrame": 1093
+    },
+    "s3_b": {
+      "id": "s3_b",
+      "text": "Automation follows rules. AI learns from data. Comment one device you think is AI.",
+      "startSec": 36.432,
+      "endSec": 44.52,
+      "startFrame": 1093,
+      "endFrame": 1336
+    }
+  },
+  "cueOrder": [
+    "s1_a",
+    "s1_b",
+    "s2_left",
+    "s2_right",
+    "s2_highlight",
+    "s3_a",
+    "s3_b"
+  ],
+  "words": [
+    {
+      "word": "Is",
+      "startSec": 0.098,
+      "endSec": 0.24,
+      "startFrame": 3,
+      "endFrame": 7
+    },
+    {
+      "word": "your",
+      "startSec": 0.24,
+      "endSec": 0.49,
+      "startFrame": 7,
+      "endFrame": 15
+    },
+    {
+      "word": "elevator",
+      "startSec": 0.574,
+      "endSec": 1.074,
+      "startFrame": 17,
+      "endFrame": 32
+    },
+    {
+      "word": "AI?",
+      "startSec": 1.157,
+      "endSec": 1.562,
+      "startFrame": 35,
+      "endFrame": 47
+    },
+    {
+      "word": "Many",
+      "startSec": 2.381,
+      "endSec": 2.714,
+      "startFrame": 71,
+      "endFrame": 81
+    },
+    {
+      "word": "people",
+      "startSec": 2.726,
+      "endSec": 3.131,
+      "startFrame": 82,
+      "endFrame": 94
+    },
+    {
+      "word": "think",
+      "startSec": 3.167,
+      "endSec": 3.429,
+      "startFrame": 95,
+      "endFrame": 103
+    },
+    {
+      "word": "so.",
+      "startSec": 3.429,
+      "endSec": 3.738,
+      "startFrame": 103,
+      "endFrame": 112
+    },
+    {
+      "word": "A",
+      "startSec": 4.706,
+      "endSec": 4.753,
+      "startFrame": 141,
+      "endFrame": 143
+    },
+    {
+      "word": "basic",
+      "startSec": 4.765,
+      "endSec": 5.182,
+      "startFrame": 143,
+      "endFrame": 155
+    },
+    {
+      "word": "elevator",
+      "startSec": 5.253,
+      "endSec": 5.789,
+      "startFrame": 158,
+      "endFrame": 174
+    },
+    {
+      "word": "follows",
+      "startSec": 5.789,
+      "endSec": 6.337,
+      "startFrame": 174,
+      "endFrame": 190
+    },
+    {
+      "word": "fixed",
+      "startSec": 6.348,
+      "endSec": 6.658,
+      "startFrame": 190,
+      "endFrame": 200
+    },
+    {
+      "word": "rules.",
+      "startSec": 6.718,
+      "endSec": 7.182,
+      "startFrame": 202,
+      "endFrame": 215
+    },
+    {
+      "word": "If",
+      "startSec": 8.001,
+      "endSec": 8.168,
+      "startFrame": 240,
+      "endFrame": 245
+    },
+    {
+      "word": "button",
+      "startSec": 8.203,
+      "endSec": 8.572,
+      "startFrame": 246,
+      "endFrame": 257
+    },
+    {
+      "word": "five",
+      "startSec": 8.572,
+      "endSec": 8.941,
+      "startFrame": 257,
+      "endFrame": 268
+    },
+    {
+      "word": "is",
+      "startSec": 9.013,
+      "endSec": 9.203,
+      "startFrame": 270,
+      "endFrame": 276
+    },
+    {
+      "word": "pressed,",
+      "startSec": 9.215,
+      "endSec": 9.62,
+      "startFrame": 276,
+      "endFrame": 289
+    },
+    {
+      "word": "go",
+      "startSec": 9.787,
+      "endSec": 10.013,
+      "startFrame": 294,
+      "endFrame": 300
+    },
+    {
+      "word": "to",
+      "startSec": 10.013,
+      "endSec": 10.132,
+      "startFrame": 300,
+      "endFrame": 304
+    },
+    {
+      "word": "floor",
+      "startSec": 10.156,
+      "endSec": 10.489,
+      "startFrame": 305,
+      "endFrame": 315
+    },
+    {
+      "word": "five.",
+      "startSec": 10.489,
+      "endSec": 10.882,
+      "startFrame": 315,
+      "endFrame": 326
+    },
+    {
+      "word": "Automation",
+      "startSec": 11.81,
+      "endSec": 12.441,
+      "startFrame": 354,
+      "endFrame": 373
+    },
+    {
+      "word": "gives",
+      "startSec": 12.452,
+      "endSec": 12.738,
+      "startFrame": 374,
+      "endFrame": 382
+    },
+    {
+      "word": "the",
+      "startSec": 12.738,
+      "endSec": 12.869,
+      "startFrame": 382,
+      "endFrame": 386
+    },
+    {
+      "word": "same",
+      "startSec": 12.869,
+      "endSec": 13.226,
+      "startFrame": 386,
+      "endFrame": 397
+    },
+    {
+      "word": "output",
+      "startSec": 13.226,
+      "endSec": 13.691,
+      "startFrame": 397,
+      "endFrame": 411
+    },
+    {
+      "word": "for",
+      "startSec": 13.691,
+      "endSec": 13.941,
+      "startFrame": 411,
+      "endFrame": 418
+    },
+    {
+      "word": "the",
+      "startSec": 13.941,
+      "endSec": 14.06,
+      "startFrame": 418,
+      "endFrame": 422
+    },
+    {
+      "word": "same",
+      "startSec": 14.06,
+      "endSec": 14.429,
+      "startFrame": 422,
+      "endFrame": 433
+    },
+    {
+      "word": "input,",
+      "startSec": 14.488,
+      "endSec": 14.941,
+      "startFrame": 435,
+      "endFrame": 448
+    },
+    {
+      "word": "every",
+      "startSec": 15.095,
+      "endSec": 15.405,
+      "startFrame": 453,
+      "endFrame": 462
+    },
+    {
+      "word": "time.",
+      "startSec": 15.429,
+      "endSec": 15.833,
+      "startFrame": 463,
+      "endFrame": 475
+    },
+    {
+      "word": "AI",
+      "startSec": 16.778,
+      "endSec": 17.063,
+      "startFrame": 503,
+      "endFrame": 512
+    },
+    {
+      "word": "learns",
+      "startSec": 17.075,
+      "endSec": 17.516,
+      "startFrame": 512,
+      "endFrame": 525
+    },
+    {
+      "word": "from",
+      "startSec": 17.516,
+      "endSec": 17.825,
+      "startFrame": 525,
+      "endFrame": 535
+    },
+    {
+      "word": "data.",
+      "startSec": 17.825,
+      "endSec": 18.242,
+      "startFrame": 535,
+      "endFrame": 547
+    },
+    {
+      "word": "Your",
+      "startSec": 19.061,
+      "endSec": 19.311,
+      "startFrame": 572,
+      "endFrame": 579
+    },
+    {
+      "word": "phone's",
+      "startSec": 19.323,
+      "endSec": 19.787,
+      "startFrame": 580,
+      "endFrame": 594
+    },
+    {
+      "word": "face",
+      "startSec": 19.799,
+      "endSec": 20.144,
+      "startFrame": 594,
+      "endFrame": 604
+    },
+    {
+      "word": "unlock",
+      "startSec": 20.204,
+      "endSec": 20.656,
+      "startFrame": 606,
+      "endFrame": 620
+    },
+    {
+      "word": "gets",
+      "startSec": 20.668,
+      "endSec": 21.013,
+      "startFrame": 620,
+      "endFrame": 630
+    },
+    {
+      "word": "better",
+      "startSec": 21.037,
+      "endSec": 21.418,
+      "startFrame": 631,
+      "endFrame": 643
+    },
+    {
+      "word": "as",
+      "startSec": 21.525,
+      "endSec": 21.763,
+      "startFrame": 646,
+      "endFrame": 653
+    },
+    {
+      "word": "it",
+      "startSec": 21.763,
+      "endSec": 21.882,
+      "startFrame": 653,
+      "endFrame": 656
+    },
+    {
+      "word": "sees",
+      "startSec": 21.882,
+      "endSec": 22.263,
+      "startFrame": 656,
+      "endFrame": 668
+    },
+    {
+      "word": "more",
+      "startSec": 22.263,
+      "endSec": 22.585,
+      "startFrame": 668,
+      "endFrame": 678
+    },
+    {
+      "word": "of",
+      "startSec": 22.644,
+      "endSec": 22.811,
+      "startFrame": 679,
+      "endFrame": 684
+    },
+    {
+      "word": "your",
+      "startSec": 22.811,
+      "endSec": 23.037,
+      "startFrame": 684,
+      "endFrame": 691
+    },
+    {
+      "word": "face.",
+      "startSec": 23.037,
+      "endSec": 23.501,
+      "startFrame": 691,
+      "endFrame": 705
+    },
+    {
+      "word": "Automation:",
+      "startSec": 24.434,
+      "endSec": 25.076,
+      "startFrame": 733,
+      "endFrame": 752
+    },
+    {
+      "word": "fixed",
+      "startSec": 25.231,
+      "endSec": 25.588,
+      "startFrame": 757,
+      "endFrame": 768
+    },
+    {
+      "word": "if-then",
+      "startSec": 25.672,
+      "endSec": 26.076,
+      "startFrame": 770,
+      "endFrame": 782
+    },
+    {
+      "word": "rules.",
+      "startSec": 26.076,
+      "endSec": 26.565,
+      "startFrame": 782,
+      "endFrame": 797
+    },
+    {
+      "word": "AI:",
+      "startSec": 27.372,
+      "endSec": 27.717,
+      "startFrame": 821,
+      "endFrame": 832
+    },
+    {
+      "word": "learns",
+      "startSec": 27.824,
+      "endSec": 28.336,
+      "startFrame": 835,
+      "endFrame": 850
+    },
+    {
+      "word": "from",
+      "startSec": 28.336,
+      "endSec": 28.634,
+      "startFrame": 850,
+      "endFrame": 859
+    },
+    {
+      "word": "examples.",
+      "startSec": 28.669,
+      "endSec": 29.372,
+      "startFrame": 860,
+      "endFrame": 881
+    },
+    {
+      "word": "Simple",
+      "startSec": 30.29,
+      "endSec": 30.73,
+      "startFrame": 909,
+      "endFrame": 922
+    },
+    {
+      "word": "test:",
+      "startSec": 30.73,
+      "endSec": 31.028,
+      "startFrame": 922,
+      "endFrame": 931
+    },
+    {
+      "word": "does",
+      "startSec": 31.159,
+      "endSec": 31.444,
+      "startFrame": 935,
+      "endFrame": 943
+    },
+    {
+      "word": "it",
+      "startSec": 31.444,
+      "endSec": 31.563,
+      "startFrame": 943,
+      "endFrame": 947
+    },
+    {
+      "word": "improve",
+      "startSec": 31.623,
+      "endSec": 32.087,
+      "startFrame": 949,
+      "endFrame": 963
+    },
+    {
+      "word": "with",
+      "startSec": 32.147,
+      "endSec": 32.385,
+      "startFrame": 964,
+      "endFrame": 972
+    },
+    {
+      "word": "more",
+      "startSec": 32.409,
+      "endSec": 32.706,
+      "startFrame": 972,
+      "endFrame": 981
+    },
+    {
+      "word": "data?",
+      "startSec": 32.706,
+      "endSec": 33.147,
+      "startFrame": 981,
+      "endFrame": 994
+    },
+    {
+      "word": "If",
+      "startSec": 33.954,
+      "endSec": 34.132,
+      "startFrame": 1019,
+      "endFrame": 1024
+    },
+    {
+      "word": "not,",
+      "startSec": 34.132,
+      "endSec": 34.49,
+      "startFrame": 1024,
+      "endFrame": 1035
+    },
+    {
+      "word": "it's",
+      "startSec": 34.632,
+      "endSec": 34.859,
+      "startFrame": 1039,
+      "endFrame": 1046
+    },
+    {
+      "word": "automation.",
+      "startSec": 34.918,
+      "endSec": 35.573,
+      "startFrame": 1048,
+      "endFrame": 1067
+    },
+    {
+      "word": "Automation",
+      "startSec": 36.53,
+      "endSec": 37.149,
+      "startFrame": 1096,
+      "endFrame": 1114
+    },
+    {
+      "word": "follows",
+      "startSec": 37.149,
+      "endSec": 37.649,
+      "startFrame": 1114,
+      "endFrame": 1129
+    },
+    {
+      "word": "rules.",
+      "startSec": 37.649,
+      "endSec": 38.125,
+      "startFrame": 1129,
+      "endFrame": 1144
+    },
+    {
+      "word": "AI",
+      "startSec": 38.944,
+      "endSec": 39.23,
+      "startFrame": 1168,
+      "endFrame": 1177
+    },
+    {
+      "word": "learns",
+      "startSec": 39.242,
+      "endSec": 39.682,
+      "startFrame": 1177,
+      "endFrame": 1190
+    },
+    {
+      "word": "from",
+      "startSec": 39.682,
+      "endSec": 39.992,
+      "startFrame": 1190,
+      "endFrame": 1200
+    },
+    {
+      "word": "data.",
+      "startSec": 39.992,
+      "endSec": 40.408,
+      "startFrame": 1200,
+      "endFrame": 1212
+    },
+    {
+      "word": "Comment",
+      "startSec": 41.23,
+      "endSec": 41.611,
+      "startFrame": 1237,
+      "endFrame": 1248
+    },
+    {
+      "word": "one",
+      "startSec": 41.634,
+      "endSec": 41.956,
+      "startFrame": 1249,
+      "endFrame": 1259
+    },
+    {
+      "word": "device",
+      "startSec": 41.956,
+      "endSec": 42.456,
+      "startFrame": 1259,
+      "endFrame": 1274
+    },
+    {
+      "word": "you",
+      "startSec": 42.456,
+      "endSec": 42.622,
+      "startFrame": 1274,
+      "endFrame": 1279
+    },
+    {
+      "word": "think",
+      "startSec": 42.622,
+      "endSec": 42.968,
+      "startFrame": 1279,
+      "endFrame": 1289
+    },
+    {
+      "word": "is",
+      "startSec": 43.039,
+      "endSec": 43.23,
+      "startFrame": 1291,
+      "endFrame": 1297
+    },
+    {
+      "word": "AI.",
+      "startSec": 43.301,
+      "endSec": 43.694,
+      "startFrame": 1299,
+      "endFrame": 1311
+    }
+  ]
+}

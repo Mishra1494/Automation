@@ -1,0 +1,14 @@
+[[cue:s1_hook]] Ask an AI about your company's refund policy, and it answers confidently. But it has never read that policy. So how does it know?
+[[cue:s2_intro]] There are two ways to make an AI work with your data.
+[[cue:s2_finetune]] Fine-tuning changes the model itself.
+[[cue:s2_rag]] RAG gives it the right documents at the moment it answers.
+[[cue:s3_acronym]] RAG stands for Retrieval-Augmented Generation.
+[[cue:s3_retrieve]] Retrieve the relevant information.
+[[cue:s3_augment]] Augment the prompt with it.
+[[cue:s3_generate]] Generate the answer.
+[[cue:s4_split]] First, long documents are split into small chunks.
+[[cue:s4_search]] Each chunk is searched on its own, so a question can reach just the part it needs.
+[[cue:s5_policy]] Say a policy document says returns take 7 days, refunds go to the original payment method, and delivery takes 3 to 5 days.
+[[cue:s5_pull]] A question about refunds pulls only the refund chunk.
+[[cue:s6_answer]] The model answers from that chunk, not from memory.
+[[cue:s6_update]] Update the policy document, and the answer changes. No retraining needed. That is why RAG is so practical.

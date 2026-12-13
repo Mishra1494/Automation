@@ -1,0 +1,14 @@
+[[cue:s1_question]] How does Google Photos recognise your face,
+[[cue:s2_challenge]] even when you're older, wearing glasses, or photographed from a completely different angle?
+[[cue:s3_obvious]] You might think it simply compares your eyes, nose, and mouth with another photo.
+[[cue:s4_appearance]] But think about it. Change the lighting, turn your face sideways, wear glasses, or grow a beard,
+[[cue:s5_failure]] and the same face can look completely different. Comparing pictures directly wouldn't be reliable.
+[[cue:s6_ml]] This is where machine learning comes in.
+[[cue:s7_embedding]] A face recognition model converts a face into a numerical representation.
+[[cue:s8_intro]] In computer vision, this is commonly called a face embedding.
+[[cue:s8_space]] Think of it like giving every face a position in a huge mathematical space. Faces that belong to the same person should have similar representations, even if the photos look different.
+[[cue:s9_gphotos]] Google Photos uses numerical face models to estimate which faces are likely to belong to the same person, then groups those photos together.
+[[cue:s10_clues]] And here's something even more interesting: Google says it can sometimes use clues like photos taken close together in time or the same clothing to group pictures,
+[[cue:s10_hidden]] even when someone's face isn't visible.
+[[cue:s11_takeaway]] So Google Photos isn't searching for an identical picture of your face. It's estimating whether two different pictures represent the same person.
+[[cue:s12_closing]] That's machine learning working behind a feature you probably use every day.

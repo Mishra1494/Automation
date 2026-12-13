@@ -1,0 +1,1243 @@
+{
+  "id": "cursor-vs-windsurf-reel",
+  "fps": 30,
+  "durationSeconds": 71.87,
+  "durationInFrames": 2156,
+  "audioFile": "audio/cursor-vs-windsurf-reel.mp3",
+  "voiceId": "hi-IN-MadhurNeural",
+  "modelId": "edge-tts:+10%",
+  "generatedAt": "2026-12-05T11:34:24.056Z",
+  "mode": "edge-tts",
+  "cues": {
+    "hook_split": {
+      "id": "hook_split",
+      "text": "Abhi bhi VS Code pe manually code likh rahe ho?",
+      "startSec": 0,
+      "endSec": 3.816,
+      "startFrame": 0,
+      "endFrame": 114
+    },
+    "hook_battle": {
+      "id": "hook_battle",
+      "text": "Cursor aur Windsurf ne coding ka game poora badal diya hai—par dono mein se kaunsa best hai?",
+      "startSec": 3.816,
+      "endSec": 10.584,
+      "startFrame": 114,
+      "endFrame": 318
+    },
+    "r1_title": {
+      "id": "r1_title",
+      "text": "Pehla difference: Speed aur Autocomplete.",
+      "startSec": 10.584,
+      "endSec": 14.04,
+      "startFrame": 318,
+      "endFrame": 421
+    },
+    "r1_cursor": {
+      "id": "r1_cursor",
+      "text": "Cursor ka Tab prediction next-level hai—ye aapka agla poora edit aur cursor jump pehle hi predict kar leta hai.",
+      "startSec": 14.04,
+      "endSec": 22.176,
+      "startFrame": 421,
+      "endFrame": 665
+    },
+    "r1_windsurf": {
+      "id": "r1_windsurf",
+      "text": "Windsurf fast hai, par multi-line jump prediction mein Cursor abhi bhi king hai.",
+      "startSec": 22.176,
+      "endSec": 28.224,
+      "startFrame": 665,
+      "endFrame": 847
+    },
+    "r2_title": {
+      "id": "r2_title",
+      "text": "Doosra difference: Large Codebase understanding.",
+      "startSec": 28.224,
+      "endSec": 31.968,
+      "startFrame": 847,
+      "endFrame": 959
+    },
+    "r2_windsurf": {
+      "id": "r2_windsurf",
+      "text": "Yahan Windsurf ka Cascade agent baazi maar leta hai—ye bina manual file tagging ke poore project ka context khud samajh kar multi-file changes run karta hai.",
+      "startSec": 31.968,
+      "endSec": 42.984,
+      "startFrame": 959,
+      "endFrame": 1290
+    },
+    "r3_price": {
+      "id": "r3_price",
+      "text": "Teesri cheez: Pricing. Windsurf fifteen dollars per month se start hota hai, jabki Cursor twenty dollars ka hai.",
+      "startSec": 42.984,
+      "endSec": 52.2,
+      "startFrame": 1290,
+      "endFrame": 1566
+    },
+    "r3_verdict": {
+      "id": "r3_verdict",
+      "text": "Simple rule: Fast daily coding ke liye Cursor lo, aur bade full-stack projects ke liye Windsurf!",
+      "startSec": 52.2,
+      "endSec": 58.776,
+      "startFrame": 1566,
+      "endFrame": 1763
+    },
+    "cta_pdf": {
+      "id": "cta_pdf",
+      "text": "Aur seekhna hai ki in dono ko pro level pe kaise use karein?",
+      "startSec": 58.776,
+      "endSec": 63.24,
+      "startFrame": 1763,
+      "endFrame": 1897
+    },
+    "cta_comment": {
+      "id": "cta_comment",
+      "text": "Neeche comment karo \"PDF\", aur main aapko complete setup aur prompts guide DM kar dunga—aur follow zaroor kar lena!",
+      "startSec": 63.24,
+      "endSec": 71.448,
+      "startFrame": 1897,
+      "endFrame": 2143
+    }
+  },
+  "cueOrder": [
+    "hook_split",
+    "hook_battle",
+    "r1_title",
+    "r1_cursor",
+    "r1_windsurf",
+    "r2_title",
+    "r2_windsurf",
+    "r3_price",
+    "r3_verdict",
+    "cta_pdf",
+    "cta_comment"
+  ],
+  "words": [
+    {
+      "word": "Abhi",
+      "startSec": 0.095,
+      "endSec": 0.391,
+      "startFrame": 3,
+      "endFrame": 12
+    },
+    {
+      "word": "bhi",
+      "startSec": 0.402,
+      "endSec": 0.618,
+      "startFrame": 12,
+      "endFrame": 19
+    },
+    {
+      "word": "VS",
+      "startSec": 0.618,
+      "endSec": 1.005,
+      "startFrame": 19,
+      "endFrame": 30
+    },
+    {
+      "word": "Code",
+      "startSec": 1.005,
+      "endSec": 1.22,
+      "startFrame": 30,
+      "endFrame": 37
+    },
+    {
+      "word": "pe",
+      "startSec": 1.22,
+      "endSec": 1.391,
+      "startFrame": 37,
+      "endFrame": 42
+    },
+    {
+      "word": "manually",
+      "startSec": 1.391,
+      "endSec": 1.914,
+      "startFrame": 42,
+      "endFrame": 57
+    },
+    {
+      "word": "code",
+      "startSec": 1.914,
+      "endSec": 2.164,
+      "startFrame": 57,
+      "endFrame": 65
+    },
+    {
+      "word": "likh",
+      "startSec": 2.164,
+      "endSec": 2.323,
+      "startFrame": 65,
+      "endFrame": 70
+    },
+    {
+      "word": "rahe",
+      "startSec": 2.323,
+      "endSec": 2.641,
+      "startFrame": 70,
+      "endFrame": 79
+    },
+    {
+      "word": "ho?",
+      "startSec": 2.641,
+      "endSec": 2.891,
+      "startFrame": 79,
+      "endFrame": 87
+    },
+    {
+      "word": "Cursor",
+      "startSec": 3.911,
+      "endSec": 4.343,
+      "startFrame": 117,
+      "endFrame": 130
+    },
+    {
+      "word": "aur",
+      "startSec": 4.377,
+      "endSec": 4.571,
+      "startFrame": 131,
+      "endFrame": 137
+    },
+    {
+      "word": "Windsurf",
+      "startSec": 4.593,
+      "endSec": 5.184,
+      "startFrame": 138,
+      "endFrame": 156
+    },
+    {
+      "word": "ne",
+      "startSec": 5.184,
+      "endSec": 5.343,
+      "startFrame": 156,
+      "endFrame": 160
+    },
+    {
+      "word": "coding",
+      "startSec": 5.343,
+      "endSec": 5.718,
+      "startFrame": 160,
+      "endFrame": 172
+    },
+    {
+      "word": "ka",
+      "startSec": 5.718,
+      "endSec": 5.889,
+      "startFrame": 172,
+      "endFrame": 177
+    },
+    {
+      "word": "game",
+      "startSec": 5.889,
+      "endSec": 6.15,
+      "startFrame": 177,
+      "endFrame": 185
+    },
+    {
+      "word": "poora",
+      "startSec": 6.15,
+      "endSec": 6.468,
+      "startFrame": 185,
+      "endFrame": 194
+    },
+    {
+      "word": "badal",
+      "startSec": 6.468,
+      "endSec": 6.786,
+      "startFrame": 194,
+      "endFrame": 204
+    },
+    {
+      "word": "diya",
+      "startSec": 6.786,
+      "endSec": 7.071,
+      "startFrame": 204,
+      "endFrame": 212
+    },
+    {
+      "word": "hai—par",
+      "startSec": 7.071,
+      "endSec": 7.321,
+      "startFrame": 212,
+      "endFrame": 220
+    },
+    {
+      "word": "dono",
+      "startSec": 7.434,
+      "endSec": 7.627,
+      "startFrame": 223,
+      "endFrame": 229
+    },
+    {
+      "word": "mein",
+      "startSec": 7.627,
+      "endSec": 7.98,
+      "startFrame": 229,
+      "endFrame": 239
+    },
+    {
+      "word": "se",
+      "startSec": 7.98,
+      "endSec": 8.116,
+      "startFrame": 239,
+      "endFrame": 243
+    },
+    {
+      "word": "kaunsa",
+      "startSec": 8.116,
+      "endSec": 8.286,
+      "startFrame": 243,
+      "endFrame": 249
+    },
+    {
+      "word": "best",
+      "startSec": 8.286,
+      "endSec": 8.73,
+      "startFrame": 249,
+      "endFrame": 262
+    },
+    {
+      "word": "hai?",
+      "startSec": 8.73,
+      "endSec": 9.343,
+      "startFrame": 262,
+      "endFrame": 280
+    },
+    {
+      "word": "Pehla",
+      "startSec": 10.679,
+      "endSec": 11.009,
+      "startFrame": 320,
+      "endFrame": 330
+    },
+    {
+      "word": "difference:",
+      "startSec": 11.009,
+      "endSec": 11.566,
+      "startFrame": 330,
+      "endFrame": 347
+    },
+    {
+      "word": "Speed",
+      "startSec": 11.634,
+      "endSec": 12.032,
+      "startFrame": 349,
+      "endFrame": 361
+    },
+    {
+      "word": "aur",
+      "startSec": 12.066,
+      "endSec": 12.236,
+      "startFrame": 362,
+      "endFrame": 367
+    },
+    {
+      "word": "Autocomplete.",
+      "startSec": 12.327,
+      "endSec": 13.157,
+      "startFrame": 370,
+      "endFrame": 395
+    },
+    {
+      "word": "Cursor",
+      "startSec": 14.135,
+      "endSec": 14.545,
+      "startFrame": 424,
+      "endFrame": 436
+    },
+    {
+      "word": "ka",
+      "startSec": 14.545,
+      "endSec": 14.715,
+      "startFrame": 436,
+      "endFrame": 441
+    },
+    {
+      "word": "Tab",
+      "startSec": 14.715,
+      "endSec": 14.999,
+      "startFrame": 441,
+      "endFrame": 450
+    },
+    {
+      "word": "prediction",
+      "startSec": 15.01,
+      "endSec": 15.499,
+      "startFrame": 450,
+      "endFrame": 465
+    },
+    {
+      "word": "next-level",
+      "startSec": 15.499,
+      "endSec": 16.17,
+      "startFrame": 465,
+      "endFrame": 485
+    },
+    {
+      "word": "hai—ye",
+      "startSec": 16.17,
+      "endSec": 16.431,
+      "startFrame": 485,
+      "endFrame": 493
+    },
+    {
+      "word": "aapka",
+      "startSec": 16.658,
+      "endSec": 16.829,
+      "startFrame": 500,
+      "endFrame": 505
+    },
+    {
+      "word": "agla",
+      "startSec": 16.931,
+      "endSec": 17.317,
+      "startFrame": 508,
+      "endFrame": 520
+    },
+    {
+      "word": "poora",
+      "startSec": 17.385,
+      "endSec": 17.692,
+      "startFrame": 522,
+      "endFrame": 531
+    },
+    {
+      "word": "edit",
+      "startSec": 17.692,
+      "endSec": 18.022,
+      "startFrame": 531,
+      "endFrame": 541
+    },
+    {
+      "word": "aur",
+      "startSec": 18.101,
+      "endSec": 18.363,
+      "startFrame": 543,
+      "endFrame": 551
+    },
+    {
+      "word": "cursor",
+      "startSec": 18.408,
+      "endSec": 18.59,
+      "startFrame": 552,
+      "endFrame": 558
+    },
+    {
+      "word": "jump",
+      "startSec": 18.59,
+      "endSec": 19.01,
+      "startFrame": 558,
+      "endFrame": 570
+    },
+    {
+      "word": "pehle",
+      "startSec": 19.01,
+      "endSec": 19.295,
+      "startFrame": 570,
+      "endFrame": 579
+    },
+    {
+      "word": "hi",
+      "startSec": 19.306,
+      "endSec": 19.658,
+      "startFrame": 579,
+      "endFrame": 590
+    },
+    {
+      "word": "predict",
+      "startSec": 19.692,
+      "endSec": 19.817,
+      "startFrame": 591,
+      "endFrame": 595
+    },
+    {
+      "word": "kar",
+      "startSec": 19.817,
+      "endSec": 20.17,
+      "startFrame": 595,
+      "endFrame": 605
+    },
+    {
+      "word": "leta",
+      "startSec": 20.192,
+      "endSec": 20.34,
+      "startFrame": 606,
+      "endFrame": 610
+    },
+    {
+      "word": "hai.",
+      "startSec": 20.351,
+      "endSec": 20.976,
+      "startFrame": 611,
+      "endFrame": 629
+    },
+    {
+      "word": "Windsurf",
+      "startSec": 22.271,
+      "endSec": 22.817,
+      "startFrame": 668,
+      "endFrame": 685
+    },
+    {
+      "word": "fast",
+      "startSec": 22.817,
+      "endSec": 23.181,
+      "startFrame": 685,
+      "endFrame": 695
+    },
+    {
+      "word": "hai,",
+      "startSec": 23.181,
+      "endSec": 23.442,
+      "startFrame": 695,
+      "endFrame": 703
+    },
+    {
+      "word": "par",
+      "startSec": 23.612,
+      "endSec": 23.794,
+      "startFrame": 708,
+      "endFrame": 714
+    },
+    {
+      "word": "multi-line",
+      "startSec": 23.817,
+      "endSec": 24.487,
+      "startFrame": 715,
+      "endFrame": 735
+    },
+    {
+      "word": "jump",
+      "startSec": 24.487,
+      "endSec": 24.771,
+      "startFrame": 735,
+      "endFrame": 743
+    },
+    {
+      "word": "prediction",
+      "startSec": 24.783,
+      "endSec": 25.271,
+      "startFrame": 743,
+      "endFrame": 758
+    },
+    {
+      "word": "mein",
+      "startSec": 25.271,
+      "endSec": 25.431,
+      "startFrame": 758,
+      "endFrame": 763
+    },
+    {
+      "word": "Cursor",
+      "startSec": 25.431,
+      "endSec": 25.896,
+      "startFrame": 763,
+      "endFrame": 777
+    },
+    {
+      "word": "abhi",
+      "startSec": 25.965,
+      "endSec": 26.226,
+      "startFrame": 779,
+      "endFrame": 787
+    },
+    {
+      "word": "bhi",
+      "startSec": 26.249,
+      "endSec": 26.396,
+      "startFrame": 787,
+      "endFrame": 792
+    },
+    {
+      "word": "king",
+      "startSec": 26.419,
+      "endSec": 26.692,
+      "startFrame": 793,
+      "endFrame": 801
+    },
+    {
+      "word": "hai.",
+      "startSec": 26.692,
+      "endSec": 27.01,
+      "startFrame": 801,
+      "endFrame": 810
+    },
+    {
+      "word": "Doosra",
+      "startSec": 28.319,
+      "endSec": 28.763,
+      "startFrame": 850,
+      "endFrame": 863
+    },
+    {
+      "word": "difference:",
+      "startSec": 28.763,
+      "endSec": 29.331,
+      "startFrame": 863,
+      "endFrame": 880
+    },
+    {
+      "word": "Large",
+      "startSec": 29.365,
+      "endSec": 29.763,
+      "startFrame": 881,
+      "endFrame": 893
+    },
+    {
+      "word": "Codebase",
+      "startSec": 29.763,
+      "endSec": 30.274,
+      "startFrame": 893,
+      "endFrame": 908
+    },
+    {
+      "word": "understanding.",
+      "startSec": 30.297,
+      "endSec": 31.047,
+      "startFrame": 909,
+      "endFrame": 931
+    },
+    {
+      "word": "Yahan",
+      "startSec": 32.063,
+      "endSec": 32.393,
+      "startFrame": 962,
+      "endFrame": 972
+    },
+    {
+      "word": "Windsurf",
+      "startSec": 32.393,
+      "endSec": 32.984,
+      "startFrame": 972,
+      "endFrame": 990
+    },
+    {
+      "word": "ka",
+      "startSec": 32.995,
+      "endSec": 33.109,
+      "startFrame": 990,
+      "endFrame": 993
+    },
+    {
+      "word": "Cascade",
+      "startSec": 33.143,
+      "endSec": 33.688,
+      "startFrame": 994,
+      "endFrame": 1011
+    },
+    {
+      "word": "agent",
+      "startSec": 33.768,
+      "endSec": 34.098,
+      "startFrame": 1013,
+      "endFrame": 1023
+    },
+    {
+      "word": "baazi",
+      "startSec": 34.098,
+      "endSec": 34.484,
+      "startFrame": 1023,
+      "endFrame": 1035
+    },
+    {
+      "word": "maar",
+      "startSec": 34.484,
+      "endSec": 34.734,
+      "startFrame": 1035,
+      "endFrame": 1042
+    },
+    {
+      "word": "leta",
+      "startSec": 34.734,
+      "endSec": 35.086,
+      "startFrame": 1042,
+      "endFrame": 1053
+    },
+    {
+      "word": "hai—ye",
+      "startSec": 35.086,
+      "endSec": 35.348,
+      "startFrame": 1053,
+      "endFrame": 1060
+    },
+    {
+      "word": "bina",
+      "startSec": 35.7,
+      "endSec": 35.87,
+      "startFrame": 1071,
+      "endFrame": 1076
+    },
+    {
+      "word": "manual",
+      "startSec": 35.87,
+      "endSec": 36.177,
+      "startFrame": 1076,
+      "endFrame": 1085
+    },
+    {
+      "word": "file",
+      "startSec": 36.177,
+      "endSec": 36.62,
+      "startFrame": 1085,
+      "endFrame": 1099
+    },
+    {
+      "word": "tagging",
+      "startSec": 36.62,
+      "endSec": 36.961,
+      "startFrame": 1099,
+      "endFrame": 1109
+    },
+    {
+      "word": "ke",
+      "startSec": 36.961,
+      "endSec": 37.268,
+      "startFrame": 1109,
+      "endFrame": 1118
+    },
+    {
+      "word": "poore",
+      "startSec": 37.279,
+      "endSec": 37.461,
+      "startFrame": 1118,
+      "endFrame": 1124
+    },
+    {
+      "word": "project",
+      "startSec": 37.461,
+      "endSec": 37.791,
+      "startFrame": 1124,
+      "endFrame": 1134
+    },
+    {
+      "word": "ka",
+      "startSec": 37.813,
+      "endSec": 38.223,
+      "startFrame": 1134,
+      "endFrame": 1147
+    },
+    {
+      "word": "context",
+      "startSec": 38.268,
+      "endSec": 38.382,
+      "startFrame": 1148,
+      "endFrame": 1151
+    },
+    {
+      "word": "khud",
+      "startSec": 38.382,
+      "endSec": 38.973,
+      "startFrame": 1151,
+      "endFrame": 1169
+    },
+    {
+      "word": "samajh",
+      "startSec": 39.018,
+      "endSec": 39.257,
+      "startFrame": 1171,
+      "endFrame": 1178
+    },
+    {
+      "word": "kar",
+      "startSec": 39.257,
+      "endSec": 39.791,
+      "startFrame": 1178,
+      "endFrame": 1194
+    },
+    {
+      "word": "multi-file",
+      "startSec": 39.802,
+      "endSec": 40.45,
+      "startFrame": 1194,
+      "endFrame": 1213
+    },
+    {
+      "word": "changes",
+      "startSec": 40.495,
+      "endSec": 40.938,
+      "startFrame": 1215,
+      "endFrame": 1228
+    },
+    {
+      "word": "run",
+      "startSec": 40.938,
+      "endSec": 41.086,
+      "startFrame": 1228,
+      "endFrame": 1233
+    },
+    {
+      "word": "karta",
+      "startSec": 41.132,
+      "endSec": 41.507,
+      "startFrame": 1234,
+      "endFrame": 1245
+    },
+    {
+      "word": "hai.",
+      "startSec": 41.507,
+      "endSec": 41.791,
+      "startFrame": 1245,
+      "endFrame": 1254
+    },
+    {
+      "word": "Teesri",
+      "startSec": 43.079,
+      "endSec": 43.454,
+      "startFrame": 1292,
+      "endFrame": 1304
+    },
+    {
+      "word": "cheez:",
+      "startSec": 43.5,
+      "endSec": 43.864,
+      "startFrame": 1305,
+      "endFrame": 1316
+    },
+    {
+      "word": "Pricing.",
+      "startSec": 43.898,
+      "endSec": 44.443,
+      "startFrame": 1317,
+      "endFrame": 1333
+    },
+    {
+      "word": "Windsurf",
+      "startSec": 45.348,
+      "endSec": 45.904,
+      "startFrame": 1360,
+      "endFrame": 1377
+    },
+    {
+      "word": "fifteen",
+      "startSec": 45.904,
+      "endSec": 46.404,
+      "startFrame": 1377,
+      "endFrame": 1392
+    },
+    {
+      "word": "dollars",
+      "startSec": 46.427,
+      "endSec": 46.859,
+      "startFrame": 1393,
+      "endFrame": 1406
+    },
+    {
+      "word": "per",
+      "startSec": 46.859,
+      "endSec": 47.064,
+      "startFrame": 1406,
+      "endFrame": 1412
+    },
+    {
+      "word": "month",
+      "startSec": 47.064,
+      "endSec": 47.348,
+      "startFrame": 1412,
+      "endFrame": 1420
+    },
+    {
+      "word": "se",
+      "startSec": 47.359,
+      "endSec": 47.541,
+      "startFrame": 1421,
+      "endFrame": 1426
+    },
+    {
+      "word": "start",
+      "startSec": 47.541,
+      "endSec": 47.916,
+      "startFrame": 1426,
+      "endFrame": 1437
+    },
+    {
+      "word": "hota",
+      "startSec": 47.916,
+      "endSec": 48.257,
+      "startFrame": 1437,
+      "endFrame": 1448
+    },
+    {
+      "word": "hai,",
+      "startSec": 48.257,
+      "endSec": 48.484,
+      "startFrame": 1448,
+      "endFrame": 1455
+    },
+    {
+      "word": "jabki",
+      "startSec": 48.745,
+      "endSec": 49.098,
+      "startFrame": 1462,
+      "endFrame": 1473
+    },
+    {
+      "word": "Cursor",
+      "startSec": 49.109,
+      "endSec": 49.62,
+      "startFrame": 1473,
+      "endFrame": 1489
+    },
+    {
+      "word": "twenty",
+      "startSec": 49.632,
+      "endSec": 49.984,
+      "startFrame": 1489,
+      "endFrame": 1500
+    },
+    {
+      "word": "dollars",
+      "startSec": 50.007,
+      "endSec": 50.507,
+      "startFrame": 1500,
+      "endFrame": 1515
+    },
+    {
+      "word": "ka",
+      "startSec": 50.529,
+      "endSec": 50.723,
+      "startFrame": 1516,
+      "endFrame": 1522
+    },
+    {
+      "word": "hai.",
+      "startSec": 50.723,
+      "endSec": 51.018,
+      "startFrame": 1522,
+      "endFrame": 1531
+    },
+    {
+      "word": "Simple",
+      "startSec": 52.295,
+      "endSec": 52.716,
+      "startFrame": 1569,
+      "endFrame": 1581
+    },
+    {
+      "word": "rule:",
+      "startSec": 52.716,
+      "endSec": 53.045,
+      "startFrame": 1581,
+      "endFrame": 1591
+    },
+    {
+      "word": "Fast",
+      "startSec": 53.057,
+      "endSec": 53.432,
+      "startFrame": 1592,
+      "endFrame": 1603
+    },
+    {
+      "word": "daily",
+      "startSec": 53.466,
+      "endSec": 53.773,
+      "startFrame": 1604,
+      "endFrame": 1613
+    },
+    {
+      "word": "coding",
+      "startSec": 53.773,
+      "endSec": 54.136,
+      "startFrame": 1613,
+      "endFrame": 1624
+    },
+    {
+      "word": "ke",
+      "startSec": 54.159,
+      "endSec": 54.318,
+      "startFrame": 1625,
+      "endFrame": 1630
+    },
+    {
+      "word": "liye",
+      "startSec": 54.352,
+      "endSec": 54.5,
+      "startFrame": 1631,
+      "endFrame": 1635
+    },
+    {
+      "word": "Cursor",
+      "startSec": 54.523,
+      "endSec": 54.966,
+      "startFrame": 1636,
+      "endFrame": 1649
+    },
+    {
+      "word": "lo,",
+      "startSec": 54.977,
+      "endSec": 55.261,
+      "startFrame": 1649,
+      "endFrame": 1658
+    },
+    {
+      "word": "aur",
+      "startSec": 55.443,
+      "endSec": 55.591,
+      "startFrame": 1663,
+      "endFrame": 1668
+    },
+    {
+      "word": "bade",
+      "startSec": 55.636,
+      "endSec": 55.932,
+      "startFrame": 1669,
+      "endFrame": 1678
+    },
+    {
+      "word": "full-stack",
+      "startSec": 55.932,
+      "endSec": 56.477,
+      "startFrame": 1678,
+      "endFrame": 1694
+    },
+    {
+      "word": "projects",
+      "startSec": 56.477,
+      "endSec": 56.955,
+      "startFrame": 1694,
+      "endFrame": 1709
+    },
+    {
+      "word": "ke",
+      "startSec": 56.966,
+      "endSec": 57.114,
+      "startFrame": 1709,
+      "endFrame": 1713
+    },
+    {
+      "word": "liye",
+      "startSec": 57.148,
+      "endSec": 57.341,
+      "startFrame": 1714,
+      "endFrame": 1720
+    },
+    {
+      "word": "Windsurf!",
+      "startSec": 57.341,
+      "endSec": 57.966,
+      "startFrame": 1720,
+      "endFrame": 1739
+    },
+    {
+      "word": "Aur",
+      "startSec": 58.871,
+      "endSec": 59.053,
+      "startFrame": 1766,
+      "endFrame": 1772
+    },
+    {
+      "word": "seekhna",
+      "startSec": 59.065,
+      "endSec": 59.496,
+      "startFrame": 1772,
+      "endFrame": 1785
+    },
+    {
+      "word": "hai",
+      "startSec": 59.496,
+      "endSec": 59.69,
+      "startFrame": 1785,
+      "endFrame": 1791
+    },
+    {
+      "word": "ki",
+      "startSec": 59.69,
+      "endSec": 59.86,
+      "startFrame": 1791,
+      "endFrame": 1796
+    },
+    {
+      "word": "in",
+      "startSec": 59.917,
+      "endSec": 60.076,
+      "startFrame": 1798,
+      "endFrame": 1802
+    },
+    {
+      "word": "dono",
+      "startSec": 60.11,
+      "endSec": 60.417,
+      "startFrame": 1803,
+      "endFrame": 1813
+    },
+    {
+      "word": "ko",
+      "startSec": 60.417,
+      "endSec": 60.587,
+      "startFrame": 1813,
+      "endFrame": 1818
+    },
+    {
+      "word": "pro",
+      "startSec": 60.587,
+      "endSec": 60.815,
+      "startFrame": 1818,
+      "endFrame": 1824
+    },
+    {
+      "word": "level",
+      "startSec": 60.815,
+      "endSec": 61.144,
+      "startFrame": 1824,
+      "endFrame": 1834
+    },
+    {
+      "word": "pe",
+      "startSec": 61.144,
+      "endSec": 61.303,
+      "startFrame": 1834,
+      "endFrame": 1839
+    },
+    {
+      "word": "kaise",
+      "startSec": 61.315,
+      "endSec": 61.69,
+      "startFrame": 1839,
+      "endFrame": 1851
+    },
+    {
+      "word": "use",
+      "startSec": 61.701,
+      "endSec": 61.974,
+      "startFrame": 1851,
+      "endFrame": 1859
+    },
+    {
+      "word": "karein?",
+      "startSec": 61.974,
+      "endSec": 62.303,
+      "startFrame": 1859,
+      "endFrame": 1869
+    },
+    {
+      "word": "Neeche",
+      "startSec": 63.335,
+      "endSec": 63.699,
+      "startFrame": 1900,
+      "endFrame": 1911
+    },
+    {
+      "word": "comment",
+      "startSec": 63.71,
+      "endSec": 64.051,
+      "startFrame": 1911,
+      "endFrame": 1922
+    },
+    {
+      "word": "karo",
+      "startSec": 64.051,
+      "endSec": 64.381,
+      "startFrame": 1922,
+      "endFrame": 1931
+    },
+    {
+      "word": "\"PDF\",",
+      "startSec": 64.438,
+      "endSec": 65.051,
+      "startFrame": 1933,
+      "endFrame": 1952
+    },
+    {
+      "word": "aur",
+      "startSec": 65.222,
+      "endSec": 65.381,
+      "startFrame": 1957,
+      "endFrame": 1961
+    },
+    {
+      "word": "main",
+      "startSec": 65.404,
+      "endSec": 65.597,
+      "startFrame": 1962,
+      "endFrame": 1968
+    },
+    {
+      "word": "aapko",
+      "startSec": 65.688,
+      "endSec": 66.063,
+      "startFrame": 1971,
+      "endFrame": 1982
+    },
+    {
+      "word": "complete",
+      "startSec": 66.063,
+      "endSec": 66.551,
+      "startFrame": 1982,
+      "endFrame": 1997
+    },
+    {
+      "word": "setup",
+      "startSec": 66.551,
+      "endSec": 67.017,
+      "startFrame": 1997,
+      "endFrame": 2011
+    },
+    {
+      "word": "aur",
+      "startSec": 67.063,
+      "endSec": 67.222,
+      "startFrame": 2012,
+      "endFrame": 2017
+    },
+    {
+      "word": "prompts",
+      "startSec": 67.245,
+      "endSec": 67.699,
+      "startFrame": 2017,
+      "endFrame": 2031
+    },
+    {
+      "word": "guide",
+      "startSec": 67.699,
+      "endSec": 67.972,
+      "startFrame": 2031,
+      "endFrame": 2039
+    },
+    {
+      "word": "DM",
+      "startSec": 68.017,
+      "endSec": 68.335,
+      "startFrame": 2041,
+      "endFrame": 2050
+    },
+    {
+      "word": "kar",
+      "startSec": 68.335,
+      "endSec": 68.517,
+      "startFrame": 2050,
+      "endFrame": 2056
+    },
+    {
+      "word": "dunga—aur",
+      "startSec": 68.517,
+      "endSec": 68.915,
+      "startFrame": 2056,
+      "endFrame": 2067
+    },
+    {
+      "word": "follow",
+      "startSec": 69.154,
+      "endSec": 69.301,
+      "startFrame": 2075,
+      "endFrame": 2079
+    },
+    {
+      "word": "zaroor",
+      "startSec": 69.313,
+      "endSec": 69.71,
+      "startFrame": 2079,
+      "endFrame": 2091
+    },
+    {
+      "word": "kar",
+      "startSec": 69.71,
+      "endSec": 69.972,
+      "startFrame": 2091,
+      "endFrame": 2099
+    },
+    {
+      "word": "lena!",
+      "startSec": 69.983,
+      "endSec": 70.54,
+      "startFrame": 2099,
+      "endFrame": 2116
+    }
+  ]
+}

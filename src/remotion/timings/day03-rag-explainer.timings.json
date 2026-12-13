@@ -1,0 +1,1214 @@
+{
+  "id": "day03-rag-explainer",
+  "fps": 30,
+  "durationSeconds": 58.5,
+  "durationInFrames": 1755,
+  "audioFile": "audio/day03-rag-explainer.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_flash_v2_5+reels-1.18x-loudnorm",
+  "generatedAt": "2026-12-07T17:53:51.151Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_hook": {
+      "id": "s1_hook",
+      "text": "Ask an AI about your company's refund policy, and it answers confidently. But it has never read that policy. So how does it know?",
+      "startSec": 0,
+      "endSec": 9.003,
+      "startFrame": 0,
+      "endFrame": 270
+    },
+    "s2_intro": {
+      "id": "s2_intro",
+      "text": "There are two ways to make an AI work with your data.",
+      "startSec": 9.809,
+      "endSec": 12.682,
+      "startFrame": 294,
+      "endFrame": 380
+    },
+    "s2_finetune": {
+      "id": "s2_finetune",
+      "text": "Fine-tuning changes the model itself.",
+      "startSec": 13.489,
+      "endSec": 15.781,
+      "startFrame": 405,
+      "endFrame": 473
+    },
+    "s2_rag": {
+      "id": "s2_rag",
+      "text": "RAG gives it the right documents at the moment it answers.",
+      "startSec": 16.372,
+      "endSec": 19.097,
+      "startFrame": 491,
+      "endFrame": 573
+    },
+    "s3_acronym": {
+      "id": "s3_acronym",
+      "text": "RAG stands for Retrieval-Augmented Generation.",
+      "startSec": 19.531,
+      "endSec": 23.082,
+      "startFrame": 586,
+      "endFrame": 692
+    },
+    "s3_retrieve": {
+      "id": "s3_retrieve",
+      "text": "Retrieve the relevant information.",
+      "startSec": 23.673,
+      "endSec": 25.346,
+      "startFrame": 710,
+      "endFrame": 760
+    },
+    "s3_augment": {
+      "id": "s3_augment",
+      "text": "Augment the prompt with it.",
+      "startSec": 25.779,
+      "endSec": 27.047,
+      "startFrame": 773,
+      "endFrame": 811
+    },
+    "s3_generate": {
+      "id": "s3_generate",
+      "text": "Generate the answer.",
+      "startSec": 27.481,
+      "endSec": 28.504,
+      "startFrame": 824,
+      "endFrame": 855
+    },
+    "s4_split": {
+      "id": "s4_split",
+      "text": "First, long documents are split into small chunks.",
+      "startSec": 29.094,
+      "endSec": 32.065,
+      "startFrame": 873,
+      "endFrame": 962
+    },
+    "s4_search": {
+      "id": "s4_search",
+      "text": "Each chunk is searched on its own, so a question can reach just the part it needs.",
+      "startSec": 32.341,
+      "endSec": 36.385,
+      "startFrame": 970,
+      "endFrame": 1092
+    },
+    "s5_policy": {
+      "id": "s5_policy",
+      "text": "Say a policy document says returns take 7 days, refunds go to the original payment method, and delivery takes 3 to 5 days.",
+      "startSec": 36.621,
+      "endSec": 43.833,
+      "startFrame": 1099,
+      "endFrame": 1315
+    },
+    "s5_pull": {
+      "id": "s5_pull",
+      "text": "A question about refunds pulls only the refund chunk.",
+      "startSec": 44.108,
+      "endSec": 46.971,
+      "startFrame": 1323,
+      "endFrame": 1409
+    },
+    "s6_answer": {
+      "id": "s6_answer",
+      "text": "The model answers from that chunk, not from memory.",
+      "startSec": 47.247,
+      "endSec": 49.903,
+      "startFrame": 1417,
+      "endFrame": 1497
+    },
+    "s6_update": {
+      "id": "s6_update",
+      "text": "Update the policy document, and the answer changes. No retraining needed. That is why RAG is so practical.",
+      "startSec": 50.14,
+      "endSec": 56.555,
+      "startFrame": 1504,
+      "endFrame": 1697
+    }
+  },
+  "cueOrder": [
+    "s1_hook",
+    "s2_intro",
+    "s2_finetune",
+    "s2_rag",
+    "s3_acronym",
+    "s3_retrieve",
+    "s3_augment",
+    "s3_generate",
+    "s4_split",
+    "s4_search",
+    "s5_policy",
+    "s5_pull",
+    "s6_answer",
+    "s6_update"
+  ],
+  "words": [
+    {
+      "word": "Ask",
+      "startSec": 0,
+      "endSec": 0.265,
+      "startFrame": 0,
+      "endFrame": 8
+    },
+    {
+      "word": "an",
+      "startSec": 0.315,
+      "endSec": 0.374,
+      "startFrame": 9,
+      "endFrame": 11
+    },
+    {
+      "word": "AI",
+      "startSec": 0.442,
+      "endSec": 0.797,
+      "startFrame": 13,
+      "endFrame": 24
+    },
+    {
+      "word": "about",
+      "startSec": 0.856,
+      "endSec": 1.082,
+      "startFrame": 26,
+      "endFrame": 32
+    },
+    {
+      "word": "your",
+      "startSec": 1.131,
+      "endSec": 1.279,
+      "startFrame": 34,
+      "endFrame": 38
+    },
+    {
+      "word": "company's",
+      "startSec": 1.338,
+      "endSec": 1.712,
+      "startFrame": 40,
+      "endFrame": 51
+    },
+    {
+      "word": "refund",
+      "startSec": 1.771,
+      "endSec": 2.155,
+      "startFrame": 53,
+      "endFrame": 65
+    },
+    {
+      "word": "policy,",
+      "startSec": 2.204,
+      "endSec": 2.764,
+      "startFrame": 66,
+      "endFrame": 83
+    },
+    {
+      "word": "and",
+      "startSec": 2.912,
+      "endSec": 3.05,
+      "startFrame": 87,
+      "endFrame": 92
+    },
+    {
+      "word": "it",
+      "startSec": 3.109,
+      "endSec": 3.168,
+      "startFrame": 93,
+      "endFrame": 95
+    },
+    {
+      "word": "answers",
+      "startSec": 3.227,
+      "endSec": 3.592,
+      "startFrame": 97,
+      "endFrame": 108
+    },
+    {
+      "word": "confidently.",
+      "startSec": 3.65,
+      "endSec": 4.349,
+      "startFrame": 110,
+      "endFrame": 130
+    },
+    {
+      "word": "But",
+      "startSec": 4.86,
+      "endSec": 5.008,
+      "startFrame": 146,
+      "endFrame": 150
+    },
+    {
+      "word": "it",
+      "startSec": 5.047,
+      "endSec": 5.107,
+      "startFrame": 151,
+      "endFrame": 153
+    },
+    {
+      "word": "has",
+      "startSec": 5.156,
+      "endSec": 5.323,
+      "startFrame": 155,
+      "endFrame": 160
+    },
+    {
+      "word": "never",
+      "startSec": 5.402,
+      "endSec": 5.608,
+      "startFrame": 162,
+      "endFrame": 168
+    },
+    {
+      "word": "read",
+      "startSec": 5.677,
+      "endSec": 5.884,
+      "startFrame": 170,
+      "endFrame": 177
+    },
+    {
+      "word": "that",
+      "startSec": 5.933,
+      "endSec": 6.091,
+      "startFrame": 178,
+      "endFrame": 183
+    },
+    {
+      "word": "policy.",
+      "startSec": 6.149,
+      "endSec": 6.74,
+      "startFrame": 184,
+      "endFrame": 202
+    },
+    {
+      "word": "So",
+      "startSec": 7.252,
+      "endSec": 7.507,
+      "startFrame": 218,
+      "endFrame": 225
+    },
+    {
+      "word": "how",
+      "startSec": 8.019,
+      "endSec": 8.225,
+      "startFrame": 241,
+      "endFrame": 247
+    },
+    {
+      "word": "does",
+      "startSec": 8.294,
+      "endSec": 8.432,
+      "startFrame": 249,
+      "endFrame": 253
+    },
+    {
+      "word": "it",
+      "startSec": 8.471,
+      "endSec": 8.54,
+      "startFrame": 254,
+      "endFrame": 256
+    },
+    {
+      "word": "know?",
+      "startSec": 8.58,
+      "endSec": 9.003,
+      "startFrame": 257,
+      "endFrame": 270
+    },
+    {
+      "word": "There",
+      "startSec": 9.809,
+      "endSec": 9.997,
+      "startFrame": 294,
+      "endFrame": 300
+    },
+    {
+      "word": "are",
+      "startSec": 10.026,
+      "endSec": 10.125,
+      "startFrame": 301,
+      "endFrame": 304
+    },
+    {
+      "word": "two",
+      "startSec": 10.164,
+      "endSec": 10.351,
+      "startFrame": 305,
+      "endFrame": 311
+    },
+    {
+      "word": "ways",
+      "startSec": 10.43,
+      "endSec": 10.774,
+      "startFrame": 313,
+      "endFrame": 323
+    },
+    {
+      "word": "to",
+      "startSec": 10.823,
+      "endSec": 10.872,
+      "startFrame": 325,
+      "endFrame": 326
+    },
+    {
+      "word": "make",
+      "startSec": 10.941,
+      "endSec": 11.108,
+      "startFrame": 328,
+      "endFrame": 333
+    },
+    {
+      "word": "an",
+      "startSec": 11.137,
+      "endSec": 11.187,
+      "startFrame": 334,
+      "endFrame": 336
+    },
+    {
+      "word": "AI",
+      "startSec": 11.246,
+      "endSec": 11.619,
+      "startFrame": 337,
+      "endFrame": 349
+    },
+    {
+      "word": "work",
+      "startSec": 11.718,
+      "endSec": 11.945,
+      "startFrame": 352,
+      "endFrame": 358
+    },
+    {
+      "word": "with",
+      "startSec": 11.984,
+      "endSec": 12.102,
+      "startFrame": 360,
+      "endFrame": 363
+    },
+    {
+      "word": "your",
+      "startSec": 12.131,
+      "endSec": 12.23,
+      "startFrame": 364,
+      "endFrame": 367
+    },
+    {
+      "word": "data.",
+      "startSec": 12.279,
+      "endSec": 12.682,
+      "startFrame": 368,
+      "endFrame": 380
+    },
+    {
+      "word": "Fine-tuning",
+      "startSec": 13.489,
+      "endSec": 14.227,
+      "startFrame": 405,
+      "endFrame": 427
+    },
+    {
+      "word": "changes",
+      "startSec": 14.296,
+      "endSec": 14.719,
+      "startFrame": 429,
+      "endFrame": 442
+    },
+    {
+      "word": "the",
+      "startSec": 14.769,
+      "endSec": 14.827,
+      "startFrame": 443,
+      "endFrame": 445
+    },
+    {
+      "word": "model",
+      "startSec": 14.886,
+      "endSec": 15.162,
+      "startFrame": 447,
+      "endFrame": 455
+    },
+    {
+      "word": "itself.",
+      "startSec": 15.231,
+      "endSec": 15.781,
+      "startFrame": 457,
+      "endFrame": 473
+    },
+    {
+      "word": "RAG",
+      "startSec": 16.372,
+      "endSec": 16.716,
+      "startFrame": 491,
+      "endFrame": 501
+    },
+    {
+      "word": "gives",
+      "startSec": 16.814,
+      "endSec": 17.021,
+      "startFrame": 504,
+      "endFrame": 511
+    },
+    {
+      "word": "it",
+      "startSec": 17.061,
+      "endSec": 17.119,
+      "startFrame": 512,
+      "endFrame": 514
+    },
+    {
+      "word": "the",
+      "startSec": 17.149,
+      "endSec": 17.208,
+      "startFrame": 514,
+      "endFrame": 516
+    },
+    {
+      "word": "right",
+      "startSec": 17.258,
+      "endSec": 17.435,
+      "startFrame": 518,
+      "endFrame": 523
+    },
+    {
+      "word": "documents",
+      "startSec": 17.474,
+      "endSec": 17.947,
+      "startFrame": 524,
+      "endFrame": 538
+    },
+    {
+      "word": "at",
+      "startSec": 17.975,
+      "endSec": 18.045,
+      "startFrame": 539,
+      "endFrame": 541
+    },
+    {
+      "word": "the",
+      "startSec": 18.075,
+      "endSec": 18.133,
+      "startFrame": 542,
+      "endFrame": 544
+    },
+    {
+      "word": "moment",
+      "startSec": 18.182,
+      "endSec": 18.419,
+      "startFrame": 545,
+      "endFrame": 553
+    },
+    {
+      "word": "it",
+      "startSec": 18.458,
+      "endSec": 18.527,
+      "startFrame": 554,
+      "endFrame": 556
+    },
+    {
+      "word": "answers.",
+      "startSec": 18.576,
+      "endSec": 19.097,
+      "startFrame": 557,
+      "endFrame": 573
+    },
+    {
+      "word": "RAG",
+      "startSec": 19.531,
+      "endSec": 19.934,
+      "startFrame": 586,
+      "endFrame": 598
+    },
+    {
+      "word": "stands",
+      "startSec": 19.992,
+      "endSec": 20.327,
+      "startFrame": 600,
+      "endFrame": 610
+    },
+    {
+      "word": "for",
+      "startSec": 20.376,
+      "endSec": 20.573,
+      "startFrame": 611,
+      "endFrame": 617
+    },
+    {
+      "word": "Retrieval-Augmented",
+      "startSec": 21.006,
+      "endSec": 22.393,
+      "startFrame": 630,
+      "endFrame": 672
+    },
+    {
+      "word": "Generation.",
+      "startSec": 22.433,
+      "endSec": 23.082,
+      "startFrame": 673,
+      "endFrame": 692
+    },
+    {
+      "word": "Retrieve",
+      "startSec": 23.673,
+      "endSec": 24.135,
+      "startFrame": 710,
+      "endFrame": 724
+    },
+    {
+      "word": "the",
+      "startSec": 24.164,
+      "endSec": 24.224,
+      "startFrame": 725,
+      "endFrame": 727
+    },
+    {
+      "word": "relevant",
+      "startSec": 24.273,
+      "endSec": 24.588,
+      "startFrame": 728,
+      "endFrame": 738
+    },
+    {
+      "word": "information.",
+      "startSec": 24.627,
+      "endSec": 25.346,
+      "startFrame": 739,
+      "endFrame": 760
+    },
+    {
+      "word": "Augment",
+      "startSec": 25.779,
+      "endSec": 26.172,
+      "startFrame": 773,
+      "endFrame": 785
+    },
+    {
+      "word": "the",
+      "startSec": 26.202,
+      "endSec": 26.26,
+      "startFrame": 786,
+      "endFrame": 788
+    },
+    {
+      "word": "prompt",
+      "startSec": 26.31,
+      "endSec": 26.595,
+      "startFrame": 789,
+      "endFrame": 798
+    },
+    {
+      "word": "with",
+      "startSec": 26.625,
+      "endSec": 26.763,
+      "startFrame": 799,
+      "endFrame": 803
+    },
+    {
+      "word": "it.",
+      "startSec": 26.802,
+      "endSec": 27.047,
+      "startFrame": 804,
+      "endFrame": 811
+    },
+    {
+      "word": "Generate",
+      "startSec": 27.481,
+      "endSec": 27.864,
+      "startFrame": 824,
+      "endFrame": 836
+    },
+    {
+      "word": "the",
+      "startSec": 27.894,
+      "endSec": 27.953,
+      "startFrame": 837,
+      "endFrame": 839
+    },
+    {
+      "word": "answer.",
+      "startSec": 28.012,
+      "endSec": 28.504,
+      "startFrame": 840,
+      "endFrame": 855
+    },
+    {
+      "word": "First,",
+      "startSec": 29.094,
+      "endSec": 29.576,
+      "startFrame": 873,
+      "endFrame": 887
+    },
+    {
+      "word": "long",
+      "startSec": 29.724,
+      "endSec": 29.95,
+      "startFrame": 892,
+      "endFrame": 899
+    },
+    {
+      "word": "documents",
+      "startSec": 30.009,
+      "endSec": 30.452,
+      "startFrame": 900,
+      "endFrame": 914
+    },
+    {
+      "word": "are",
+      "startSec": 30.481,
+      "endSec": 30.58,
+      "startFrame": 914,
+      "endFrame": 917
+    },
+    {
+      "word": "split",
+      "startSec": 30.599,
+      "endSec": 30.826,
+      "startFrame": 918,
+      "endFrame": 925
+    },
+    {
+      "word": "into",
+      "startSec": 30.855,
+      "endSec": 31.003,
+      "startFrame": 926,
+      "endFrame": 930
+    },
+    {
+      "word": "small",
+      "startSec": 31.072,
+      "endSec": 31.397,
+      "startFrame": 932,
+      "endFrame": 942
+    },
+    {
+      "word": "chunks.",
+      "startSec": 31.475,
+      "endSec": 32.065,
+      "startFrame": 944,
+      "endFrame": 962
+    },
+    {
+      "word": "Each",
+      "startSec": 32.341,
+      "endSec": 32.518,
+      "startFrame": 970,
+      "endFrame": 976
+    },
+    {
+      "word": "chunk",
+      "startSec": 32.577,
+      "endSec": 32.833,
+      "startFrame": 977,
+      "endFrame": 985
+    },
+    {
+      "word": "is",
+      "startSec": 32.882,
+      "endSec": 32.951,
+      "startFrame": 986,
+      "endFrame": 989
+    },
+    {
+      "word": "searched",
+      "startSec": 33,
+      "endSec": 33.275,
+      "startFrame": 990,
+      "endFrame": 998
+    },
+    {
+      "word": "on",
+      "startSec": 33.315,
+      "endSec": 33.384,
+      "startFrame": 999,
+      "endFrame": 1002
+    },
+    {
+      "word": "its",
+      "startSec": 33.424,
+      "endSec": 33.531,
+      "startFrame": 1003,
+      "endFrame": 1006
+    },
+    {
+      "word": "own,",
+      "startSec": 33.571,
+      "endSec": 33.925,
+      "startFrame": 1007,
+      "endFrame": 1018
+    },
+    {
+      "word": "so",
+      "startSec": 34.073,
+      "endSec": 34.191,
+      "startFrame": 1022,
+      "endFrame": 1026
+    },
+    {
+      "word": "a",
+      "startSec": 34.25,
+      "endSec": 34.28,
+      "startFrame": 1028,
+      "endFrame": 1029
+    },
+    {
+      "word": "question",
+      "startSec": 34.319,
+      "endSec": 34.653,
+      "startFrame": 1030,
+      "endFrame": 1040
+    },
+    {
+      "word": "can",
+      "startSec": 34.703,
+      "endSec": 34.811,
+      "startFrame": 1041,
+      "endFrame": 1044
+    },
+    {
+      "word": "reach",
+      "startSec": 34.869,
+      "endSec": 35.047,
+      "startFrame": 1046,
+      "endFrame": 1051
+    },
+    {
+      "word": "just",
+      "startSec": 35.106,
+      "endSec": 35.303,
+      "startFrame": 1053,
+      "endFrame": 1059
+    },
+    {
+      "word": "the",
+      "startSec": 35.342,
+      "endSec": 35.401,
+      "startFrame": 1060,
+      "endFrame": 1062
+    },
+    {
+      "word": "part",
+      "startSec": 35.441,
+      "endSec": 35.627,
+      "startFrame": 1063,
+      "endFrame": 1069
+    },
+    {
+      "word": "it",
+      "startSec": 35.667,
+      "endSec": 35.725,
+      "startFrame": 1070,
+      "endFrame": 1072
+    },
+    {
+      "word": "needs.",
+      "startSec": 35.775,
+      "endSec": 36.385,
+      "startFrame": 1073,
+      "endFrame": 1092
+    },
+    {
+      "word": "Say",
+      "startSec": 36.621,
+      "endSec": 36.788,
+      "startFrame": 1099,
+      "endFrame": 1104
+    },
+    {
+      "word": "a",
+      "startSec": 36.837,
+      "endSec": 36.857,
+      "startFrame": 1105,
+      "endFrame": 1106
+    },
+    {
+      "word": "policy",
+      "startSec": 36.916,
+      "endSec": 37.281,
+      "startFrame": 1107,
+      "endFrame": 1118
+    },
+    {
+      "word": "document",
+      "startSec": 37.33,
+      "endSec": 37.674,
+      "startFrame": 1120,
+      "endFrame": 1130
+    },
+    {
+      "word": "says",
+      "startSec": 37.713,
+      "endSec": 37.87,
+      "startFrame": 1131,
+      "endFrame": 1136
+    },
+    {
+      "word": "returns",
+      "startSec": 37.93,
+      "endSec": 38.303,
+      "startFrame": 1138,
+      "endFrame": 1149
+    },
+    {
+      "word": "take",
+      "startSec": 38.343,
+      "endSec": 38.52,
+      "startFrame": 1150,
+      "endFrame": 1156
+    },
+    {
+      "word": "7",
+      "startSec": 38.579,
+      "endSec": 38.786,
+      "startFrame": 1157,
+      "endFrame": 1164
+    },
+    {
+      "word": "days,",
+      "startSec": 38.854,
+      "endSec": 39.425,
+      "startFrame": 1166,
+      "endFrame": 1183
+    },
+    {
+      "word": "refunds",
+      "startSec": 39.603,
+      "endSec": 40.055,
+      "startFrame": 1188,
+      "endFrame": 1202
+    },
+    {
+      "word": "go",
+      "startSec": 40.114,
+      "endSec": 40.271,
+      "startFrame": 1203,
+      "endFrame": 1208
+    },
+    {
+      "word": "to",
+      "startSec": 40.35,
+      "endSec": 40.409,
+      "startFrame": 1211,
+      "endFrame": 1212
+    },
+    {
+      "word": "the",
+      "startSec": 40.458,
+      "endSec": 40.517,
+      "startFrame": 1214,
+      "endFrame": 1216
+    },
+    {
+      "word": "original",
+      "startSec": 40.566,
+      "endSec": 40.892,
+      "startFrame": 1217,
+      "endFrame": 1227
+    },
+    {
+      "word": "payment",
+      "startSec": 40.941,
+      "endSec": 41.245,
+      "startFrame": 1228,
+      "endFrame": 1237
+    },
+    {
+      "word": "method,",
+      "startSec": 41.295,
+      "endSec": 41.708,
+      "startFrame": 1239,
+      "endFrame": 1251
+    },
+    {
+      "word": "and",
+      "startSec": 41.816,
+      "endSec": 41.944,
+      "startFrame": 1254,
+      "endFrame": 1258
+    },
+    {
+      "word": "delivery",
+      "startSec": 41.993,
+      "endSec": 42.367,
+      "startFrame": 1260,
+      "endFrame": 1271
+    },
+    {
+      "word": "takes",
+      "startSec": 42.416,
+      "endSec": 42.642,
+      "startFrame": 1272,
+      "endFrame": 1279
+    },
+    {
+      "word": "3",
+      "startSec": 42.702,
+      "endSec": 42.879,
+      "startFrame": 1281,
+      "endFrame": 1286
+    },
+    {
+      "word": "to",
+      "startSec": 42.918,
+      "endSec": 42.958,
+      "startFrame": 1288,
+      "endFrame": 1289
+    },
+    {
+      "word": "5",
+      "startSec": 43.026,
+      "endSec": 43.263,
+      "startFrame": 1291,
+      "endFrame": 1298
+    },
+    {
+      "word": "days.",
+      "startSec": 43.321,
+      "endSec": 43.833,
+      "startFrame": 1300,
+      "endFrame": 1315
+    },
+    {
+      "word": "A",
+      "startSec": 44.108,
+      "endSec": 44.187,
+      "startFrame": 1323,
+      "endFrame": 1326
+    },
+    {
+      "word": "question",
+      "startSec": 44.247,
+      "endSec": 44.591,
+      "startFrame": 1327,
+      "endFrame": 1338
+    },
+    {
+      "word": "about",
+      "startSec": 44.63,
+      "endSec": 44.817,
+      "startFrame": 1339,
+      "endFrame": 1345
+    },
+    {
+      "word": "refunds",
+      "startSec": 44.875,
+      "endSec": 45.397,
+      "startFrame": 1346,
+      "endFrame": 1362
+    },
+    {
+      "word": "pulls",
+      "startSec": 45.456,
+      "endSec": 45.703,
+      "startFrame": 1364,
+      "endFrame": 1371
+    },
+    {
+      "word": "only",
+      "startSec": 45.771,
+      "endSec": 46.036,
+      "startFrame": 1373,
+      "endFrame": 1381
+    },
+    {
+      "word": "the",
+      "startSec": 46.086,
+      "endSec": 46.145,
+      "startFrame": 1383,
+      "endFrame": 1384
+    },
+    {
+      "word": "refund",
+      "startSec": 46.194,
+      "endSec": 46.548,
+      "startFrame": 1386,
+      "endFrame": 1396
+    },
+    {
+      "word": "chunk.",
+      "startSec": 46.588,
+      "endSec": 46.971,
+      "startFrame": 1398,
+      "endFrame": 1409
+    },
+    {
+      "word": "The",
+      "startSec": 47.247,
+      "endSec": 47.355,
+      "startFrame": 1417,
+      "endFrame": 1421
+    },
+    {
+      "word": "model",
+      "startSec": 47.404,
+      "endSec": 47.651,
+      "startFrame": 1422,
+      "endFrame": 1430
+    },
+    {
+      "word": "answers",
+      "startSec": 47.719,
+      "endSec": 48.054,
+      "startFrame": 1432,
+      "endFrame": 1442
+    },
+    {
+      "word": "from",
+      "startSec": 48.083,
+      "endSec": 48.211,
+      "startFrame": 1442,
+      "endFrame": 1446
+    },
+    {
+      "word": "that",
+      "startSec": 48.27,
+      "endSec": 48.428,
+      "startFrame": 1448,
+      "endFrame": 1453
+    },
+    {
+      "word": "chunk,",
+      "startSec": 48.486,
+      "endSec": 48.89,
+      "startFrame": 1455,
+      "endFrame": 1467
+    },
+    {
+      "word": "not",
+      "startSec": 49.018,
+      "endSec": 49.205,
+      "startFrame": 1471,
+      "endFrame": 1476
+    },
+    {
+      "word": "from",
+      "startSec": 49.244,
+      "endSec": 49.363,
+      "startFrame": 1477,
+      "endFrame": 1481
+    },
+    {
+      "word": "memory.",
+      "startSec": 49.412,
+      "endSec": 49.903,
+      "startFrame": 1482,
+      "endFrame": 1497
+    },
+    {
+      "word": "Update",
+      "startSec": 50.14,
+      "endSec": 50.553,
+      "startFrame": 1504,
+      "endFrame": 1517
+    },
+    {
+      "word": "the",
+      "startSec": 50.582,
+      "endSec": 50.642,
+      "startFrame": 1517,
+      "endFrame": 1519
+    },
+    {
+      "word": "policy",
+      "startSec": 50.681,
+      "endSec": 51.045,
+      "startFrame": 1520,
+      "endFrame": 1531
+    },
+    {
+      "word": "document,",
+      "startSec": 51.104,
+      "endSec": 51.645,
+      "startFrame": 1533,
+      "endFrame": 1549
+    },
+    {
+      "word": "and",
+      "startSec": 51.773,
+      "endSec": 51.94,
+      "startFrame": 1553,
+      "endFrame": 1558
+    },
+    {
+      "word": "the",
+      "startSec": 51.99,
+      "endSec": 52.048,
+      "startFrame": 1560,
+      "endFrame": 1561
+    },
+    {
+      "word": "answer",
+      "startSec": 52.117,
+      "endSec": 52.383,
+      "startFrame": 1564,
+      "endFrame": 1571
+    },
+    {
+      "word": "changes.",
+      "startSec": 52.432,
+      "endSec": 53.013,
+      "startFrame": 1573,
+      "endFrame": 1590
+    },
+    {
+      "word": "No",
+      "startSec": 53.219,
+      "endSec": 53.377,
+      "startFrame": 1597,
+      "endFrame": 1601
+    },
+    {
+      "word": "retraining",
+      "startSec": 53.455,
+      "endSec": 53.898,
+      "startFrame": 1604,
+      "endFrame": 1617
+    },
+    {
+      "word": "needed.",
+      "startSec": 53.947,
+      "endSec": 54.341,
+      "startFrame": 1618,
+      "endFrame": 1630
+    },
+    {
+      "word": "That",
+      "startSec": 54.714,
+      "endSec": 54.912,
+      "startFrame": 1641,
+      "endFrame": 1647
+    },
+    {
+      "word": "is",
+      "startSec": 54.951,
+      "endSec": 55.01,
+      "startFrame": 1649,
+      "endFrame": 1650
+    },
+    {
+      "word": "why",
+      "startSec": 55.049,
+      "endSec": 55.226,
+      "startFrame": 1651,
+      "endFrame": 1657
+    },
+    {
+      "word": "RAG",
+      "startSec": 55.325,
+      "endSec": 55.591,
+      "startFrame": 1660,
+      "endFrame": 1668
+    },
+    {
+      "word": "is",
+      "startSec": 55.63,
+      "endSec": 55.689,
+      "startFrame": 1669,
+      "endFrame": 1671
+    },
+    {
+      "word": "so",
+      "startSec": 55.728,
+      "endSec": 55.826,
+      "startFrame": 1672,
+      "endFrame": 1675
+    },
+    {
+      "word": "practical.",
+      "startSec": 55.886,
+      "endSec": 56.555,
+      "startFrame": 1677,
+      "endFrame": 1697
+    }
+  ]
+}

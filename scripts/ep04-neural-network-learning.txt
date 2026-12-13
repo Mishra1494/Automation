@@ -1,0 +1,8 @@
+[[cue:s1_hook]] An interviewer asked: How does a neural network actually learn? The candidate replied: Sir, we feed it data and the model makes a prediction. The interviewer smiled and said: Prediction is easy—but how does the model fix its mistakes? That's where the real magic of Deep Learning begins.
+[[cue:s2_house]] Imagine you're training a neural network to predict house prices. As inputs, you feed in the area of 1200 square feet, and 3 bedrooms.
+[[cue:s3_forward]] These inputs pass through the network's neurons, where calculations happen using weights and biases—and the network predicts a house price of 50 lakhs.
+[[cue:s4_loss]] But the actual price is 60 lakhs—meaning there is a 10-lakh difference in the prediction. Now, the Loss Function measures exactly how wrong that prediction is.
+[[cue:s5_backprop]] Next comes Backpropagation. Using the Chain Rule, it calculates how much each weight contributed to that loss.
+[[cue:s6_gd]] Then Gradient Descent uses those gradients to update the weights so the loss goes down.
+[[cue:s7_loop]] The network makes another prediction—and this time it predicts 55 lakhs. During training, this loop repeats over and over: Forward Pass, Loss Calculation, Backpropagation, and Weight Update—gradually adjusting parameters to make better predictions.
+[[cue:s8_cta]] So remember: Neural Networks don't do magic—they learn from their prediction errors. Now here's the interviewer's final question: What happens to Gradient Descent if the learning rate is set too high? Drop your answer in the comments, and follow mlexplainer for more!

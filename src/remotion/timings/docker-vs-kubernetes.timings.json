@@ -1,0 +1,479 @@
+{
+  "id": "docker-vs-kubernetes",
+  "fps": 30,
+  "durationSeconds": 31.574,
+  "durationInFrames": 947,
+  "audioFile": "audio/docker-vs-kubernetes.mp3",
+  "voiceId": "en-IN-PrabhatNeural",
+  "modelId": "edge-tts:+8%",
+  "generatedAt": "2026-12-05T11:30:47.808Z",
+  "mode": "edge-tts",
+  "cues": {
+    "s1_docker": {
+      "id": "s1_docker",
+      "text": "Docker packages your app into a single portable container.",
+      "startSec": 0,
+      "endSec": 4.224,
+      "startFrame": 0,
+      "endFrame": 127
+    },
+    "s1_k8s": {
+      "id": "s1_k8s",
+      "text": "Kubernetes orchestrates containers at scale.",
+      "startSec": 4.224,
+      "endSec": 7.896,
+      "startFrame": 127,
+      "endFrame": 237
+    },
+    "s2_docker": {
+      "id": "s2_docker",
+      "text": "With Docker, one command runs a single container on port 3000.",
+      "startSec": 7.896,
+      "endSec": 13.488,
+      "startFrame": 237,
+      "endFrame": 405
+    },
+    "s2_k8s": {
+      "id": "s2_k8s",
+      "text": "In Kubernetes, a Deployment YAML defines your cluster state.",
+      "startSec": 13.488,
+      "endSec": 18.12,
+      "startFrame": 405,
+      "endFrame": 544
+    },
+    "s2_highlight": {
+      "id": "s2_highlight",
+      "text": "Replicas three automatically scales and self-heals your app.",
+      "startSec": 18.12,
+      "endSec": 22.8,
+      "startFrame": 544,
+      "endFrame": 684
+    },
+    "s3_docker": {
+      "id": "s3_docker",
+      "text": "Use Docker for local dev and single hosts,",
+      "startSec": 22.8,
+      "endSec": 26.52,
+      "startFrame": 684,
+      "endFrame": 796
+    },
+    "s3_k8s": {
+      "id": "s3_k8s",
+      "text": "and Kubernetes for auto-scaling across multi-node clusters.",
+      "startSec": 26.52,
+      "endSec": 31.152,
+      "startFrame": 796,
+      "endFrame": 935
+    }
+  },
+  "cueOrder": [
+    "s1_docker",
+    "s1_k8s",
+    "s2_docker",
+    "s2_k8s",
+    "s2_highlight",
+    "s3_docker",
+    "s3_k8s"
+  ],
+  "words": [
+    {
+      "word": "Docker",
+      "startSec": 0.096,
+      "endSec": 0.386,
+      "startFrame": 3,
+      "endFrame": 12
+    },
+    {
+      "word": "packages",
+      "startSec": 0.386,
+      "endSec": 0.964,
+      "startFrame": 12,
+      "endFrame": 29
+    },
+    {
+      "word": "your",
+      "startSec": 0.964,
+      "endSec": 1.231,
+      "startFrame": 29,
+      "endFrame": 37
+    },
+    {
+      "word": "app",
+      "startSec": 1.3,
+      "endSec": 1.543,
+      "startFrame": 39,
+      "endFrame": 46
+    },
+    {
+      "word": "into",
+      "startSec": 1.589,
+      "endSec": 1.832,
+      "startFrame": 48,
+      "endFrame": 55
+    },
+    {
+      "word": "a",
+      "startSec": 1.902,
+      "endSec": 1.971,
+      "startFrame": 57,
+      "endFrame": 59
+    },
+    {
+      "word": "single",
+      "startSec": 1.971,
+      "endSec": 2.353,
+      "startFrame": 59,
+      "endFrame": 71
+    },
+    {
+      "word": "portable",
+      "startSec": 2.353,
+      "endSec": 2.839,
+      "startFrame": 71,
+      "endFrame": 85
+    },
+    {
+      "word": "container.",
+      "startSec": 2.839,
+      "endSec": 3.406,
+      "startFrame": 85,
+      "endFrame": 102
+    },
+    {
+      "word": "Kubernetes",
+      "startSec": 4.32,
+      "endSec": 4.957,
+      "startFrame": 130,
+      "endFrame": 149
+    },
+    {
+      "word": "orchestrates",
+      "startSec": 5.026,
+      "endSec": 5.755,
+      "startFrame": 151,
+      "endFrame": 173
+    },
+    {
+      "word": "containers",
+      "startSec": 5.767,
+      "endSec": 6.38,
+      "startFrame": 173,
+      "endFrame": 191
+    },
+    {
+      "word": "at",
+      "startSec": 6.45,
+      "endSec": 6.635,
+      "startFrame": 193,
+      "endFrame": 199
+    },
+    {
+      "word": "scale.",
+      "startSec": 6.635,
+      "endSec": 7.11,
+      "startFrame": 199,
+      "endFrame": 213
+    },
+    {
+      "word": "With",
+      "startSec": 7.992,
+      "endSec": 8.201,
+      "startFrame": 240,
+      "endFrame": 246
+    },
+    {
+      "word": "Docker,",
+      "startSec": 8.27,
+      "endSec": 8.675,
+      "startFrame": 248,
+      "endFrame": 260
+    },
+    {
+      "word": "one",
+      "startSec": 8.965,
+      "endSec": 9.231,
+      "startFrame": 269,
+      "endFrame": 277
+    },
+    {
+      "word": "command",
+      "startSec": 9.277,
+      "endSec": 9.682,
+      "startFrame": 278,
+      "endFrame": 290
+    },
+    {
+      "word": "runs",
+      "startSec": 9.682,
+      "endSec": 10.064,
+      "startFrame": 290,
+      "endFrame": 302
+    },
+    {
+      "word": "a",
+      "startSec": 10.145,
+      "endSec": 10.238,
+      "startFrame": 304,
+      "endFrame": 307
+    },
+    {
+      "word": "single",
+      "startSec": 10.238,
+      "endSec": 10.631,
+      "startFrame": 307,
+      "endFrame": 319
+    },
+    {
+      "word": "container",
+      "startSec": 10.631,
+      "endSec": 11.187,
+      "startFrame": 319,
+      "endFrame": 336
+    },
+    {
+      "word": "on",
+      "startSec": 11.279,
+      "endSec": 11.453,
+      "startFrame": 338,
+      "endFrame": 344
+    },
+    {
+      "word": "port",
+      "startSec": 11.453,
+      "endSec": 11.823,
+      "startFrame": 344,
+      "endFrame": 355
+    },
+    {
+      "word": "3000.",
+      "startSec": 11.881,
+      "endSec": 12.645,
+      "startFrame": 356,
+      "endFrame": 379
+    },
+    {
+      "word": "In",
+      "startSec": 13.584,
+      "endSec": 13.688,
+      "startFrame": 408,
+      "endFrame": 411
+    },
+    {
+      "word": "Kubernetes,",
+      "startSec": 13.712,
+      "endSec": 14.406,
+      "startFrame": 411,
+      "endFrame": 432
+    },
+    {
+      "word": "a",
+      "startSec": 14.556,
+      "endSec": 14.626,
+      "startFrame": 437,
+      "endFrame": 439
+    },
+    {
+      "word": "Deployment",
+      "startSec": 14.638,
+      "endSec": 15.228,
+      "startFrame": 439,
+      "endFrame": 457
+    },
+    {
+      "word": "YAML",
+      "startSec": 15.274,
+      "endSec": 15.679,
+      "startFrame": 458,
+      "endFrame": 470
+    },
+    {
+      "word": "defines",
+      "startSec": 15.679,
+      "endSec": 16.2,
+      "startFrame": 470,
+      "endFrame": 486
+    },
+    {
+      "word": "your",
+      "startSec": 16.2,
+      "endSec": 16.455,
+      "startFrame": 486,
+      "endFrame": 494
+    },
+    {
+      "word": "cluster",
+      "startSec": 16.478,
+      "endSec": 16.871,
+      "startFrame": 494,
+      "endFrame": 506
+    },
+    {
+      "word": "state.",
+      "startSec": 16.871,
+      "endSec": 17.276,
+      "startFrame": 506,
+      "endFrame": 518
+    },
+    {
+      "word": "Replicas",
+      "startSec": 18.216,
+      "endSec": 18.807,
+      "startFrame": 546,
+      "endFrame": 564
+    },
+    {
+      "word": "three",
+      "startSec": 18.841,
+      "endSec": 19.131,
+      "startFrame": 565,
+      "endFrame": 574
+    },
+    {
+      "word": "automatically",
+      "startSec": 19.188,
+      "endSec": 19.929,
+      "startFrame": 576,
+      "endFrame": 598
+    },
+    {
+      "word": "scales",
+      "startSec": 19.929,
+      "endSec": 20.427,
+      "startFrame": 598,
+      "endFrame": 613
+    },
+    {
+      "word": "and",
+      "startSec": 20.508,
+      "endSec": 20.716,
+      "startFrame": 615,
+      "endFrame": 621
+    },
+    {
+      "word": "self-heals",
+      "startSec": 20.716,
+      "endSec": 21.376,
+      "startFrame": 621,
+      "endFrame": 641
+    },
+    {
+      "word": "your",
+      "startSec": 21.376,
+      "endSec": 21.631,
+      "startFrame": 641,
+      "endFrame": 649
+    },
+    {
+      "word": "app.",
+      "startSec": 21.654,
+      "endSec": 21.978,
+      "startFrame": 650,
+      "endFrame": 659
+    },
+    {
+      "word": "Use",
+      "startSec": 22.896,
+      "endSec": 23.186,
+      "startFrame": 687,
+      "endFrame": 696
+    },
+    {
+      "word": "Docker",
+      "startSec": 23.186,
+      "endSec": 23.533,
+      "startFrame": 696,
+      "endFrame": 706
+    },
+    {
+      "word": "for",
+      "startSec": 23.533,
+      "endSec": 23.799,
+      "startFrame": 706,
+      "endFrame": 714
+    },
+    {
+      "word": "local",
+      "startSec": 23.799,
+      "endSec": 24.216,
+      "startFrame": 714,
+      "endFrame": 726
+    },
+    {
+      "word": "dev",
+      "startSec": 24.216,
+      "endSec": 24.54,
+      "startFrame": 726,
+      "endFrame": 736
+    },
+    {
+      "word": "and",
+      "startSec": 24.598,
+      "endSec": 24.818,
+      "startFrame": 738,
+      "endFrame": 745
+    },
+    {
+      "word": "single",
+      "startSec": 24.818,
+      "endSec": 25.211,
+      "startFrame": 745,
+      "endFrame": 756
+    },
+    {
+      "word": "hosts,",
+      "startSec": 25.211,
+      "endSec": 25.697,
+      "startFrame": 756,
+      "endFrame": 771
+    },
+    {
+      "word": "and",
+      "startSec": 26.616,
+      "endSec": 26.848,
+      "startFrame": 798,
+      "endFrame": 805
+    },
+    {
+      "word": "Kubernetes",
+      "startSec": 26.848,
+      "endSec": 27.565,
+      "startFrame": 805,
+      "endFrame": 827
+    },
+    {
+      "word": "for",
+      "startSec": 27.6,
+      "endSec": 27.82,
+      "startFrame": 828,
+      "endFrame": 835
+    },
+    {
+      "word": "auto-scaling",
+      "startSec": 27.901,
+      "endSec": 28.607,
+      "startFrame": 837,
+      "endFrame": 858
+    },
+    {
+      "word": "across",
+      "startSec": 28.653,
+      "endSec": 29.116,
+      "startFrame": 860,
+      "endFrame": 873
+    },
+    {
+      "word": "multi-node",
+      "startSec": 29.139,
+      "endSec": 29.707,
+      "startFrame": 874,
+      "endFrame": 891
+    },
+    {
+      "word": "clusters.",
+      "startSec": 29.753,
+      "endSec": 30.355,
+      "startFrame": 893,
+      "endFrame": 911
+    }
+  ]
+}

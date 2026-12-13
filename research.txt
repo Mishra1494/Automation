@@ -1,0 +1,47 @@
+Research Brief: What is Artificial Intelligence?
+Image: Conceptual AI microchip on a circuit board. Artificial Intelligence (AI) refers to computer systems that perform tasks requiring human-like intelligence, such as recognizing patterns, understanding language, or making decisions. For example, NIST defines an AI system as “a machine-based system that…can make predictions, recommendations, or decisions influencing real or virtual environments”. Similarly, OECD describes an AI system as one that “infers…from the input it receives how to generate outputs such as predictions, content, recommendations, or decisions” that can influence the world. In short, AI involves data-driven inference or learning to accomplish tasks, not just following fixed instructions.
+
+Machine Learning (ML) is a subset of AI. It consists of algorithms that learn from data rather than rely solely on explicit programming. As the OECD explains, ML “allows machines to improve their performance…through exposure to training data” instead of human-written rules. In practice, ML models are trained on datasets so they can recognize patterns and make predictions (e.g. image classifiers or language models).
+
+AI vs. Automation. Not every automatic or “smart-looking” system uses AI. Traditional automation simply follows predefined rules. For instance, a basic elevator controller or timer-based traffic signal operates by rigid logic. As Red Hat puts it, “automation is the machine that executes tasks based on predefined rules, while AI…learns and adapts to make non-rule-based decisions”. In other words, automation gives the same output for the same input (fixed behavior), whereas AI can produce different outputs by learning from new data.
+
+Image: A standard traffic light cycling on red/yellow/green. This traffic light is a good example of non-AI automation: it follows a preset schedule and does not adapt to traffic or learn over time. It “doesn’t follow a script – it writes the script in real time,” as Red Hat says of AI, whereas this signal simply repeats its programmed cycle.
+
+Examples and Counterexamples: AI systems include things like speech assistants, face-recognition apps, recommendation engines, and chatbots – these analyse data (images, text, user behavior) and adapt their output. In contrast, everyday devices like a simple calculator, a digital watch, or a basic elevator are not AI, because they only execute fixed logic. (They are automated, not learning.)
+
+Key Takeaway: Keep in mind that all machine learning is AI, but not all AI is machine learning. AI generally implies learning or inference capabilities; mere programmed rules (no learning) are usually called automation.
+
+Proposed Reel Script & Storyboard
+Hook
+“Your elevator can make decisions. But is that AI?”
+
+Spoken Script (≈45 sec)
+0–4 sec: [Elevator panel lights up with floor numbers] “Your elevator knows which floor to take you to... automatically. But does that mean it’s using AI?”
+4–10 sec: [Elevator moving animation] “Actually, no. Most elevators just follow fixed instructions. They don’t learn or adapt from data – they’re just automated machines.”
+10–16 sec: [Animation of a neural network or data flow] “Real AI systems infer patterns from data. For example, face-recognition on your phone or a chatbot like ChatGPT learn from examples to improve their output.”
+16–22 sec: [Split-screen: Left side shows a calculator or traffic light with “Automation” label; right side shows AI elements (brain icon) with “AI” label] “The difference is rules versus learning. Automation executes the same rules every time, but AI learns and adapts to new inputs.”
+22–30 sec: [On-screen comparison text] “Automation: Fixed rules (if-then).  AI: Data-driven inference.” Voiceover: “As one source explains, automation follows “predefined rules” while AI “learns and adapts”.”
+30–38 sec: [Machine Learning graphic] “Machine Learning – a subset of AI – trains on data to improve. A calculator or fixed-timer traffic light don’t improve themselves at all. Remember: all ML is AI, but not all AI is ML.”
+38–45 sec: [Closing text and logo] “So, in summary: just because a machine acts ‘smart’ doesn’t make it AI. AI means data-driven intelligence, not just automation. Follow for more AI explained simply!”
+Visual Storyboard
+Scene 1 (0–4s): Close-up of an elevator control panel or an elevator interior. On-screen text: “Your Elevator: Smart or Not?” Hook voiceover: “Your elevator knows which floor to take you to... automatically. But does that mean it’s using AI?”
+Scene 2 (4–10s): Animation of the elevator moving between floors. On-screen text: “Just Automation”. Voiceover: “Actually, no. Most elevators just follow fixed instructions. They don’t learn or adapt from data – they’re just automated machines.”
+Scene 3 (10–16s): Abstract animation of data flowing or a simplified neural network graphic. On-screen text: “Real AI = Learning from Data”. Voiceover: “Real AI systems infer patterns from data. For example, face-recognition on your phone or a chatbot like ChatGPT learn from examples to improve their output.”
+Scene 4 (16–22s): Split-screen graphic. Left: an image of a calculator or the traffic light image [38] with label “Automation”. Right: an AI-brain icon or neural net image with label “AI”. Voiceover: “The difference is rules versus learning. Automation executes the same rules every time, but AI learns and adapts to new inputs.”
+Scene 5 (22–30s): On-screen comparison: two bullet points or a table:
+Automation: Fixed if-then rules.
+AI: Data-driven inference.
+On-screen voiceover quote: “Automation follows “predefined rules” while AI “learns and adapts”.” Voiceover continues to explain.
+Scene 6 (30–38s): Animation showing a simple machine learning process (e.g., data ➔ model ➔ prediction). On-screen text: “ML is a subset of AI”. Voiceover: “Machine Learning – a subset of AI – trains on data to improve. A calculator or fixed-timer traffic light don’t improve themselves at all. Remember: all ML is AI, but not all AI is ML.”
+Scene 7 (38–45s): End card with channel branding. On-screen text: “Not all that’s smart is AI” and “Follow @YourHandle for more AI explained!”. Voiceover: “So, just because something acts ‘smart’ doesn’t make it AI. AI means data-driven intelligence, not just automation. Follow for more AI explained simply!”
+Instagram Caption & Hashtags
+Caption:
+“Not every ‘smart’ machine is actually AI! 🤔 A calculator or a basic timer-controlled elevator may seem intelligent, but they simply follow set rules. True AI systems learn and adapt from data to make decisions (like face recognition or chatbots). AI ≠ just automation. Machine Learning (ML) is how many AIs improve, but ML itself is only one part of AI.
+
+Day 1: AI Demystified. Follow us for more bite-sized #AI & #ML explanations! 👩‍💻🔍”
+
+Hashtags:
+#ArtificialIntelligence #MachineLearning #AIExplained #TechEducation #ComputerScience #Automation
+
+Engagement Question
+“Quick Quiz: Is a calculator an example of AI? 🤔✅ or ❌ Share your answer below!”

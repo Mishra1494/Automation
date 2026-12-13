@@ -1,0 +1,1685 @@
+{
+  "id": "ep04-neural-network-learning",
+  "fps": 30,
+  "durationSeconds": 73.229,
+  "durationInFrames": 2197,
+  "audioFile": "audio/ep04-neural-network-learning.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_flash_v2_5+reels-1.36x-loudnorm",
+  "generatedAt": "2026-12-12T15:57:49.672Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_hook": {
+      "id": "s1_hook",
+      "text": "An interviewer asked: How does a neural network actually learn? The candidate replied: Sir, we feed it data and the model makes a prediction. The interviewer smiled and said: Prediction is easy—but how does the model fix its mistakes? That's where the real magic of Deep Learning begins.",
+      "startSec": 0,
+      "endSec": 13.915,
+      "startFrame": 0,
+      "endFrame": 417
+    },
+    "s2_house": {
+      "id": "s2_house",
+      "text": "Imagine you're training a neural network to predict house prices. As inputs, you feed in the area of 1200 square feet, and 3 bedrooms.",
+      "startSec": 14.615,
+      "endSec": 21.069,
+      "startFrame": 438,
+      "endFrame": 632
+    },
+    "s3_forward": {
+      "id": "s3_forward",
+      "text": "These inputs pass through the network's neurons, where calculations happen using weights and biases—and the network predicts a house price of 50 lakhs.",
+      "startSec": 21.512,
+      "endSec": 28.334,
+      "startFrame": 645,
+      "endFrame": 850
+    },
+    "s4_loss": {
+      "id": "s4_loss",
+      "text": "But the actual price is 60 lakhs—meaning there is a 10-lakh difference in the prediction. Now, the Loss Function measures exactly how wrong that prediction is.",
+      "startSec": 28.846,
+      "endSec": 36.845,
+      "startFrame": 865,
+      "endFrame": 1105
+    },
+    "s5_backprop": {
+      "id": "s5_backprop",
+      "text": "Next comes Backpropagation. Using the Chain Rule, it calculates how much each weight contributed to that loss.",
+      "startSec": 37.442,
+      "endSec": 42.914,
+      "startFrame": 1123,
+      "endFrame": 1287
+    },
+    "s6_gd": {
+      "id": "s6_gd",
+      "text": "Then Gradient Descent uses those gradients to update the weights so the loss goes down.",
+      "startSec": 43.196,
+      "endSec": 47.199,
+      "startFrame": 1296,
+      "endFrame": 1416
+    },
+    "s7_loop": {
+      "id": "s7_loop",
+      "text": "The network makes another prediction—and this time it predicts 55 lakhs. During training, this loop repeats over and over: Forward Pass, Loss Calculation, Backpropagation, and Weight Update—gradually adjusting parameters to make better predictions.",
+      "startSec": 47.643,
+      "endSec": 59.954,
+      "startFrame": 1429,
+      "endFrame": 1799
+    },
+    "s8_cta": {
+      "id": "s8_cta",
+      "text": "So remember: Neural Networks don't do magic—they learn from their prediction errors. Now here's the interviewer's final question: What happens to Gradient Descent if the learning rate is set too high? Drop your answer in the comments, and follow mlexplainer for more!",
+      "startSec": 60.082,
+      "endSec": 72.767,
+      "startFrame": 1802,
+      "endFrame": 2183
+    }
+  },
+  "cueOrder": [
+    "s1_hook",
+    "s2_house",
+    "s3_forward",
+    "s4_loss",
+    "s5_backprop",
+    "s6_gd",
+    "s7_loop",
+    "s8_cta"
+  ],
+  "words": [
+    {
+      "word": "An",
+      "startSec": 0,
+      "endSec": 0.111,
+      "startFrame": 0,
+      "endFrame": 3
+    },
+    {
+      "word": "interviewer",
+      "startSec": 0.154,
+      "endSec": 0.521,
+      "startFrame": 5,
+      "endFrame": 16
+    },
+    {
+      "word": "asked:",
+      "startSec": 0.572,
+      "endSec": 0.888,
+      "startFrame": 17,
+      "endFrame": 27
+    },
+    {
+      "word": "How",
+      "startSec": 1.042,
+      "endSec": 1.161,
+      "startFrame": 31,
+      "endFrame": 35
+    },
+    {
+      "word": "does",
+      "startSec": 1.196,
+      "endSec": 1.289,
+      "startFrame": 36,
+      "endFrame": 39
+    },
+    {
+      "word": "a",
+      "startSec": 1.315,
+      "endSec": 1.332,
+      "startFrame": 39,
+      "endFrame": 40
+    },
+    {
+      "word": "neural",
+      "startSec": 1.375,
+      "endSec": 1.562,
+      "startFrame": 41,
+      "endFrame": 47
+    },
+    {
+      "word": "network",
+      "startSec": 1.614,
+      "endSec": 1.887,
+      "startFrame": 48,
+      "endFrame": 57
+    },
+    {
+      "word": "actually",
+      "startSec": 1.938,
+      "endSec": 2.246,
+      "startFrame": 58,
+      "endFrame": 67
+    },
+    {
+      "word": "learn?",
+      "startSec": 2.279,
+      "endSec": 2.612,
+      "startFrame": 68,
+      "endFrame": 78
+    },
+    {
+      "word": "The",
+      "startSec": 2.937,
+      "endSec": 3.031,
+      "startFrame": 88,
+      "endFrame": 91
+    },
+    {
+      "word": "candidate",
+      "startSec": 3.065,
+      "endSec": 3.381,
+      "startFrame": 92,
+      "endFrame": 101
+    },
+    {
+      "word": "replied:",
+      "startSec": 3.407,
+      "endSec": 3.842,
+      "startFrame": 102,
+      "endFrame": 115
+    },
+    {
+      "word": "Sir,",
+      "startSec": 4.124,
+      "endSec": 4.465,
+      "startFrame": 124,
+      "endFrame": 134
+    },
+    {
+      "word": "we",
+      "startSec": 4.67,
+      "endSec": 4.763,
+      "startFrame": 140,
+      "endFrame": 143
+    },
+    {
+      "word": "feed",
+      "startSec": 4.806,
+      "endSec": 4.943,
+      "startFrame": 144,
+      "endFrame": 148
+    },
+    {
+      "word": "it",
+      "startSec": 4.977,
+      "endSec": 5.02,
+      "startFrame": 149,
+      "endFrame": 151
+    },
+    {
+      "word": "data",
+      "startSec": 5.054,
+      "endSec": 5.267,
+      "startFrame": 152,
+      "endFrame": 158
+    },
+    {
+      "word": "and",
+      "startSec": 5.31,
+      "endSec": 5.378,
+      "startFrame": 159,
+      "endFrame": 161
+    },
+    {
+      "word": "the",
+      "startSec": 5.404,
+      "endSec": 5.455,
+      "startFrame": 162,
+      "endFrame": 164
+    },
+    {
+      "word": "model",
+      "startSec": 5.489,
+      "endSec": 5.677,
+      "startFrame": 165,
+      "endFrame": 170
+    },
+    {
+      "word": "makes",
+      "startSec": 5.72,
+      "endSec": 5.856,
+      "startFrame": 172,
+      "endFrame": 176
+    },
+    {
+      "word": "a",
+      "startSec": 5.882,
+      "endSec": 5.899,
+      "startFrame": 176,
+      "endFrame": 177
+    },
+    {
+      "word": "prediction.",
+      "startSec": 5.924,
+      "endSec": 6.428,
+      "startFrame": 178,
+      "endFrame": 193
+    },
+    {
+      "word": "The",
+      "startSec": 7.026,
+      "endSec": 7.12,
+      "startFrame": 211,
+      "endFrame": 214
+    },
+    {
+      "word": "interviewer",
+      "startSec": 7.154,
+      "endSec": 7.478,
+      "startFrame": 215,
+      "endFrame": 224
+    },
+    {
+      "word": "smiled",
+      "startSec": 7.513,
+      "endSec": 7.837,
+      "startFrame": 225,
+      "endFrame": 235
+    },
+    {
+      "word": "and",
+      "startSec": 7.862,
+      "endSec": 7.922,
+      "startFrame": 236,
+      "endFrame": 238
+    },
+    {
+      "word": "said:",
+      "startSec": 7.956,
+      "endSec": 8.298,
+      "startFrame": 239,
+      "endFrame": 249
+    },
+    {
+      "word": "Prediction",
+      "startSec": 8.426,
+      "endSec": 8.767,
+      "startFrame": 253,
+      "endFrame": 263
+    },
+    {
+      "word": "is",
+      "startSec": 8.801,
+      "endSec": 8.861,
+      "startFrame": 264,
+      "endFrame": 266
+    },
+    {
+      "word": "easy—but",
+      "startSec": 8.904,
+      "endSec": 9.868,
+      "startFrame": 267,
+      "endFrame": 296
+    },
+    {
+      "word": "how",
+      "startSec": 9.894,
+      "endSec": 9.962,
+      "startFrame": 297,
+      "endFrame": 299
+    },
+    {
+      "word": "does",
+      "startSec": 9.996,
+      "endSec": 10.09,
+      "startFrame": 300,
+      "endFrame": 303
+    },
+    {
+      "word": "the",
+      "startSec": 10.116,
+      "endSec": 10.167,
+      "startFrame": 303,
+      "endFrame": 305
+    },
+    {
+      "word": "model",
+      "startSec": 10.218,
+      "endSec": 10.466,
+      "startFrame": 307,
+      "endFrame": 314
+    },
+    {
+      "word": "fix",
+      "startSec": 10.526,
+      "endSec": 10.679,
+      "startFrame": 316,
+      "endFrame": 320
+    },
+    {
+      "word": "its",
+      "startSec": 10.731,
+      "endSec": 10.824,
+      "startFrame": 322,
+      "endFrame": 325
+    },
+    {
+      "word": "mistakes?",
+      "startSec": 10.867,
+      "endSec": 11.422,
+      "startFrame": 326,
+      "endFrame": 343
+    },
+    {
+      "word": "That's",
+      "startSec": 11.935,
+      "endSec": 12.131,
+      "startFrame": 358,
+      "endFrame": 364
+    },
+    {
+      "word": "where",
+      "startSec": 12.157,
+      "endSec": 12.285,
+      "startFrame": 365,
+      "endFrame": 369
+    },
+    {
+      "word": "the",
+      "startSec": 12.31,
+      "endSec": 12.37,
+      "startFrame": 369,
+      "endFrame": 371
+    },
+    {
+      "word": "real",
+      "startSec": 12.429,
+      "endSec": 12.609,
+      "startFrame": 373,
+      "endFrame": 378
+    },
+    {
+      "word": "magic",
+      "startSec": 12.66,
+      "endSec": 12.874,
+      "startFrame": 380,
+      "endFrame": 386
+    },
+    {
+      "word": "of",
+      "startSec": 12.907,
+      "endSec": 12.942,
+      "startFrame": 387,
+      "endFrame": 388
+    },
+    {
+      "word": "Deep",
+      "startSec": 12.976,
+      "endSec": 13.096,
+      "startFrame": 389,
+      "endFrame": 393
+    },
+    {
+      "word": "Learning",
+      "startSec": 13.138,
+      "endSec": 13.343,
+      "startFrame": 394,
+      "endFrame": 400
+    },
+    {
+      "word": "begins.",
+      "startSec": 13.385,
+      "endSec": 13.915,
+      "startFrame": 402,
+      "endFrame": 417
+    },
+    {
+      "word": "Imagine",
+      "startSec": 14.615,
+      "endSec": 14.948,
+      "startFrame": 438,
+      "endFrame": 448
+    },
+    {
+      "word": "you're",
+      "startSec": 14.974,
+      "endSec": 15.11,
+      "startFrame": 449,
+      "endFrame": 453
+    },
+    {
+      "word": "training",
+      "startSec": 15.127,
+      "endSec": 15.392,
+      "startFrame": 454,
+      "endFrame": 462
+    },
+    {
+      "word": "a",
+      "startSec": 15.426,
+      "endSec": 15.443,
+      "startFrame": 463,
+      "endFrame": 464
+    },
+    {
+      "word": "neural",
+      "startSec": 15.494,
+      "endSec": 15.69,
+      "startFrame": 465,
+      "endFrame": 471
+    },
+    {
+      "word": "network",
+      "startSec": 15.742,
+      "endSec": 16.032,
+      "startFrame": 472,
+      "endFrame": 481
+    },
+    {
+      "word": "to",
+      "startSec": 16.075,
+      "endSec": 16.126,
+      "startFrame": 482,
+      "endFrame": 484
+    },
+    {
+      "word": "predict",
+      "startSec": 16.177,
+      "endSec": 16.433,
+      "startFrame": 485,
+      "endFrame": 493
+    },
+    {
+      "word": "house",
+      "startSec": 16.468,
+      "endSec": 16.629,
+      "startFrame": 494,
+      "endFrame": 499
+    },
+    {
+      "word": "prices.",
+      "startSec": 16.655,
+      "endSec": 17.142,
+      "startFrame": 500,
+      "endFrame": 514
+    },
+    {
+      "word": "As",
+      "startSec": 17.466,
+      "endSec": 17.586,
+      "startFrame": 524,
+      "endFrame": 528
+    },
+    {
+      "word": "inputs,",
+      "startSec": 17.646,
+      "endSec": 17.962,
+      "startFrame": 529,
+      "endFrame": 539
+    },
+    {
+      "word": "you",
+      "startSec": 17.987,
+      "endSec": 18.073,
+      "startFrame": 540,
+      "endFrame": 542
+    },
+    {
+      "word": "feed",
+      "startSec": 18.14,
+      "endSec": 18.303,
+      "startFrame": 544,
+      "endFrame": 549
+    },
+    {
+      "word": "in",
+      "startSec": 18.337,
+      "endSec": 18.371,
+      "startFrame": 550,
+      "endFrame": 551
+    },
+    {
+      "word": "the",
+      "startSec": 18.405,
+      "endSec": 18.457,
+      "startFrame": 552,
+      "endFrame": 554
+    },
+    {
+      "word": "area",
+      "startSec": 18.499,
+      "endSec": 18.747,
+      "startFrame": 555,
+      "endFrame": 562
+    },
+    {
+      "word": "of",
+      "startSec": 18.807,
+      "endSec": 18.875,
+      "startFrame": 564,
+      "endFrame": 566
+    },
+    {
+      "word": "1200",
+      "startSec": 18.943,
+      "endSec": 19.447,
+      "startFrame": 568,
+      "endFrame": 583
+    },
+    {
+      "word": "square",
+      "startSec": 19.481,
+      "endSec": 19.703,
+      "startFrame": 584,
+      "endFrame": 591
+    },
+    {
+      "word": "feet,",
+      "startSec": 19.746,
+      "endSec": 20.036,
+      "startFrame": 592,
+      "endFrame": 601
+    },
+    {
+      "word": "and",
+      "startSec": 20.147,
+      "endSec": 20.275,
+      "startFrame": 604,
+      "endFrame": 608
+    },
+    {
+      "word": "3",
+      "startSec": 20.343,
+      "endSec": 20.497,
+      "startFrame": 610,
+      "endFrame": 615
+    },
+    {
+      "word": "bedrooms.",
+      "startSec": 20.548,
+      "endSec": 21.069,
+      "startFrame": 616,
+      "endFrame": 632
+    },
+    {
+      "word": "These",
+      "startSec": 21.512,
+      "endSec": 21.718,
+      "startFrame": 645,
+      "endFrame": 652
+    },
+    {
+      "word": "inputs",
+      "startSec": 21.751,
+      "endSec": 22.042,
+      "startFrame": 653,
+      "endFrame": 661
+    },
+    {
+      "word": "pass",
+      "startSec": 22.085,
+      "endSec": 22.307,
+      "startFrame": 663,
+      "endFrame": 669
+    },
+    {
+      "word": "through",
+      "startSec": 22.358,
+      "endSec": 22.554,
+      "startFrame": 671,
+      "endFrame": 677
+    },
+    {
+      "word": "the",
+      "startSec": 22.571,
+      "endSec": 22.623,
+      "startFrame": 677,
+      "endFrame": 679
+    },
+    {
+      "word": "network's",
+      "startSec": 22.657,
+      "endSec": 22.973,
+      "startFrame": 680,
+      "endFrame": 689
+    },
+    {
+      "word": "neurons,",
+      "startSec": 23.015,
+      "endSec": 23.587,
+      "startFrame": 690,
+      "endFrame": 708
+    },
+    {
+      "word": "where",
+      "startSec": 23.673,
+      "endSec": 23.818,
+      "startFrame": 710,
+      "endFrame": 715
+    },
+    {
+      "word": "calculations",
+      "startSec": 23.852,
+      "endSec": 24.39,
+      "startFrame": 716,
+      "endFrame": 732
+    },
+    {
+      "word": "happen",
+      "startSec": 24.432,
+      "endSec": 24.646,
+      "startFrame": 733,
+      "endFrame": 739
+    },
+    {
+      "word": "using",
+      "startSec": 24.705,
+      "endSec": 24.902,
+      "startFrame": 741,
+      "endFrame": 747
+    },
+    {
+      "word": "weights",
+      "startSec": 24.962,
+      "endSec": 25.166,
+      "startFrame": 749,
+      "endFrame": 755
+    },
+    {
+      "word": "and",
+      "startSec": 25.192,
+      "endSec": 25.26,
+      "startFrame": 756,
+      "endFrame": 758
+    },
+    {
+      "word": "biases—and",
+      "startSec": 25.303,
+      "endSec": 26.097,
+      "startFrame": 759,
+      "endFrame": 783
+    },
+    {
+      "word": "the",
+      "startSec": 26.131,
+      "endSec": 26.182,
+      "startFrame": 784,
+      "endFrame": 785
+    },
+    {
+      "word": "network",
+      "startSec": 26.225,
+      "endSec": 26.524,
+      "startFrame": 787,
+      "endFrame": 796
+    },
+    {
+      "word": "predicts",
+      "startSec": 26.584,
+      "endSec": 26.874,
+      "startFrame": 798,
+      "endFrame": 806
+    },
+    {
+      "word": "a",
+      "startSec": 26.908,
+      "endSec": 26.934,
+      "startFrame": 807,
+      "endFrame": 808
+    },
+    {
+      "word": "house",
+      "startSec": 26.985,
+      "endSec": 27.173,
+      "startFrame": 810,
+      "endFrame": 815
+    },
+    {
+      "word": "price",
+      "startSec": 27.199,
+      "endSec": 27.429,
+      "startFrame": 816,
+      "endFrame": 823
+    },
+    {
+      "word": "of",
+      "startSec": 27.454,
+      "endSec": 27.506,
+      "startFrame": 824,
+      "endFrame": 825
+    },
+    {
+      "word": "50",
+      "startSec": 27.557,
+      "endSec": 27.796,
+      "startFrame": 827,
+      "endFrame": 834
+    },
+    {
+      "word": "lakhs.",
+      "startSec": 27.856,
+      "endSec": 28.334,
+      "startFrame": 836,
+      "endFrame": 850
+    },
+    {
+      "word": "But",
+      "startSec": 28.846,
+      "endSec": 28.965,
+      "startFrame": 865,
+      "endFrame": 869
+    },
+    {
+      "word": "the",
+      "startSec": 28.991,
+      "endSec": 29.051,
+      "startFrame": 870,
+      "endFrame": 872
+    },
+    {
+      "word": "actual",
+      "startSec": 29.136,
+      "endSec": 29.469,
+      "startFrame": 874,
+      "endFrame": 884
+    },
+    {
+      "word": "price",
+      "startSec": 29.529,
+      "endSec": 29.938,
+      "startFrame": 886,
+      "endFrame": 898
+    },
+    {
+      "word": "is",
+      "startSec": 29.973,
+      "endSec": 30.092,
+      "startFrame": 899,
+      "endFrame": 903
+    },
+    {
+      "word": "60",
+      "startSec": 30.16,
+      "endSec": 30.399,
+      "startFrame": 905,
+      "endFrame": 912
+    },
+    {
+      "word": "lakhs—meaning",
+      "startSec": 30.46,
+      "endSec": 31.262,
+      "startFrame": 914,
+      "endFrame": 938
+    },
+    {
+      "word": "there",
+      "startSec": 31.296,
+      "endSec": 31.432,
+      "startFrame": 939,
+      "endFrame": 943
+    },
+    {
+      "word": "is",
+      "startSec": 31.467,
+      "endSec": 31.526,
+      "startFrame": 944,
+      "endFrame": 946
+    },
+    {
+      "word": "a",
+      "startSec": 31.569,
+      "endSec": 31.586,
+      "startFrame": 947,
+      "endFrame": 948
+    },
+    {
+      "word": "10-lakh",
+      "startSec": 31.646,
+      "endSec": 32.013,
+      "startFrame": 949,
+      "endFrame": 960
+    },
+    {
+      "word": "difference",
+      "startSec": 32.056,
+      "endSec": 32.363,
+      "startFrame": 962,
+      "endFrame": 971
+    },
+    {
+      "word": "in",
+      "startSec": 32.388,
+      "endSec": 32.44,
+      "startFrame": 972,
+      "endFrame": 973
+    },
+    {
+      "word": "the",
+      "startSec": 32.465,
+      "endSec": 32.517,
+      "startFrame": 974,
+      "endFrame": 976
+    },
+    {
+      "word": "prediction.",
+      "startSec": 32.542,
+      "endSec": 33.097,
+      "startFrame": 976,
+      "endFrame": 993
+    },
+    {
+      "word": "Now,",
+      "startSec": 33.61,
+      "endSec": 33.976,
+      "startFrame": 1008,
+      "endFrame": 1019
+    },
+    {
+      "word": "the",
+      "startSec": 34.062,
+      "endSec": 34.13,
+      "startFrame": 1022,
+      "endFrame": 1024
+    },
+    {
+      "word": "Loss",
+      "startSec": 34.182,
+      "endSec": 34.377,
+      "startFrame": 1025,
+      "endFrame": 1031
+    },
+    {
+      "word": "Function",
+      "startSec": 34.429,
+      "endSec": 34.702,
+      "startFrame": 1033,
+      "endFrame": 1041
+    },
+    {
+      "word": "measures",
+      "startSec": 34.745,
+      "endSec": 35.001,
+      "startFrame": 1042,
+      "endFrame": 1050
+    },
+    {
+      "word": "exactly",
+      "startSec": 35.043,
+      "endSec": 35.41,
+      "startFrame": 1051,
+      "endFrame": 1062
+    },
+    {
+      "word": "how",
+      "startSec": 35.479,
+      "endSec": 35.632,
+      "startFrame": 1064,
+      "endFrame": 1069
+    },
+    {
+      "word": "wrong",
+      "startSec": 35.701,
+      "endSec": 35.914,
+      "startFrame": 1071,
+      "endFrame": 1077
+    },
+    {
+      "word": "that",
+      "startSec": 35.949,
+      "endSec": 36.051,
+      "startFrame": 1078,
+      "endFrame": 1082
+    },
+    {
+      "word": "prediction",
+      "startSec": 36.085,
+      "endSec": 36.41,
+      "startFrame": 1083,
+      "endFrame": 1092
+    },
+    {
+      "word": "is.",
+      "startSec": 36.469,
+      "endSec": 36.845,
+      "startFrame": 1094,
+      "endFrame": 1105
+    },
+    {
+      "word": "Next",
+      "startSec": 37.442,
+      "endSec": 37.656,
+      "startFrame": 1123,
+      "endFrame": 1130
+    },
+    {
+      "word": "comes",
+      "startSec": 37.707,
+      "endSec": 37.912,
+      "startFrame": 1131,
+      "endFrame": 1137
+    },
+    {
+      "word": "Backpropagation.",
+      "startSec": 37.98,
+      "endSec": 38.919,
+      "startFrame": 1139,
+      "endFrame": 1168
+    },
+    {
+      "word": "Using",
+      "startSec": 39.363,
+      "endSec": 39.585,
+      "startFrame": 1181,
+      "endFrame": 1188
+    },
+    {
+      "word": "the",
+      "startSec": 39.628,
+      "endSec": 39.679,
+      "startFrame": 1189,
+      "endFrame": 1190
+    },
+    {
+      "word": "Chain",
+      "startSec": 39.721,
+      "endSec": 39.926,
+      "startFrame": 1192,
+      "endFrame": 1198
+    },
+    {
+      "word": "Rule,",
+      "startSec": 39.995,
+      "endSec": 40.268,
+      "startFrame": 1200,
+      "endFrame": 1208
+    },
+    {
+      "word": "it",
+      "startSec": 40.293,
+      "endSec": 40.362,
+      "startFrame": 1209,
+      "endFrame": 1211
+    },
+    {
+      "word": "calculates",
+      "startSec": 40.396,
+      "endSec": 40.84,
+      "startFrame": 1212,
+      "endFrame": 1225
+    },
+    {
+      "word": "how",
+      "startSec": 40.891,
+      "endSec": 41.036,
+      "startFrame": 1227,
+      "endFrame": 1231
+    },
+    {
+      "word": "much",
+      "startSec": 41.104,
+      "endSec": 41.249,
+      "startFrame": 1233,
+      "endFrame": 1237
+    },
+    {
+      "word": "each",
+      "startSec": 41.31,
+      "endSec": 41.48,
+      "startFrame": 1239,
+      "endFrame": 1244
+    },
+    {
+      "word": "weight",
+      "startSec": 41.523,
+      "endSec": 41.71,
+      "startFrame": 1246,
+      "endFrame": 1251
+    },
+    {
+      "word": "contributed",
+      "startSec": 41.753,
+      "endSec": 42.223,
+      "startFrame": 1253,
+      "endFrame": 1267
+    },
+    {
+      "word": "to",
+      "startSec": 42.257,
+      "endSec": 42.299,
+      "startFrame": 1268,
+      "endFrame": 1269
+    },
+    {
+      "word": "that",
+      "startSec": 42.351,
+      "endSec": 42.462,
+      "startFrame": 1271,
+      "endFrame": 1274
+    },
+    {
+      "word": "loss.",
+      "startSec": 42.513,
+      "endSec": 42.914,
+      "startFrame": 1275,
+      "endFrame": 1287
+    },
+    {
+      "word": "Then",
+      "startSec": 43.196,
+      "endSec": 43.401,
+      "startFrame": 1296,
+      "endFrame": 1302
+    },
+    {
+      "word": "Gradient",
+      "startSec": 43.46,
+      "endSec": 43.802,
+      "startFrame": 1304,
+      "endFrame": 1314
+    },
+    {
+      "word": "Descent",
+      "startSec": 43.845,
+      "endSec": 44.11,
+      "startFrame": 1315,
+      "endFrame": 1323
+    },
+    {
+      "word": "uses",
+      "startSec": 44.169,
+      "endSec": 44.451,
+      "startFrame": 1325,
+      "endFrame": 1334
+    },
+    {
+      "word": "those",
+      "startSec": 44.493,
+      "endSec": 44.673,
+      "startFrame": 1335,
+      "endFrame": 1340
+    },
+    {
+      "word": "gradients",
+      "startSec": 44.707,
+      "endSec": 45.065,
+      "startFrame": 1341,
+      "endFrame": 1352
+    },
+    {
+      "word": "to",
+      "startSec": 45.1,
+      "endSec": 45.168,
+      "startFrame": 1353,
+      "endFrame": 1355
+    },
+    {
+      "word": "update",
+      "startSec": 45.254,
+      "endSec": 45.578,
+      "startFrame": 1358,
+      "endFrame": 1367
+    },
+    {
+      "word": "the",
+      "startSec": 45.604,
+      "endSec": 45.654,
+      "startFrame": 1368,
+      "endFrame": 1370
+    },
+    {
+      "word": "weights",
+      "startSec": 45.697,
+      "endSec": 45.936,
+      "startFrame": 1371,
+      "endFrame": 1378
+    },
+    {
+      "word": "so",
+      "startSec": 46.047,
+      "endSec": 46.167,
+      "startFrame": 1381,
+      "endFrame": 1385
+    },
+    {
+      "word": "the",
+      "startSec": 46.218,
+      "endSec": 46.269,
+      "startFrame": 1387,
+      "endFrame": 1388
+    },
+    {
+      "word": "loss",
+      "startSec": 46.312,
+      "endSec": 46.508,
+      "startFrame": 1389,
+      "endFrame": 1395
+    },
+    {
+      "word": "goes",
+      "startSec": 46.551,
+      "endSec": 46.704,
+      "startFrame": 1397,
+      "endFrame": 1401
+    },
+    {
+      "word": "down.",
+      "startSec": 46.747,
+      "endSec": 47.199,
+      "startFrame": 1402,
+      "endFrame": 1416
+    },
+    {
+      "word": "The",
+      "startSec": 47.643,
+      "endSec": 47.729,
+      "startFrame": 1429,
+      "endFrame": 1432
+    },
+    {
+      "word": "network",
+      "startSec": 47.771,
+      "endSec": 48.036,
+      "startFrame": 1433,
+      "endFrame": 1441
+    },
+    {
+      "word": "makes",
+      "startSec": 48.079,
+      "endSec": 48.224,
+      "startFrame": 1442,
+      "endFrame": 1447
+    },
+    {
+      "word": "another",
+      "startSec": 48.249,
+      "endSec": 48.462,
+      "startFrame": 1447,
+      "endFrame": 1454
+    },
+    {
+      "word": "prediction—and",
+      "startSec": 48.497,
+      "endSec": 49.214,
+      "startFrame": 1455,
+      "endFrame": 1476
+    },
+    {
+      "word": "this",
+      "startSec": 49.249,
+      "endSec": 49.342,
+      "startFrame": 1477,
+      "endFrame": 1480
+    },
+    {
+      "word": "time",
+      "startSec": 49.385,
+      "endSec": 49.658,
+      "startFrame": 1482,
+      "endFrame": 1490
+    },
+    {
+      "word": "it",
+      "startSec": 49.718,
+      "endSec": 49.812,
+      "startFrame": 1492,
+      "endFrame": 1494
+    },
+    {
+      "word": "predicts",
+      "startSec": 49.846,
+      "endSec": 50.102,
+      "startFrame": 1495,
+      "endFrame": 1503
+    },
+    {
+      "word": "55",
+      "startSec": 50.23,
+      "endSec": 50.691,
+      "startFrame": 1507,
+      "endFrame": 1521
+    },
+    {
+      "word": "lakhs.",
+      "startSec": 50.742,
+      "endSec": 51.169,
+      "startFrame": 1522,
+      "endFrame": 1535
+    },
+    {
+      "word": "During",
+      "startSec": 51.408,
+      "endSec": 51.621,
+      "startFrame": 1542,
+      "endFrame": 1549
+    },
+    {
+      "word": "training,",
+      "startSec": 51.664,
+      "endSec": 51.963,
+      "startFrame": 1550,
+      "endFrame": 1559
+    },
+    {
+      "word": "this",
+      "startSec": 51.98,
+      "endSec": 52.108,
+      "startFrame": 1559,
+      "endFrame": 1563
+    },
+    {
+      "word": "loop",
+      "startSec": 52.168,
+      "endSec": 52.321,
+      "startFrame": 1565,
+      "endFrame": 1570
+    },
+    {
+      "word": "repeats",
+      "startSec": 52.381,
+      "endSec": 52.68,
+      "startFrame": 1571,
+      "endFrame": 1580
+    },
+    {
+      "word": "over",
+      "startSec": 52.765,
+      "endSec": 53.004,
+      "startFrame": 1583,
+      "endFrame": 1590
+    },
+    {
+      "word": "and",
+      "startSec": 53.064,
+      "endSec": 53.184,
+      "startFrame": 1592,
+      "endFrame": 1596
+    },
+    {
+      "word": "over:",
+      "startSec": 53.243,
+      "endSec": 53.602,
+      "startFrame": 1597,
+      "endFrame": 1608
+    },
+    {
+      "word": "Forward",
+      "startSec": 53.807,
+      "endSec": 54.114,
+      "startFrame": 1614,
+      "endFrame": 1623
+    },
+    {
+      "word": "Pass,",
+      "startSec": 54.157,
+      "endSec": 54.601,
+      "startFrame": 1625,
+      "endFrame": 1638
+    },
+    {
+      "word": "Loss",
+      "startSec": 54.754,
+      "endSec": 54.968,
+      "startFrame": 1643,
+      "endFrame": 1649
+    },
+    {
+      "word": "Calculation,",
+      "startSec": 55.01,
+      "endSec": 55.625,
+      "startFrame": 1650,
+      "endFrame": 1669
+    },
+    {
+      "word": "Backpropagation,",
+      "startSec": 55.693,
+      "endSec": 56.487,
+      "startFrame": 1671,
+      "endFrame": 1695
+    },
+    {
+      "word": "and",
+      "startSec": 56.615,
+      "endSec": 56.743,
+      "startFrame": 1698,
+      "endFrame": 1702
+    },
+    {
+      "word": "Weight",
+      "startSec": 56.803,
+      "endSec": 56.957,
+      "startFrame": 1704,
+      "endFrame": 1709
+    },
+    {
+      "word": "Update—gradually",
+      "startSec": 56.999,
+      "endSec": 58.058,
+      "startFrame": 1710,
+      "endFrame": 1742
+    },
+    {
+      "word": "adjusting",
+      "startSec": 58.101,
+      "endSec": 58.434,
+      "startFrame": 1743,
+      "endFrame": 1753
+    },
+    {
+      "word": "parameters",
+      "startSec": 58.476,
+      "endSec": 58.86,
+      "startFrame": 1754,
+      "endFrame": 1766
+    },
+    {
+      "word": "to",
+      "startSec": 58.895,
+      "endSec": 58.929,
+      "startFrame": 1767,
+      "endFrame": 1768
+    },
+    {
+      "word": "make",
+      "startSec": 58.98,
+      "endSec": 59.108,
+      "startFrame": 1769,
+      "endFrame": 1773
+    },
+    {
+      "word": "better",
+      "startSec": 59.151,
+      "endSec": 59.33,
+      "startFrame": 1775,
+      "endFrame": 1780
+    },
+    {
+      "word": "predictions.",
+      "startSec": 59.382,
+      "endSec": 59.954,
+      "startFrame": 1781,
+      "endFrame": 1799
+    },
+    {
+      "word": "So",
+      "startSec": 60.082,
+      "endSec": 60.193,
+      "startFrame": 1802,
+      "endFrame": 1806
+    },
+    {
+      "word": "remember:",
+      "startSec": 60.261,
+      "endSec": 60.654,
+      "startFrame": 1808,
+      "endFrame": 1820
+    },
+    {
+      "word": "Neural",
+      "startSec": 60.978,
+      "endSec": 61.2,
+      "startFrame": 1829,
+      "endFrame": 1836
+    },
+    {
+      "word": "Networks",
+      "startSec": 61.243,
+      "endSec": 61.515,
+      "startFrame": 1837,
+      "endFrame": 1845
+    },
+    {
+      "word": "don't",
+      "startSec": 61.567,
+      "endSec": 61.737,
+      "startFrame": 1847,
+      "endFrame": 1852
+    },
+    {
+      "word": "do",
+      "startSec": 61.78,
+      "endSec": 61.883,
+      "startFrame": 1853,
+      "endFrame": 1856
+    },
+    {
+      "word": "magic—they",
+      "startSec": 61.934,
+      "endSec": 62.591,
+      "startFrame": 1858,
+      "endFrame": 1878
+    },
+    {
+      "word": "learn",
+      "startSec": 62.634,
+      "endSec": 62.804,
+      "startFrame": 1879,
+      "endFrame": 1884
+    },
+    {
+      "word": "from",
+      "startSec": 62.848,
+      "endSec": 62.941,
+      "startFrame": 1885,
+      "endFrame": 1888
+    },
+    {
+      "word": "their",
+      "startSec": 62.958,
+      "endSec": 63.052,
+      "startFrame": 1889,
+      "endFrame": 1892
+    },
+    {
+      "word": "prediction",
+      "startSec": 63.078,
+      "endSec": 63.368,
+      "startFrame": 1892,
+      "endFrame": 1901
+    },
+    {
+      "word": "errors.",
+      "startSec": 63.411,
+      "endSec": 63.837,
+      "startFrame": 1902,
+      "endFrame": 1915
+    },
+    {
+      "word": "Now",
+      "startSec": 64.35,
+      "endSec": 64.572,
+      "startFrame": 1930,
+      "endFrame": 1937
+    },
+    {
+      "word": "here's",
+      "startSec": 64.751,
+      "endSec": 64.939,
+      "startFrame": 1943,
+      "endFrame": 1948
+    },
+    {
+      "word": "the",
+      "startSec": 64.973,
+      "endSec": 65.024,
+      "startFrame": 1949,
+      "endFrame": 1951
+    },
+    {
+      "word": "interviewer's",
+      "startSec": 65.067,
+      "endSec": 65.485,
+      "startFrame": 1952,
+      "endFrame": 1965
+    },
+    {
+      "word": "final",
+      "startSec": 65.554,
+      "endSec": 65.818,
+      "startFrame": 1967,
+      "endFrame": 1975
+    },
+    {
+      "word": "question:",
+      "startSec": 65.861,
+      "endSec": 66.322,
+      "startFrame": 1976,
+      "endFrame": 1990
+    },
+    {
+      "word": "What",
+      "startSec": 66.766,
+      "endSec": 66.911,
+      "startFrame": 2003,
+      "endFrame": 2007
+    },
+    {
+      "word": "happens",
+      "startSec": 66.954,
+      "endSec": 67.235,
+      "startFrame": 2009,
+      "endFrame": 2017
+    },
+    {
+      "word": "to",
+      "startSec": 67.278,
+      "endSec": 67.321,
+      "startFrame": 2018,
+      "endFrame": 2020
+    },
+    {
+      "word": "Gradient",
+      "startSec": 67.372,
+      "endSec": 67.637,
+      "startFrame": 2021,
+      "endFrame": 2029
+    },
+    {
+      "word": "Descent",
+      "startSec": 67.671,
+      "endSec": 67.918,
+      "startFrame": 2030,
+      "endFrame": 2038
+    },
+    {
+      "word": "if",
+      "startSec": 67.952,
+      "endSec": 68.012,
+      "startFrame": 2039,
+      "endFrame": 2040
+    },
+    {
+      "word": "the",
+      "startSec": 68.046,
+      "endSec": 68.098,
+      "startFrame": 2041,
+      "endFrame": 2043
+    },
+    {
+      "word": "learning",
+      "startSec": 68.123,
+      "endSec": 68.32,
+      "startFrame": 2044,
+      "endFrame": 2050
+    },
+    {
+      "word": "rate",
+      "startSec": 68.362,
+      "endSec": 68.499,
+      "startFrame": 2051,
+      "endFrame": 2055
+    },
+    {
+      "word": "is",
+      "startSec": 68.524,
+      "endSec": 68.576,
+      "startFrame": 2056,
+      "endFrame": 2057
+    },
+    {
+      "word": "set",
+      "startSec": 68.61,
+      "endSec": 68.746,
+      "startFrame": 2058,
+      "endFrame": 2062
+    },
+    {
+      "word": "too",
+      "startSec": 68.789,
+      "endSec": 68.9,
+      "startFrame": 2064,
+      "endFrame": 2067
+    },
+    {
+      "word": "high?",
+      "startSec": 68.951,
+      "endSec": 69.352,
+      "startFrame": 2069,
+      "endFrame": 2081
+    },
+    {
+      "word": "Drop",
+      "startSec": 70.052,
+      "endSec": 70.24,
+      "startFrame": 2102,
+      "endFrame": 2107
+    },
+    {
+      "word": "your",
+      "startSec": 70.274,
+      "endSec": 70.36,
+      "startFrame": 2108,
+      "endFrame": 2111
+    },
+    {
+      "word": "answer",
+      "startSec": 70.394,
+      "endSec": 70.565,
+      "startFrame": 2112,
+      "endFrame": 2117
+    },
+    {
+      "word": "in",
+      "startSec": 70.599,
+      "endSec": 70.641,
+      "startFrame": 2118,
+      "endFrame": 2119
+    },
+    {
+      "word": "the",
+      "startSec": 70.667,
+      "endSec": 70.718,
+      "startFrame": 2120,
+      "endFrame": 2122
+    },
+    {
+      "word": "comments,",
+      "startSec": 70.744,
+      "endSec": 71.154,
+      "startFrame": 2122,
+      "endFrame": 2135
+    },
+    {
+      "word": "and",
+      "startSec": 71.222,
+      "endSec": 71.333,
+      "startFrame": 2137,
+      "endFrame": 2140
+    },
+    {
+      "word": "follow",
+      "startSec": 71.376,
+      "endSec": 71.598,
+      "startFrame": 2141,
+      "endFrame": 2148
+    },
+    {
+      "word": "mlexplainer",
+      "startSec": 71.683,
+      "endSec": 72.195,
+      "startFrame": 2150,
+      "endFrame": 2166
+    },
+    {
+      "word": "for",
+      "startSec": 72.237,
+      "endSec": 72.315,
+      "startFrame": 2167,
+      "endFrame": 2169
+    },
+    {
+      "word": "more!",
+      "startSec": 72.357,
+      "endSec": 72.767,
+      "startFrame": 2171,
+      "endFrame": 2183
+    }
+  ]
+}

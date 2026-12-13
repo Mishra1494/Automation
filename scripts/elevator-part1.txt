@@ -1,0 +1,7 @@
+[[cue:s1_a]] Is your elevator AI? Many people think so.
+[[cue:s1_b]] A basic elevator follows fixed rules. If button five is pressed, go to floor five.
+[[cue:s2_left]] Automation gives the same output for the same input, every time.
+[[cue:s2_right]] AI learns from data. Your phone's face unlock gets better as it sees more of your face.
+[[cue:s2_highlight]] Automation: fixed if-then rules. AI: learns from examples.
+[[cue:s3_a]] Simple test: does it improve with more data? If not, it's automation.
+[[cue:s3_b]] Automation follows rules. AI learns from data. Comment one device you think is AI.

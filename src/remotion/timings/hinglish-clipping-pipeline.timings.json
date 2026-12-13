@@ -1,0 +1,1695 @@
+{
+  "id": "hinglish-clipping-pipeline",
+  "fps": 30,
+  "durationSeconds": 100.286,
+  "durationInFrames": 3009,
+  "audioFile": "audio/hinglish-clipping-pipeline.mp3",
+  "voiceId": "hi-IN-MadhurNeural",
+  "modelId": "edge-tts:+10%",
+  "generatedAt": "2026-12-05T11:26:29.047Z",
+  "mode": "edge-tts",
+  "cues": {
+    "hook_video": {
+      "id": "hook_video",
+      "text": "Clipping channel start karne ka plan hai?",
+      "startSec": 0,
+      "endSec": 3.504,
+      "startFrame": 0,
+      "endFrame": 105
+    },
+    "hook_repos": {
+      "id": "hook_repos",
+      "text": "Toh pehle ye teen GitHub repositories dekh lo.",
+      "startSec": 3.504,
+      "endSec": 7.392,
+      "startFrame": 105,
+      "endFrame": 222
+    },
+    "hook_flow": {
+      "id": "hook_flow",
+      "text": "Ye teen open-source tools milkar aapka shorts aur reels creation workflow",
+      "startSec": 7.392,
+      "endSec": 13.032,
+      "startFrame": 222,
+      "endFrame": 391
+    },
+    "hook_automate": {
+      "id": "hook_automate",
+      "text": "kafi had tak automate kar sakte hain!",
+      "startSec": 13.032,
+      "endSec": 16.512,
+      "startFrame": 391,
+      "endFrame": 495
+    },
+    "ytdlp_intro": {
+      "id": "ytdlp_intro",
+      "text": "Number ek, YT-DLP.",
+      "startSec": 16.512,
+      "endSec": 19.224,
+      "startFrame": 495,
+      "endFrame": 577
+    },
+    "ytdlp_cmd": {
+      "id": "ytdlp_cmd",
+      "text": "Kisi supported YouTube video ya stream ka link do aur ye uska video download kar sakta hai.",
+      "startSec": 19.224,
+      "endSec": 26.04,
+      "startFrame": 577,
+      "endFrame": 781
+    },
+    "ytdlp_done": {
+      "id": "ytdlp_done",
+      "text": "Matlab editing ke liye raw footage ready.",
+      "startSec": 26.04,
+      "endSec": 29.304,
+      "startFrame": 781,
+      "endFrame": 879
+    },
+    "clips_intro": {
+      "id": "clips_intro",
+      "text": "Number do, Clips.ai.",
+      "startSec": 29.304,
+      "endSec": 32.04,
+      "startFrame": 879,
+      "endFrame": 961
+    },
+    "clips_analyze": {
+      "id": "clips_analyze",
+      "text": "Ye long videos ko analyze karke, transcript ke basis par potential clips identify kar sakta hai,",
+      "startSec": 32.04,
+      "endSec": 39.504,
+      "startFrame": 961,
+      "endFrame": 1185
+    },
+    "clips_trim": {
+      "id": "clips_trim",
+      "text": "unhe trim kar sakta hai aur",
+      "startSec": 39.504,
+      "endSec": 42.288,
+      "startFrame": 1185,
+      "endFrame": 1269
+    },
+    "clips_reframe": {
+      "id": "clips_reframe",
+      "text": "vertical format mein reframe bhi kar sakta hai.",
+      "startSec": 42.288,
+      "endSec": 46.248,
+      "startFrame": 1269,
+      "endFrame": 1387
+    },
+    "postiz_intro": {
+      "id": "postiz_intro",
+      "text": "Number teen, Postiz.",
+      "startSec": 46.248,
+      "endSec": 48.624,
+      "startFrame": 1387,
+      "endFrame": 1459
+    },
+    "postiz_manual": {
+      "id": "postiz_manual",
+      "text": "Ab ready clips ko alag-alag social media platforms par manually upload karne ki zarurat nahi.",
+      "startSec": 48.624,
+      "endSec": 55.152,
+      "startFrame": 1459,
+      "endFrame": 1655
+    },
+    "postiz_schedule": {
+      "id": "postiz_schedule",
+      "text": "Postiz se multiple platforms par posts schedule aur manage kar sakte ho.",
+      "startSec": 55.152,
+      "endSec": 60.648,
+      "startFrame": 1655,
+      "endFrame": 1819
+    },
+    "claude_intro": {
+      "id": "claude_intro",
+      "text": "Lekin asli magic hai Claude Code!",
+      "startSec": 60.648,
+      "endSec": 63.672,
+      "startFrame": 1819,
+      "endFrame": 1910
+    },
+    "claude_prompt": {
+      "id": "claude_prompt",
+      "text": "In teeno repositories ko ek workflow mein integrate karne ke liye, Claude code ko bolo: \"Build an automated video clipping and publishing pipeline using these three repositories.\"",
+      "startSec": 63.672,
+      "endSec": 75.264,
+      "startFrame": 1910,
+      "endFrame": 2258
+    },
+    "claude_pipeline": {
+      "id": "claude_pipeline",
+      "text": "Ye setup karne ke baad aapke paas ek workflow ho sakta hai, jo video download kare, clips generate kare aur publishing ke liye posts prepare ya schedule kare!",
+      "startSec": 75.264,
+      "endSec": 86.16,
+      "startFrame": 2258,
+      "endFrame": 2585
+    },
+    "cta_comment": {
+      "id": "cta_comment",
+      "text": "Teeno GitHub links chahiye? Comment karo \"Clip\".",
+      "startSec": 86.16,
+      "endSec": 90.528,
+      "startFrame": 2585,
+      "endFrame": 2716
+    },
+    "cta_save": {
+      "id": "cta_save",
+      "text": "Video save karo aur apne clipping wale dost ko share kar do.",
+      "startSec": 90.528,
+      "endSec": 95.208,
+      "startFrame": 2716,
+      "endFrame": 2856
+    },
+    "cta_follow": {
+      "id": "cta_follow",
+      "text": "Follow kar lo daily AI automation aur GitHub hacks ke liye!",
+      "startSec": 95.208,
+      "endSec": 99.864,
+      "startFrame": 2856,
+      "endFrame": 2996
+    }
+  },
+  "cueOrder": [
+    "hook_video",
+    "hook_repos",
+    "hook_flow",
+    "hook_automate",
+    "ytdlp_intro",
+    "ytdlp_cmd",
+    "ytdlp_done",
+    "clips_intro",
+    "clips_analyze",
+    "clips_trim",
+    "clips_reframe",
+    "postiz_intro",
+    "postiz_manual",
+    "postiz_schedule",
+    "claude_intro",
+    "claude_prompt",
+    "claude_pipeline",
+    "cta_comment",
+    "cta_save",
+    "cta_follow"
+  ],
+  "words": [
+    {
+      "word": "Clipping",
+      "startSec": 0.095,
+      "endSec": 0.448,
+      "startFrame": 3,
+      "endFrame": 13
+    },
+    {
+      "word": "channel",
+      "startSec": 0.459,
+      "endSec": 0.857,
+      "startFrame": 14,
+      "endFrame": 26
+    },
+    {
+      "word": "start",
+      "startSec": 0.857,
+      "endSec": 1.198,
+      "startFrame": 26,
+      "endFrame": 36
+    },
+    {
+      "word": "karne",
+      "startSec": 1.209,
+      "endSec": 1.505,
+      "startFrame": 36,
+      "endFrame": 45
+    },
+    {
+      "word": "ka",
+      "startSec": 1.505,
+      "endSec": 1.664,
+      "startFrame": 45,
+      "endFrame": 50
+    },
+    {
+      "word": "plan",
+      "startSec": 1.664,
+      "endSec": 1.982,
+      "startFrame": 50,
+      "endFrame": 59
+    },
+    {
+      "word": "hai?",
+      "startSec": 1.982,
+      "endSec": 2.289,
+      "startFrame": 59,
+      "endFrame": 69
+    },
+    {
+      "word": "Toh",
+      "startSec": 3.599,
+      "endSec": 3.724,
+      "startFrame": 108,
+      "endFrame": 112
+    },
+    {
+      "word": "pehle",
+      "startSec": 3.724,
+      "endSec": 4.088,
+      "startFrame": 112,
+      "endFrame": 123
+    },
+    {
+      "word": "ye",
+      "startSec": 4.099,
+      "endSec": 4.315,
+      "startFrame": 123,
+      "endFrame": 129
+    },
+    {
+      "word": "teen",
+      "startSec": 4.327,
+      "endSec": 4.611,
+      "startFrame": 130,
+      "endFrame": 138
+    },
+    {
+      "word": "GitHub",
+      "startSec": 4.656,
+      "endSec": 5.134,
+      "startFrame": 140,
+      "endFrame": 154
+    },
+    {
+      "word": "repositories",
+      "startSec": 5.134,
+      "endSec": 5.895,
+      "startFrame": 154,
+      "endFrame": 177
+    },
+    {
+      "word": "dekh",
+      "startSec": 5.895,
+      "endSec": 6.156,
+      "startFrame": 177,
+      "endFrame": 185
+    },
+    {
+      "word": "lo.",
+      "startSec": 6.179,
+      "endSec": 6.452,
+      "startFrame": 185,
+      "endFrame": 194
+    },
+    {
+      "word": "Ye",
+      "startSec": 7.487,
+      "endSec": 7.692,
+      "startFrame": 225,
+      "endFrame": 231
+    },
+    {
+      "word": "teen",
+      "startSec": 7.703,
+      "endSec": 8.01,
+      "startFrame": 231,
+      "endFrame": 240
+    },
+    {
+      "word": "open-source",
+      "startSec": 8.056,
+      "endSec": 8.76,
+      "startFrame": 242,
+      "endFrame": 263
+    },
+    {
+      "word": "tools",
+      "startSec": 8.772,
+      "endSec": 9.078,
+      "startFrame": 263,
+      "endFrame": 272
+    },
+    {
+      "word": "milkar",
+      "startSec": 9.078,
+      "endSec": 9.499,
+      "startFrame": 272,
+      "endFrame": 285
+    },
+    {
+      "word": "aapka",
+      "startSec": 9.635,
+      "endSec": 10.033,
+      "startFrame": 289,
+      "endFrame": 301
+    },
+    {
+      "word": "shorts",
+      "startSec": 10.044,
+      "endSec": 10.499,
+      "startFrame": 301,
+      "endFrame": 315
+    },
+    {
+      "word": "aur",
+      "startSec": 10.533,
+      "endSec": 10.715,
+      "startFrame": 316,
+      "endFrame": 321
+    },
+    {
+      "word": "reels",
+      "startSec": 10.715,
+      "endSec": 11.022,
+      "startFrame": 321,
+      "endFrame": 331
+    },
+    {
+      "word": "creation",
+      "startSec": 11.033,
+      "endSec": 11.476,
+      "startFrame": 331,
+      "endFrame": 344
+    },
+    {
+      "word": "workflow",
+      "startSec": 11.487,
+      "endSec": 12.135,
+      "startFrame": 345,
+      "endFrame": 364
+    },
+    {
+      "word": "kafi",
+      "startSec": 13.127,
+      "endSec": 13.468,
+      "startFrame": 394,
+      "endFrame": 404
+    },
+    {
+      "word": "had",
+      "startSec": 13.468,
+      "endSec": 13.707,
+      "startFrame": 404,
+      "endFrame": 411
+    },
+    {
+      "word": "tak",
+      "startSec": 13.707,
+      "endSec": 13.923,
+      "startFrame": 411,
+      "endFrame": 418
+    },
+    {
+      "word": "automate",
+      "startSec": 13.957,
+      "endSec": 14.423,
+      "startFrame": 419,
+      "endFrame": 433
+    },
+    {
+      "word": "kar",
+      "startSec": 14.434,
+      "endSec": 14.593,
+      "startFrame": 433,
+      "endFrame": 438
+    },
+    {
+      "word": "sakte",
+      "startSec": 14.593,
+      "endSec": 14.968,
+      "startFrame": 438,
+      "endFrame": 449
+    },
+    {
+      "word": "hain!",
+      "startSec": 14.98,
+      "endSec": 15.673,
+      "startFrame": 449,
+      "endFrame": 470
+    },
+    {
+      "word": "Number",
+      "startSec": 16.607,
+      "endSec": 16.948,
+      "startFrame": 498,
+      "endFrame": 508
+    },
+    {
+      "word": "ek,",
+      "startSec": 17.039,
+      "endSec": 17.289,
+      "startFrame": 511,
+      "endFrame": 519
+    },
+    {
+      "word": "YT-DLP.",
+      "startSec": 17.346,
+      "endSec": 18.301,
+      "startFrame": 520,
+      "endFrame": 549
+    },
+    {
+      "word": "Kisi",
+      "startSec": 19.319,
+      "endSec": 19.569,
+      "startFrame": 580,
+      "endFrame": 587
+    },
+    {
+      "word": "supported",
+      "startSec": 19.569,
+      "endSec": 20.183,
+      "startFrame": 587,
+      "endFrame": 605
+    },
+    {
+      "word": "YouTube",
+      "startSec": 20.183,
+      "endSec": 20.615,
+      "startFrame": 605,
+      "endFrame": 618
+    },
+    {
+      "word": "video",
+      "startSec": 20.626,
+      "endSec": 21.047,
+      "startFrame": 619,
+      "endFrame": 631
+    },
+    {
+      "word": "ya",
+      "startSec": 21.047,
+      "endSec": 21.251,
+      "startFrame": 631,
+      "endFrame": 638
+    },
+    {
+      "word": "stream",
+      "startSec": 21.251,
+      "endSec": 21.581,
+      "startFrame": 638,
+      "endFrame": 647
+    },
+    {
+      "word": "ka",
+      "startSec": 21.604,
+      "endSec": 21.774,
+      "startFrame": 648,
+      "endFrame": 653
+    },
+    {
+      "word": "link",
+      "startSec": 21.774,
+      "endSec": 22.035,
+      "startFrame": 653,
+      "endFrame": 661
+    },
+    {
+      "word": "do",
+      "startSec": 22.035,
+      "endSec": 22.331,
+      "startFrame": 661,
+      "endFrame": 670
+    },
+    {
+      "word": "aur",
+      "startSec": 22.376,
+      "endSec": 22.558,
+      "startFrame": 671,
+      "endFrame": 677
+    },
+    {
+      "word": "ye",
+      "startSec": 22.569,
+      "endSec": 22.763,
+      "startFrame": 677,
+      "endFrame": 683
+    },
+    {
+      "word": "uska",
+      "startSec": 22.865,
+      "endSec": 23.138,
+      "startFrame": 686,
+      "endFrame": 694
+    },
+    {
+      "word": "video",
+      "startSec": 23.149,
+      "endSec": 23.49,
+      "startFrame": 694,
+      "endFrame": 705
+    },
+    {
+      "word": "download",
+      "startSec": 23.49,
+      "endSec": 24.001,
+      "startFrame": 705,
+      "endFrame": 720
+    },
+    {
+      "word": "kar",
+      "startSec": 24.013,
+      "endSec": 24.172,
+      "startFrame": 720,
+      "endFrame": 725
+    },
+    {
+      "word": "sakta",
+      "startSec": 24.172,
+      "endSec": 24.581,
+      "startFrame": 725,
+      "endFrame": 737
+    },
+    {
+      "word": "hai.",
+      "startSec": 24.581,
+      "endSec": 24.854,
+      "startFrame": 737,
+      "endFrame": 746
+    },
+    {
+      "word": "Matlab",
+      "startSec": 26.135,
+      "endSec": 26.545,
+      "startFrame": 784,
+      "endFrame": 796
+    },
+    {
+      "word": "editing",
+      "startSec": 26.601,
+      "endSec": 26.988,
+      "startFrame": 798,
+      "endFrame": 810
+    },
+    {
+      "word": "ke",
+      "startSec": 27.022,
+      "endSec": 27.181,
+      "startFrame": 811,
+      "endFrame": 815
+    },
+    {
+      "word": "liye",
+      "startSec": 27.204,
+      "endSec": 27.431,
+      "startFrame": 816,
+      "endFrame": 823
+    },
+    {
+      "word": "raw",
+      "startSec": 27.431,
+      "endSec": 27.624,
+      "startFrame": 823,
+      "endFrame": 829
+    },
+    {
+      "word": "footage",
+      "startSec": 27.624,
+      "endSec": 28.045,
+      "startFrame": 829,
+      "endFrame": 841
+    },
+    {
+      "word": "ready.",
+      "startSec": 28.045,
+      "endSec": 28.385,
+      "startFrame": 841,
+      "endFrame": 852
+    },
+    {
+      "word": "Number",
+      "startSec": 29.399,
+      "endSec": 29.74,
+      "startFrame": 882,
+      "endFrame": 892
+    },
+    {
+      "word": "do,",
+      "startSec": 29.74,
+      "endSec": 30.377,
+      "startFrame": 892,
+      "endFrame": 911
+    },
+    {
+      "word": "Clips.ai.",
+      "startSec": 30.388,
+      "endSec": 31.161,
+      "startFrame": 912,
+      "endFrame": 935
+    },
+    {
+      "word": "Ye",
+      "startSec": 32.135,
+      "endSec": 32.329,
+      "startFrame": 964,
+      "endFrame": 970
+    },
+    {
+      "word": "long",
+      "startSec": 32.34,
+      "endSec": 32.692,
+      "startFrame": 970,
+      "endFrame": 981
+    },
+    {
+      "word": "videos",
+      "startSec": 32.692,
+      "endSec": 33.181,
+      "startFrame": 981,
+      "endFrame": 995
+    },
+    {
+      "word": "ko",
+      "startSec": 33.181,
+      "endSec": 33.317,
+      "startFrame": 995,
+      "endFrame": 1000
+    },
+    {
+      "word": "analyze",
+      "startSec": 33.34,
+      "endSec": 33.931,
+      "startFrame": 1000,
+      "endFrame": 1018
+    },
+    {
+      "word": "karke,",
+      "startSec": 33.954,
+      "endSec": 34.34,
+      "startFrame": 1019,
+      "endFrame": 1030
+    },
+    {
+      "word": "transcript",
+      "startSec": 34.567,
+      "endSec": 35.147,
+      "startFrame": 1037,
+      "endFrame": 1054
+    },
+    {
+      "word": "ke",
+      "startSec": 35.158,
+      "endSec": 35.306,
+      "startFrame": 1055,
+      "endFrame": 1059
+    },
+    {
+      "word": "basis",
+      "startSec": 35.306,
+      "endSec": 35.715,
+      "startFrame": 1059,
+      "endFrame": 1071
+    },
+    {
+      "word": "par",
+      "startSec": 35.715,
+      "endSec": 35.908,
+      "startFrame": 1071,
+      "endFrame": 1077
+    },
+    {
+      "word": "potential",
+      "startSec": 35.92,
+      "endSec": 36.545,
+      "startFrame": 1078,
+      "endFrame": 1096
+    },
+    {
+      "word": "clips",
+      "startSec": 36.579,
+      "endSec": 36.874,
+      "startFrame": 1097,
+      "endFrame": 1106
+    },
+    {
+      "word": "identify",
+      "startSec": 36.931,
+      "endSec": 37.601,
+      "startFrame": 1108,
+      "endFrame": 1128
+    },
+    {
+      "word": "kar",
+      "startSec": 37.601,
+      "endSec": 37.795,
+      "startFrame": 1128,
+      "endFrame": 1134
+    },
+    {
+      "word": "sakta",
+      "startSec": 37.795,
+      "endSec": 38.181,
+      "startFrame": 1134,
+      "endFrame": 1145
+    },
+    {
+      "word": "hai,",
+      "startSec": 38.181,
+      "endSec": 38.431,
+      "startFrame": 1145,
+      "endFrame": 1153
+    },
+    {
+      "word": "unhe",
+      "startSec": 39.599,
+      "endSec": 39.884,
+      "startFrame": 1188,
+      "endFrame": 1197
+    },
+    {
+      "word": "trim",
+      "startSec": 39.884,
+      "endSec": 40.111,
+      "startFrame": 1197,
+      "endFrame": 1203
+    },
+    {
+      "word": "kar",
+      "startSec": 40.168,
+      "endSec": 40.327,
+      "startFrame": 1205,
+      "endFrame": 1210
+    },
+    {
+      "word": "sakta",
+      "startSec": 40.327,
+      "endSec": 40.713,
+      "startFrame": 1210,
+      "endFrame": 1221
+    },
+    {
+      "word": "hai",
+      "startSec": 40.713,
+      "endSec": 40.94,
+      "startFrame": 1221,
+      "endFrame": 1228
+    },
+    {
+      "word": "aur",
+      "startSec": 41.168,
+      "endSec": 41.361,
+      "startFrame": 1235,
+      "endFrame": 1241
+    },
+    {
+      "word": "vertical",
+      "startSec": 42.383,
+      "endSec": 42.895,
+      "startFrame": 1272,
+      "endFrame": 1287
+    },
+    {
+      "word": "format",
+      "startSec": 42.895,
+      "endSec": 43.338,
+      "startFrame": 1287,
+      "endFrame": 1300
+    },
+    {
+      "word": "mein",
+      "startSec": 43.338,
+      "endSec": 43.497,
+      "startFrame": 1300,
+      "endFrame": 1305
+    },
+    {
+      "word": "reframe",
+      "startSec": 43.497,
+      "endSec": 43.986,
+      "startFrame": 1305,
+      "endFrame": 1320
+    },
+    {
+      "word": "bhi",
+      "startSec": 43.986,
+      "endSec": 44.122,
+      "startFrame": 1320,
+      "endFrame": 1324
+    },
+    {
+      "word": "kar",
+      "startSec": 44.122,
+      "endSec": 44.315,
+      "startFrame": 1324,
+      "endFrame": 1329
+    },
+    {
+      "word": "sakta",
+      "startSec": 44.315,
+      "endSec": 44.702,
+      "startFrame": 1329,
+      "endFrame": 1341
+    },
+    {
+      "word": "hai.",
+      "startSec": 44.702,
+      "endSec": 44.986,
+      "startFrame": 1341,
+      "endFrame": 1350
+    },
+    {
+      "word": "Number",
+      "startSec": 46.343,
+      "endSec": 46.73,
+      "startFrame": 1390,
+      "endFrame": 1402
+    },
+    {
+      "word": "teen,",
+      "startSec": 46.73,
+      "endSec": 47.071,
+      "startFrame": 1402,
+      "endFrame": 1412
+    },
+    {
+      "word": "Postiz.",
+      "startSec": 47.128,
+      "endSec": 47.718,
+      "startFrame": 1414,
+      "endFrame": 1432
+    },
+    {
+      "word": "Ab",
+      "startSec": 48.719,
+      "endSec": 48.901,
+      "startFrame": 1462,
+      "endFrame": 1467
+    },
+    {
+      "word": "ready",
+      "startSec": 48.901,
+      "endSec": 49.208,
+      "startFrame": 1467,
+      "endFrame": 1476
+    },
+    {
+      "word": "clips",
+      "startSec": 49.219,
+      "endSec": 49.583,
+      "startFrame": 1477,
+      "endFrame": 1487
+    },
+    {
+      "word": "ko",
+      "startSec": 49.583,
+      "endSec": 49.697,
+      "startFrame": 1487,
+      "endFrame": 1491
+    },
+    {
+      "word": "alag-alag",
+      "startSec": 49.697,
+      "endSec": 50.242,
+      "startFrame": 1491,
+      "endFrame": 1507
+    },
+    {
+      "word": "social",
+      "startSec": 50.242,
+      "endSec": 50.685,
+      "startFrame": 1507,
+      "endFrame": 1521
+    },
+    {
+      "word": "media",
+      "startSec": 50.685,
+      "endSec": 51.072,
+      "startFrame": 1521,
+      "endFrame": 1532
+    },
+    {
+      "word": "platforms",
+      "startSec": 51.072,
+      "endSec": 51.776,
+      "startFrame": 1532,
+      "endFrame": 1553
+    },
+    {
+      "word": "par",
+      "startSec": 51.776,
+      "endSec": 51.992,
+      "startFrame": 1553,
+      "endFrame": 1560
+    },
+    {
+      "word": "manually",
+      "startSec": 51.992,
+      "endSec": 52.515,
+      "startFrame": 1560,
+      "endFrame": 1575
+    },
+    {
+      "word": "upload",
+      "startSec": 52.538,
+      "endSec": 53.004,
+      "startFrame": 1576,
+      "endFrame": 1590
+    },
+    {
+      "word": "karne",
+      "startSec": 53.015,
+      "endSec": 53.333,
+      "startFrame": 1590,
+      "endFrame": 1600
+    },
+    {
+      "word": "ki",
+      "startSec": 53.333,
+      "endSec": 53.458,
+      "startFrame": 1600,
+      "endFrame": 1604
+    },
+    {
+      "word": "zarurat",
+      "startSec": 53.469,
+      "endSec": 53.867,
+      "startFrame": 1604,
+      "endFrame": 1616
+    },
+    {
+      "word": "nahi.",
+      "startSec": 53.867,
+      "endSec": 54.265,
+      "startFrame": 1616,
+      "endFrame": 1628
+    },
+    {
+      "word": "Postiz",
+      "startSec": 55.247,
+      "endSec": 55.691,
+      "startFrame": 1657,
+      "endFrame": 1671
+    },
+    {
+      "word": "se",
+      "startSec": 55.691,
+      "endSec": 55.838,
+      "startFrame": 1671,
+      "endFrame": 1675
+    },
+    {
+      "word": "multiple",
+      "startSec": 55.838,
+      "endSec": 56.418,
+      "startFrame": 1675,
+      "endFrame": 1693
+    },
+    {
+      "word": "platforms",
+      "startSec": 56.418,
+      "endSec": 57.111,
+      "startFrame": 1693,
+      "endFrame": 1713
+    },
+    {
+      "word": "par",
+      "startSec": 57.111,
+      "endSec": 57.304,
+      "startFrame": 1713,
+      "endFrame": 1719
+    },
+    {
+      "word": "posts",
+      "startSec": 57.304,
+      "endSec": 57.793,
+      "startFrame": 1719,
+      "endFrame": 1734
+    },
+    {
+      "word": "schedule",
+      "startSec": 57.838,
+      "endSec": 58.395,
+      "startFrame": 1735,
+      "endFrame": 1752
+    },
+    {
+      "word": "aur",
+      "startSec": 58.452,
+      "endSec": 58.622,
+      "startFrame": 1754,
+      "endFrame": 1759
+    },
+    {
+      "word": "manage",
+      "startSec": 58.645,
+      "endSec": 58.975,
+      "startFrame": 1759,
+      "endFrame": 1769
+    },
+    {
+      "word": "kar",
+      "startSec": 59.009,
+      "endSec": 59.157,
+      "startFrame": 1770,
+      "endFrame": 1775
+    },
+    {
+      "word": "sakte",
+      "startSec": 59.157,
+      "endSec": 59.52,
+      "startFrame": 1775,
+      "endFrame": 1786
+    },
+    {
+      "word": "ho.",
+      "startSec": 59.52,
+      "endSec": 59.759,
+      "startFrame": 1786,
+      "endFrame": 1793
+    },
+    {
+      "word": "Lekin",
+      "startSec": 60.743,
+      "endSec": 61.153,
+      "startFrame": 1822,
+      "endFrame": 1835
+    },
+    {
+      "word": "asli",
+      "startSec": 61.209,
+      "endSec": 61.573,
+      "startFrame": 1836,
+      "endFrame": 1847
+    },
+    {
+      "word": "magic",
+      "startSec": 61.573,
+      "endSec": 61.937,
+      "startFrame": 1847,
+      "endFrame": 1858
+    },
+    {
+      "word": "hai",
+      "startSec": 61.937,
+      "endSec": 62.141,
+      "startFrame": 1858,
+      "endFrame": 1864
+    },
+    {
+      "word": "Claude",
+      "startSec": 62.153,
+      "endSec": 62.482,
+      "startFrame": 1865,
+      "endFrame": 1874
+    },
+    {
+      "word": "Code!",
+      "startSec": 62.505,
+      "endSec": 62.823,
+      "startFrame": 1875,
+      "endFrame": 1885
+    },
+    {
+      "word": "In",
+      "startSec": 63.767,
+      "endSec": 63.892,
+      "startFrame": 1913,
+      "endFrame": 1917
+    },
+    {
+      "word": "teeno",
+      "startSec": 63.961,
+      "endSec": 64.302,
+      "startFrame": 1919,
+      "endFrame": 1929
+    },
+    {
+      "word": "repositories",
+      "startSec": 64.302,
+      "endSec": 65.063,
+      "startFrame": 1929,
+      "endFrame": 1952
+    },
+    {
+      "word": "ko",
+      "startSec": 65.086,
+      "endSec": 65.233,
+      "startFrame": 1953,
+      "endFrame": 1957
+    },
+    {
+      "word": "ek",
+      "startSec": 65.279,
+      "endSec": 65.495,
+      "startFrame": 1958,
+      "endFrame": 1965
+    },
+    {
+      "word": "workflow",
+      "startSec": 65.495,
+      "endSec": 66.04,
+      "startFrame": 1965,
+      "endFrame": 1981
+    },
+    {
+      "word": "mein",
+      "startSec": 66.04,
+      "endSec": 66.211,
+      "startFrame": 1981,
+      "endFrame": 1986
+    },
+    {
+      "word": "integrate",
+      "startSec": 66.267,
+      "endSec": 66.779,
+      "startFrame": 1988,
+      "endFrame": 2003
+    },
+    {
+      "word": "karne",
+      "startSec": 66.779,
+      "endSec": 67.086,
+      "startFrame": 2003,
+      "endFrame": 2013
+    },
+    {
+      "word": "ke",
+      "startSec": 67.086,
+      "endSec": 67.245,
+      "startFrame": 2013,
+      "endFrame": 2017
+    },
+    {
+      "word": "liye,",
+      "startSec": 67.279,
+      "endSec": 67.529,
+      "startFrame": 2018,
+      "endFrame": 2026
+    },
+    {
+      "word": "Claude",
+      "startSec": 67.79,
+      "endSec": 68.097,
+      "startFrame": 2034,
+      "endFrame": 2043
+    },
+    {
+      "word": "code",
+      "startSec": 68.12,
+      "endSec": 68.392,
+      "startFrame": 2044,
+      "endFrame": 2052
+    },
+    {
+      "word": "ko",
+      "startSec": 68.415,
+      "endSec": 68.563,
+      "startFrame": 2052,
+      "endFrame": 2057
+    },
+    {
+      "word": "bolo:",
+      "startSec": 68.563,
+      "endSec": 68.927,
+      "startFrame": 2057,
+      "endFrame": 2068
+    },
+    {
+      "word": "\"Build",
+      "startSec": 68.983,
+      "endSec": 69.302,
+      "startFrame": 2070,
+      "endFrame": 2079
+    },
+    {
+      "word": "an",
+      "startSec": 69.358,
+      "endSec": 69.54,
+      "startFrame": 2081,
+      "endFrame": 2086
+    },
+    {
+      "word": "automated",
+      "startSec": 69.552,
+      "endSec": 70.177,
+      "startFrame": 2087,
+      "endFrame": 2105
+    },
+    {
+      "word": "video",
+      "startSec": 70.177,
+      "endSec": 70.574,
+      "startFrame": 2105,
+      "endFrame": 2117
+    },
+    {
+      "word": "clipping",
+      "startSec": 70.62,
+      "endSec": 71.086,
+      "startFrame": 2119,
+      "endFrame": 2133
+    },
+    {
+      "word": "and",
+      "startSec": 71.165,
+      "endSec": 71.381,
+      "startFrame": 2135,
+      "endFrame": 2141
+    },
+    {
+      "word": "publishing",
+      "startSec": 71.381,
+      "endSec": 71.938,
+      "startFrame": 2141,
+      "endFrame": 2158
+    },
+    {
+      "word": "pipeline",
+      "startSec": 71.961,
+      "endSec": 72.517,
+      "startFrame": 2159,
+      "endFrame": 2176
+    },
+    {
+      "word": "using",
+      "startSec": 72.517,
+      "endSec": 72.892,
+      "startFrame": 2176,
+      "endFrame": 2187
+    },
+    {
+      "word": "these",
+      "startSec": 72.892,
+      "endSec": 73.222,
+      "startFrame": 2187,
+      "endFrame": 2197
+    },
+    {
+      "word": "three",
+      "startSec": 73.245,
+      "endSec": 73.563,
+      "startFrame": 2197,
+      "endFrame": 2207
+    },
+    {
+      "word": "repositories.\"",
+      "startSec": 73.563,
+      "endSec": 74.381,
+      "startFrame": 2207,
+      "endFrame": 2231
+    },
+    {
+      "word": "Ye",
+      "startSec": 75.359,
+      "endSec": 75.575,
+      "startFrame": 2261,
+      "endFrame": 2267
+    },
+    {
+      "word": "setup",
+      "startSec": 75.575,
+      "endSec": 75.973,
+      "startFrame": 2267,
+      "endFrame": 2279
+    },
+    {
+      "word": "karne",
+      "startSec": 75.996,
+      "endSec": 76.291,
+      "startFrame": 2280,
+      "endFrame": 2289
+    },
+    {
+      "word": "ke",
+      "startSec": 76.291,
+      "endSec": 76.45,
+      "startFrame": 2289,
+      "endFrame": 2294
+    },
+    {
+      "word": "baad",
+      "startSec": 76.45,
+      "endSec": 76.769,
+      "startFrame": 2294,
+      "endFrame": 2303
+    },
+    {
+      "word": "aapke",
+      "startSec": 76.882,
+      "endSec": 77.234,
+      "startFrame": 2306,
+      "endFrame": 2317
+    },
+    {
+      "word": "paas",
+      "startSec": 77.234,
+      "endSec": 77.587,
+      "startFrame": 2317,
+      "endFrame": 2328
+    },
+    {
+      "word": "ek",
+      "startSec": 77.655,
+      "endSec": 77.848,
+      "startFrame": 2330,
+      "endFrame": 2335
+    },
+    {
+      "word": "workflow",
+      "startSec": 77.848,
+      "endSec": 78.416,
+      "startFrame": 2335,
+      "endFrame": 2352
+    },
+    {
+      "word": "ho",
+      "startSec": 78.416,
+      "endSec": 78.564,
+      "startFrame": 2352,
+      "endFrame": 2357
+    },
+    {
+      "word": "sakta",
+      "startSec": 78.564,
+      "endSec": 78.962,
+      "startFrame": 2357,
+      "endFrame": 2369
+    },
+    {
+      "word": "hai,",
+      "startSec": 78.962,
+      "endSec": 79.2,
+      "startFrame": 2369,
+      "endFrame": 2376
+    },
+    {
+      "word": "jo",
+      "startSec": 79.462,
+      "endSec": 79.655,
+      "startFrame": 2384,
+      "endFrame": 2390
+    },
+    {
+      "word": "video",
+      "startSec": 79.655,
+      "endSec": 80.03,
+      "startFrame": 2390,
+      "endFrame": 2401
+    },
+    {
+      "word": "download",
+      "startSec": 80.03,
+      "endSec": 80.541,
+      "startFrame": 2401,
+      "endFrame": 2416
+    },
+    {
+      "word": "kare,",
+      "startSec": 80.553,
+      "endSec": 80.871,
+      "startFrame": 2417,
+      "endFrame": 2426
+    },
+    {
+      "word": "clips",
+      "startSec": 81.064,
+      "endSec": 81.325,
+      "startFrame": 2432,
+      "endFrame": 2440
+    },
+    {
+      "word": "generate",
+      "startSec": 81.348,
+      "endSec": 81.848,
+      "startFrame": 2440,
+      "endFrame": 2455
+    },
+    {
+      "word": "kare",
+      "startSec": 81.848,
+      "endSec": 82.2,
+      "startFrame": 2455,
+      "endFrame": 2466
+    },
+    {
+      "word": "aur",
+      "startSec": 82.325,
+      "endSec": 82.473,
+      "startFrame": 2470,
+      "endFrame": 2474
+    },
+    {
+      "word": "publishing",
+      "startSec": 82.519,
+      "endSec": 83.03,
+      "startFrame": 2476,
+      "endFrame": 2491
+    },
+    {
+      "word": "ke",
+      "startSec": 83.041,
+      "endSec": 83.212,
+      "startFrame": 2491,
+      "endFrame": 2496
+    },
+    {
+      "word": "liye",
+      "startSec": 83.246,
+      "endSec": 83.428,
+      "startFrame": 2497,
+      "endFrame": 2503
+    },
+    {
+      "word": "posts",
+      "startSec": 83.428,
+      "endSec": 83.871,
+      "startFrame": 2503,
+      "endFrame": 2516
+    },
+    {
+      "word": "prepare",
+      "startSec": 83.882,
+      "endSec": 84.348,
+      "startFrame": 2516,
+      "endFrame": 2530
+    },
+    {
+      "word": "ya",
+      "startSec": 84.348,
+      "endSec": 84.519,
+      "startFrame": 2530,
+      "endFrame": 2536
+    },
+    {
+      "word": "schedule",
+      "startSec": 84.519,
+      "endSec": 84.894,
+      "startFrame": 2536,
+      "endFrame": 2547
+    },
+    {
+      "word": "kare!",
+      "startSec": 84.973,
+      "endSec": 85.269,
+      "startFrame": 2549,
+      "endFrame": 2558
+    },
+    {
+      "word": "Teeno",
+      "startSec": 86.255,
+      "endSec": 86.551,
+      "startFrame": 2588,
+      "endFrame": 2597
+    },
+    {
+      "word": "GitHub",
+      "startSec": 86.551,
+      "endSec": 86.96,
+      "startFrame": 2597,
+      "endFrame": 2609
+    },
+    {
+      "word": "links",
+      "startSec": 86.96,
+      "endSec": 87.267,
+      "startFrame": 2609,
+      "endFrame": 2618
+    },
+    {
+      "word": "chahiye?",
+      "startSec": 87.29,
+      "endSec": 87.755,
+      "startFrame": 2619,
+      "endFrame": 2633
+    },
+    {
+      "word": "Comment",
+      "startSec": 88.649,
+      "endSec": 88.967,
+      "startFrame": 2659,
+      "endFrame": 2669
+    },
+    {
+      "word": "karo",
+      "startSec": 88.978,
+      "endSec": 89.285,
+      "startFrame": 2669,
+      "endFrame": 2679
+    },
+    {
+      "word": "\"Clip\".",
+      "startSec": 89.365,
+      "endSec": 89.649,
+      "startFrame": 2681,
+      "endFrame": 2689
+    },
+    {
+      "word": "Video",
+      "startSec": 90.623,
+      "endSec": 91.021,
+      "startFrame": 2719,
+      "endFrame": 2731
+    },
+    {
+      "word": "save",
+      "startSec": 91.021,
+      "endSec": 91.339,
+      "startFrame": 2731,
+      "endFrame": 2740
+    },
+    {
+      "word": "karo",
+      "startSec": 91.339,
+      "endSec": 91.714,
+      "startFrame": 2740,
+      "endFrame": 2751
+    },
+    {
+      "word": "aur",
+      "startSec": 91.737,
+      "endSec": 91.885,
+      "startFrame": 2752,
+      "endFrame": 2757
+    },
+    {
+      "word": "apne",
+      "startSec": 91.976,
+      "endSec": 92.328,
+      "startFrame": 2759,
+      "endFrame": 2770
+    },
+    {
+      "word": "clipping",
+      "startSec": 92.328,
+      "endSec": 92.669,
+      "startFrame": 2770,
+      "endFrame": 2780
+    },
+    {
+      "word": "wale",
+      "startSec": 92.68,
+      "endSec": 92.976,
+      "startFrame": 2780,
+      "endFrame": 2789
+    },
+    {
+      "word": "dost",
+      "startSec": 92.998,
+      "endSec": 93.373,
+      "startFrame": 2790,
+      "endFrame": 2801
+    },
+    {
+      "word": "ko",
+      "startSec": 93.396,
+      "endSec": 93.521,
+      "startFrame": 2802,
+      "endFrame": 2806
+    },
+    {
+      "word": "share",
+      "startSec": 93.521,
+      "endSec": 93.828,
+      "startFrame": 2806,
+      "endFrame": 2815
+    },
+    {
+      "word": "kar",
+      "startSec": 93.828,
+      "endSec": 94.021,
+      "startFrame": 2815,
+      "endFrame": 2821
+    },
+    {
+      "word": "do.",
+      "startSec": 94.021,
+      "endSec": 94.305,
+      "startFrame": 2821,
+      "endFrame": 2829
+    },
+    {
+      "word": "Follow",
+      "startSec": 95.303,
+      "endSec": 95.656,
+      "startFrame": 2859,
+      "endFrame": 2870
+    },
+    {
+      "word": "kar",
+      "startSec": 95.656,
+      "endSec": 95.86,
+      "startFrame": 2870,
+      "endFrame": 2876
+    },
+    {
+      "word": "lo",
+      "startSec": 95.86,
+      "endSec": 96.065,
+      "startFrame": 2876,
+      "endFrame": 2882
+    },
+    {
+      "word": "daily",
+      "startSec": 96.065,
+      "endSec": 96.417,
+      "startFrame": 2882,
+      "endFrame": 2893
+    },
+    {
+      "word": "AI",
+      "startSec": 96.451,
+      "endSec": 96.792,
+      "startFrame": 2894,
+      "endFrame": 2904
+    },
+    {
+      "word": "automation",
+      "startSec": 96.826,
+      "endSec": 97.485,
+      "startFrame": 2905,
+      "endFrame": 2925
+    },
+    {
+      "word": "aur",
+      "startSec": 97.542,
+      "endSec": 97.713,
+      "startFrame": 2926,
+      "endFrame": 2931
+    },
+    {
+      "word": "GitHub",
+      "startSec": 97.724,
+      "endSec": 98.178,
+      "startFrame": 2932,
+      "endFrame": 2945
+    },
+    {
+      "word": "hacks",
+      "startSec": 98.178,
+      "endSec": 98.508,
+      "startFrame": 2945,
+      "endFrame": 2955
+    },
+    {
+      "word": "ke",
+      "startSec": 98.519,
+      "endSec": 98.667,
+      "startFrame": 2956,
+      "endFrame": 2960
+    },
+    {
+      "word": "liye!",
+      "startSec": 98.69,
+      "endSec": 98.951,
+      "startFrame": 2961,
+      "endFrame": 2969
+    }
+  ]
+}

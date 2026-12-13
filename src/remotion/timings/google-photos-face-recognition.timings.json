@@ -1,0 +1,1641 @@
+{
+  "id": "google-photos-face-recognition",
+  "fps": 30,
+  "durationSeconds": 60.333,
+  "durationInFrames": 1810,
+  "audioFile": "audio/google-photos-face-recognition.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_flash_v2_5+reels-1.38x-loudnorm",
+  "generatedAt": "2026-12-06T16:09:20.565Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_question": {
+      "id": "s1_question",
+      "text": "How does Google Photos recognise your face,",
+      "startSec": 0,
+      "endSec": 1.666,
+      "startFrame": 0,
+      "endFrame": 50
+    },
+    "s2_challenge": {
+      "id": "s2_challenge",
+      "text": "even when you're older, wearing glasses, or photographed from a completely different angle?",
+      "startSec": 1.691,
+      "endSec": 4.863,
+      "startFrame": 51,
+      "endFrame": 146
+    },
+    "s3_obvious": {
+      "id": "s3_obvious",
+      "text": "You might think it simply compares your eyes, nose, and mouth with another photo.",
+      "startSec": 5.183,
+      "endSec": 8.262,
+      "startFrame": 155,
+      "endFrame": 248
+    },
+    "s4_appearance": {
+      "id": "s4_appearance",
+      "text": "But think about it. Change the lighting, turn your face sideways, wear glasses, or grow a beard,",
+      "startSec": 8.632,
+      "endSec": 13.621,
+      "startFrame": 259,
+      "endFrame": 409
+    },
+    "s5_failure": {
+      "id": "s5_failure",
+      "text": "and the same face can look completely different. Comparing pictures directly wouldn't be reliable.",
+      "startSec": 13.705,
+      "endSec": 17.853,
+      "startFrame": 411,
+      "endFrame": 536
+    },
+    "s6_ml": {
+      "id": "s6_ml",
+      "text": "This is where machine learning comes in.",
+      "startSec": 18.172,
+      "endSec": 19.654,
+      "startFrame": 545,
+      "endFrame": 590
+    },
+    "s7_embedding": {
+      "id": "s7_embedding",
+      "text": "A face recognition model converts a face into a numerical representation.",
+      "startSec": 19.973,
+      "endSec": 23.271,
+      "startFrame": 599,
+      "endFrame": 698
+    },
+    "s8_intro": {
+      "id": "s8_intro",
+      "text": "In computer vision, this is commonly called a face embedding.",
+      "startSec": 23.641,
+      "endSec": 26.291,
+      "startFrame": 709,
+      "endFrame": 789
+    },
+    "s8_space": {
+      "id": "s8_space",
+      "text": "Think of it like giving every face a position in a huge mathematical space. Faces that belong to the same person should have similar representations, even if the photos look different.",
+      "startSec": 26.611,
+      "endSec": 34.301,
+      "startFrame": 798,
+      "endFrame": 1029
+    },
+    "s9_gphotos": {
+      "id": "s9_gphotos",
+      "text": "Google Photos uses numerical face models to estimate which faces are likely to belong to the same person, then groups those photos together.",
+      "startSec": 35.108,
+      "endSec": 41.123,
+      "startFrame": 1053,
+      "endFrame": 1234
+    },
+    "s10_clues": {
+      "id": "s10_clues",
+      "text": "And here's something even more interesting: Google says it can sometimes use clues like photos taken close together in time or the same clothing to group pictures,",
+      "startSec": 41.561,
+      "endSec": 48.409,
+      "startFrame": 1247,
+      "endFrame": 1452
+    },
+    "s10_hidden": {
+      "id": "s10_hidden",
+      "text": "even when someone's face isn't visible.",
+      "startSec": 48.586,
+      "endSec": 50.092,
+      "startFrame": 1458,
+      "endFrame": 1503
+    },
+    "s11_takeaway": {
+      "id": "s11_takeaway",
+      "text": "So Google Photos isn't searching for an identical picture of your face. It's estimating whether two different pictures represent the same person.",
+      "startSec": 50.681,
+      "endSec": 56.612,
+      "startFrame": 1520,
+      "endFrame": 1698
+    },
+    "s12_closing": {
+      "id": "s12_closing",
+      "text": "That's machine learning working behind a feature you probably use every day.",
+      "startSec": 56.932,
+      "endSec": 59.868,
+      "startFrame": 1708,
+      "endFrame": 1796
+    }
+  },
+  "cueOrder": [
+    "s1_question",
+    "s2_challenge",
+    "s3_obvious",
+    "s4_appearance",
+    "s5_failure",
+    "s6_ml",
+    "s7_embedding",
+    "s8_intro",
+    "s8_space",
+    "s9_gphotos",
+    "s10_clues",
+    "s10_hidden",
+    "s11_takeaway",
+    "s12_closing"
+  ],
+  "words": [
+    {
+      "word": "How",
+      "startSec": 0,
+      "endSec": 0.101,
+      "startFrame": 0,
+      "endFrame": 3
+    },
+    {
+      "word": "does",
+      "startSec": 0.135,
+      "endSec": 0.219,
+      "startFrame": 4,
+      "endFrame": 7
+    },
+    {
+      "word": "Google",
+      "startSec": 0.252,
+      "endSec": 0.463,
+      "startFrame": 8,
+      "endFrame": 14
+    },
+    {
+      "word": "Photos",
+      "startSec": 0.48,
+      "endSec": 0.783,
+      "startFrame": 14,
+      "endFrame": 23
+    },
+    {
+      "word": "recognise",
+      "startSec": 0.841,
+      "endSec": 1.246,
+      "startFrame": 25,
+      "endFrame": 37
+    },
+    {
+      "word": "your",
+      "startSec": 1.27,
+      "endSec": 1.363,
+      "startFrame": 38,
+      "endFrame": 41
+    },
+    {
+      "word": "face,",
+      "startSec": 1.405,
+      "endSec": 1.666,
+      "startFrame": 42,
+      "endFrame": 50
+    },
+    {
+      "word": "even",
+      "startSec": 1.691,
+      "endSec": 1.826,
+      "startFrame": 51,
+      "endFrame": 55
+    },
+    {
+      "word": "when",
+      "startSec": 1.843,
+      "endSec": 1.927,
+      "startFrame": 55,
+      "endFrame": 58
+    },
+    {
+      "word": "you're",
+      "startSec": 1.943,
+      "endSec": 2.07,
+      "startFrame": 58,
+      "endFrame": 62
+    },
+    {
+      "word": "older,",
+      "startSec": 2.095,
+      "endSec": 2.356,
+      "startFrame": 63,
+      "endFrame": 71
+    },
+    {
+      "word": "wearing",
+      "startSec": 2.381,
+      "endSec": 2.6,
+      "startFrame": 71,
+      "endFrame": 78
+    },
+    {
+      "word": "glasses,",
+      "startSec": 2.633,
+      "endSec": 3.054,
+      "startFrame": 79,
+      "endFrame": 92
+    },
+    {
+      "word": "or",
+      "startSec": 3.088,
+      "endSec": 3.164,
+      "startFrame": 93,
+      "endFrame": 95
+    },
+    {
+      "word": "photographed",
+      "startSec": 3.214,
+      "endSec": 3.635,
+      "startFrame": 96,
+      "endFrame": 109
+    },
+    {
+      "word": "from",
+      "startSec": 3.66,
+      "endSec": 3.753,
+      "startFrame": 110,
+      "endFrame": 113
+    },
+    {
+      "word": "a",
+      "startSec": 3.786,
+      "endSec": 3.803,
+      "startFrame": 114,
+      "endFrame": 115
+    },
+    {
+      "word": "completely",
+      "startSec": 3.837,
+      "endSec": 4.182,
+      "startFrame": 115,
+      "endFrame": 125
+    },
+    {
+      "word": "different",
+      "startSec": 4.224,
+      "endSec": 4.443,
+      "startFrame": 127,
+      "endFrame": 133
+    },
+    {
+      "word": "angle?",
+      "startSec": 4.476,
+      "endSec": 4.863,
+      "startFrame": 134,
+      "endFrame": 146
+    },
+    {
+      "word": "You",
+      "startSec": 5.183,
+      "endSec": 5.275,
+      "startFrame": 155,
+      "endFrame": 158
+    },
+    {
+      "word": "might",
+      "startSec": 5.317,
+      "endSec": 5.443,
+      "startFrame": 160,
+      "endFrame": 163
+    },
+    {
+      "word": "think",
+      "startSec": 5.469,
+      "endSec": 5.587,
+      "startFrame": 164,
+      "endFrame": 168
+    },
+    {
+      "word": "it",
+      "startSec": 5.629,
+      "endSec": 5.688,
+      "startFrame": 169,
+      "endFrame": 171
+    },
+    {
+      "word": "simply",
+      "startSec": 5.738,
+      "endSec": 5.957,
+      "startFrame": 172,
+      "endFrame": 179
+    },
+    {
+      "word": "compares",
+      "startSec": 5.991,
+      "endSec": 6.285,
+      "startFrame": 180,
+      "endFrame": 189
+    },
+    {
+      "word": "your",
+      "startSec": 6.327,
+      "endSec": 6.428,
+      "startFrame": 190,
+      "endFrame": 193
+    },
+    {
+      "word": "eyes,",
+      "startSec": 6.47,
+      "endSec": 6.748,
+      "startFrame": 194,
+      "endFrame": 202
+    },
+    {
+      "word": "nose,",
+      "startSec": 6.799,
+      "endSec": 7.076,
+      "startFrame": 204,
+      "endFrame": 212
+    },
+    {
+      "word": "and",
+      "startSec": 7.093,
+      "endSec": 7.151,
+      "startFrame": 213,
+      "endFrame": 215
+    },
+    {
+      "word": "mouth",
+      "startSec": 7.202,
+      "endSec": 7.404,
+      "startFrame": 216,
+      "endFrame": 222
+    },
+    {
+      "word": "with",
+      "startSec": 7.438,
+      "endSec": 7.53,
+      "startFrame": 223,
+      "endFrame": 226
+    },
+    {
+      "word": "another",
+      "startSec": 7.564,
+      "endSec": 7.757,
+      "startFrame": 227,
+      "endFrame": 233
+    },
+    {
+      "word": "photo.",
+      "startSec": 7.791,
+      "endSec": 8.262,
+      "startFrame": 234,
+      "endFrame": 248
+    },
+    {
+      "word": "But",
+      "startSec": 8.632,
+      "endSec": 8.792,
+      "startFrame": 259,
+      "endFrame": 264
+    },
+    {
+      "word": "think",
+      "startSec": 8.901,
+      "endSec": 9.07,
+      "startFrame": 267,
+      "endFrame": 272
+    },
+    {
+      "word": "about",
+      "startSec": 9.104,
+      "endSec": 9.288,
+      "startFrame": 273,
+      "endFrame": 279
+    },
+    {
+      "word": "it.",
+      "startSec": 9.322,
+      "endSec": 9.583,
+      "startFrame": 280,
+      "endFrame": 287
+    },
+    {
+      "word": "Change",
+      "startSec": 9.903,
+      "endSec": 10.197,
+      "startFrame": 297,
+      "endFrame": 306
+    },
+    {
+      "word": "the",
+      "startSec": 10.23,
+      "endSec": 10.281,
+      "startFrame": 307,
+      "endFrame": 308
+    },
+    {
+      "word": "lighting,",
+      "startSec": 10.332,
+      "endSec": 10.744,
+      "startFrame": 310,
+      "endFrame": 322
+    },
+    {
+      "word": "turn",
+      "startSec": 10.803,
+      "endSec": 10.971,
+      "startFrame": 324,
+      "endFrame": 329
+    },
+    {
+      "word": "your",
+      "startSec": 11.004,
+      "endSec": 11.089,
+      "startFrame": 330,
+      "endFrame": 333
+    },
+    {
+      "word": "face",
+      "startSec": 11.122,
+      "endSec": 11.307,
+      "startFrame": 334,
+      "endFrame": 339
+    },
+    {
+      "word": "sideways,",
+      "startSec": 11.341,
+      "endSec": 11.972,
+      "startFrame": 340,
+      "endFrame": 359
+    },
+    {
+      "word": "wear",
+      "startSec": 12.04,
+      "endSec": 12.216,
+      "startFrame": 361,
+      "endFrame": 366
+    },
+    {
+      "word": "glasses,",
+      "startSec": 12.258,
+      "endSec": 12.721,
+      "startFrame": 368,
+      "endFrame": 382
+    },
+    {
+      "word": "or",
+      "startSec": 12.763,
+      "endSec": 12.864,
+      "startFrame": 383,
+      "endFrame": 386
+    },
+    {
+      "word": "grow",
+      "startSec": 12.914,
+      "endSec": 13.066,
+      "startFrame": 387,
+      "endFrame": 392
+    },
+    {
+      "word": "a",
+      "startSec": 13.108,
+      "endSec": 13.133,
+      "startFrame": 393,
+      "endFrame": 394
+    },
+    {
+      "word": "beard,",
+      "startSec": 13.192,
+      "endSec": 13.621,
+      "startFrame": 396,
+      "endFrame": 409
+    },
+    {
+      "word": "and",
+      "startSec": 13.705,
+      "endSec": 13.807,
+      "startFrame": 411,
+      "endFrame": 414
+    },
+    {
+      "word": "the",
+      "startSec": 13.84,
+      "endSec": 13.891,
+      "startFrame": 415,
+      "endFrame": 417
+    },
+    {
+      "word": "same",
+      "startSec": 13.924,
+      "endSec": 14.109,
+      "startFrame": 418,
+      "endFrame": 423
+    },
+    {
+      "word": "face",
+      "startSec": 14.151,
+      "endSec": 14.345,
+      "startFrame": 425,
+      "endFrame": 430
+    },
+    {
+      "word": "can",
+      "startSec": 14.37,
+      "endSec": 14.454,
+      "startFrame": 431,
+      "endFrame": 434
+    },
+    {
+      "word": "look",
+      "startSec": 14.488,
+      "endSec": 14.614,
+      "startFrame": 435,
+      "endFrame": 438
+    },
+    {
+      "word": "completely",
+      "startSec": 14.656,
+      "endSec": 15.068,
+      "startFrame": 440,
+      "endFrame": 452
+    },
+    {
+      "word": "different.",
+      "startSec": 15.11,
+      "endSec": 15.514,
+      "startFrame": 453,
+      "endFrame": 465
+    },
+    {
+      "word": "Comparing",
+      "startSec": 15.834,
+      "endSec": 16.196,
+      "startFrame": 475,
+      "endFrame": 486
+    },
+    {
+      "word": "pictures",
+      "startSec": 16.238,
+      "endSec": 16.482,
+      "startFrame": 487,
+      "endFrame": 494
+    },
+    {
+      "word": "directly",
+      "startSec": 16.515,
+      "endSec": 16.86,
+      "startFrame": 495,
+      "endFrame": 506
+    },
+    {
+      "word": "wouldn't",
+      "startSec": 16.911,
+      "endSec": 17.13,
+      "startFrame": 507,
+      "endFrame": 514
+    },
+    {
+      "word": "be",
+      "startSec": 17.163,
+      "endSec": 17.281,
+      "startFrame": 515,
+      "endFrame": 518
+    },
+    {
+      "word": "reliable.",
+      "startSec": 17.34,
+      "endSec": 17.853,
+      "startFrame": 520,
+      "endFrame": 536
+    },
+    {
+      "word": "This",
+      "startSec": 18.172,
+      "endSec": 18.341,
+      "startFrame": 545,
+      "endFrame": 550
+    },
+    {
+      "word": "is",
+      "startSec": 18.383,
+      "endSec": 18.442,
+      "startFrame": 551,
+      "endFrame": 553
+    },
+    {
+      "word": "where",
+      "startSec": 18.475,
+      "endSec": 18.61,
+      "startFrame": 554,
+      "endFrame": 558
+    },
+    {
+      "word": "machine",
+      "startSec": 18.644,
+      "endSec": 18.913,
+      "startFrame": 559,
+      "endFrame": 567
+    },
+    {
+      "word": "learning",
+      "startSec": 18.947,
+      "endSec": 19.149,
+      "startFrame": 568,
+      "endFrame": 574
+    },
+    {
+      "word": "comes",
+      "startSec": 19.191,
+      "endSec": 19.359,
+      "startFrame": 576,
+      "endFrame": 581
+    },
+    {
+      "word": "in.",
+      "startSec": 19.401,
+      "endSec": 19.654,
+      "startFrame": 582,
+      "endFrame": 590
+    },
+    {
+      "word": "A",
+      "startSec": 19.973,
+      "endSec": 20.032,
+      "startFrame": 599,
+      "endFrame": 601
+    },
+    {
+      "word": "face",
+      "startSec": 20.099,
+      "endSec": 20.293,
+      "startFrame": 603,
+      "endFrame": 609
+    },
+    {
+      "word": "recognition",
+      "startSec": 20.335,
+      "endSec": 20.756,
+      "startFrame": 610,
+      "endFrame": 623
+    },
+    {
+      "word": "model",
+      "startSec": 20.806,
+      "endSec": 21.041,
+      "startFrame": 624,
+      "endFrame": 631
+    },
+    {
+      "word": "converts",
+      "startSec": 21.092,
+      "endSec": 21.395,
+      "startFrame": 633,
+      "endFrame": 642
+    },
+    {
+      "word": "a",
+      "startSec": 21.428,
+      "endSec": 21.446,
+      "startFrame": 643,
+      "endFrame": 644
+    },
+    {
+      "word": "face",
+      "startSec": 21.488,
+      "endSec": 21.714,
+      "startFrame": 645,
+      "endFrame": 651
+    },
+    {
+      "word": "into",
+      "startSec": 21.749,
+      "endSec": 21.9,
+      "startFrame": 652,
+      "endFrame": 657
+    },
+    {
+      "word": "a",
+      "startSec": 21.984,
+      "endSec": 22.009,
+      "startFrame": 660,
+      "endFrame": 661
+    },
+    {
+      "word": "numerical",
+      "startSec": 22.068,
+      "endSec": 22.43,
+      "startFrame": 662,
+      "endFrame": 673
+    },
+    {
+      "word": "representation.",
+      "startSec": 22.472,
+      "endSec": 23.271,
+      "startFrame": 674,
+      "endFrame": 698
+    },
+    {
+      "word": "In",
+      "startSec": 23.641,
+      "endSec": 23.759,
+      "startFrame": 709,
+      "endFrame": 713
+    },
+    {
+      "word": "computer",
+      "startSec": 23.801,
+      "endSec": 24.104,
+      "startFrame": 714,
+      "endFrame": 723
+    },
+    {
+      "word": "vision,",
+      "startSec": 24.146,
+      "endSec": 24.525,
+      "startFrame": 724,
+      "endFrame": 736
+    },
+    {
+      "word": "this",
+      "startSec": 24.609,
+      "endSec": 24.735,
+      "startFrame": 738,
+      "endFrame": 742
+    },
+    {
+      "word": "is",
+      "startSec": 24.777,
+      "endSec": 24.836,
+      "startFrame": 743,
+      "endFrame": 745
+    },
+    {
+      "word": "commonly",
+      "startSec": 24.886,
+      "endSec": 25.181,
+      "startFrame": 747,
+      "endFrame": 755
+    },
+    {
+      "word": "called",
+      "startSec": 25.223,
+      "endSec": 25.425,
+      "startFrame": 757,
+      "endFrame": 763
+    },
+    {
+      "word": "a",
+      "startSec": 25.45,
+      "endSec": 25.467,
+      "startFrame": 764,
+      "endFrame": 765
+    },
+    {
+      "word": "face",
+      "startSec": 25.517,
+      "endSec": 25.762,
+      "startFrame": 766,
+      "endFrame": 773
+    },
+    {
+      "word": "embedding.",
+      "startSec": 25.786,
+      "endSec": 26.291,
+      "startFrame": 774,
+      "endFrame": 789
+    },
+    {
+      "word": "Think",
+      "startSec": 26.611,
+      "endSec": 26.771,
+      "startFrame": 798,
+      "endFrame": 803
+    },
+    {
+      "word": "of",
+      "startSec": 26.813,
+      "endSec": 26.846,
+      "startFrame": 804,
+      "endFrame": 805
+    },
+    {
+      "word": "it",
+      "startSec": 26.88,
+      "endSec": 26.93,
+      "startFrame": 806,
+      "endFrame": 808
+    },
+    {
+      "word": "like",
+      "startSec": 26.972,
+      "endSec": 27.099,
+      "startFrame": 809,
+      "endFrame": 813
+    },
+    {
+      "word": "giving",
+      "startSec": 27.141,
+      "endSec": 27.343,
+      "startFrame": 814,
+      "endFrame": 820
+    },
+    {
+      "word": "every",
+      "startSec": 27.427,
+      "endSec": 27.68,
+      "startFrame": 823,
+      "endFrame": 830
+    },
+    {
+      "word": "face",
+      "startSec": 27.738,
+      "endSec": 27.949,
+      "startFrame": 832,
+      "endFrame": 838
+    },
+    {
+      "word": "a",
+      "startSec": 27.974,
+      "endSec": 27.999,
+      "startFrame": 839,
+      "endFrame": 840
+    },
+    {
+      "word": "position",
+      "startSec": 28.05,
+      "endSec": 28.386,
+      "startFrame": 842,
+      "endFrame": 852
+    },
+    {
+      "word": "in",
+      "startSec": 28.437,
+      "endSec": 28.496,
+      "startFrame": 853,
+      "endFrame": 855
+    },
+    {
+      "word": "a",
+      "startSec": 28.529,
+      "endSec": 28.546,
+      "startFrame": 856,
+      "endFrame": 857
+    },
+    {
+      "word": "huge",
+      "startSec": 28.605,
+      "endSec": 28.883,
+      "startFrame": 858,
+      "endFrame": 866
+    },
+    {
+      "word": "mathematical",
+      "startSec": 28.925,
+      "endSec": 29.37,
+      "startFrame": 868,
+      "endFrame": 881
+    },
+    {
+      "word": "space.",
+      "startSec": 29.412,
+      "endSec": 29.825,
+      "startFrame": 882,
+      "endFrame": 895
+    },
+    {
+      "word": "Faces",
+      "startSec": 30.102,
+      "endSec": 30.372,
+      "startFrame": 903,
+      "endFrame": 911
+    },
+    {
+      "word": "that",
+      "startSec": 30.397,
+      "endSec": 30.489,
+      "startFrame": 912,
+      "endFrame": 915
+    },
+    {
+      "word": "belong",
+      "startSec": 30.523,
+      "endSec": 30.759,
+      "startFrame": 916,
+      "endFrame": 923
+    },
+    {
+      "word": "to",
+      "startSec": 30.809,
+      "endSec": 30.843,
+      "startFrame": 924,
+      "endFrame": 925
+    },
+    {
+      "word": "the",
+      "startSec": 30.885,
+      "endSec": 30.936,
+      "startFrame": 927,
+      "endFrame": 928
+    },
+    {
+      "word": "same",
+      "startSec": 30.978,
+      "endSec": 31.162,
+      "startFrame": 929,
+      "endFrame": 935
+    },
+    {
+      "word": "person",
+      "startSec": 31.196,
+      "endSec": 31.457,
+      "startFrame": 936,
+      "endFrame": 944
+    },
+    {
+      "word": "should",
+      "startSec": 31.507,
+      "endSec": 31.633,
+      "startFrame": 945,
+      "endFrame": 949
+    },
+    {
+      "word": "have",
+      "startSec": 31.659,
+      "endSec": 31.76,
+      "startFrame": 950,
+      "endFrame": 953
+    },
+    {
+      "word": "similar",
+      "startSec": 31.802,
+      "endSec": 32.063,
+      "startFrame": 954,
+      "endFrame": 962
+    },
+    {
+      "word": "representations,",
+      "startSec": 32.105,
+      "endSec": 32.828,
+      "startFrame": 963,
+      "endFrame": 985
+    },
+    {
+      "word": "even",
+      "startSec": 33.064,
+      "endSec": 33.249,
+      "startFrame": 992,
+      "endFrame": 997
+    },
+    {
+      "word": "if",
+      "startSec": 33.274,
+      "endSec": 33.333,
+      "startFrame": 998,
+      "endFrame": 1000
+    },
+    {
+      "word": "the",
+      "startSec": 33.367,
+      "endSec": 33.417,
+      "startFrame": 1001,
+      "endFrame": 1003
+    },
+    {
+      "word": "photos",
+      "startSec": 33.443,
+      "endSec": 33.737,
+      "startFrame": 1003,
+      "endFrame": 1012
+    },
+    {
+      "word": "look",
+      "startSec": 33.77,
+      "endSec": 33.888,
+      "startFrame": 1013,
+      "endFrame": 1017
+    },
+    {
+      "word": "different.",
+      "startSec": 33.922,
+      "endSec": 34.301,
+      "startFrame": 1018,
+      "endFrame": 1029
+    },
+    {
+      "word": "Google",
+      "startSec": 35.108,
+      "endSec": 35.369,
+      "startFrame": 1053,
+      "endFrame": 1061
+    },
+    {
+      "word": "Photos",
+      "startSec": 35.386,
+      "endSec": 35.697,
+      "startFrame": 1062,
+      "endFrame": 1071
+    },
+    {
+      "word": "uses",
+      "startSec": 35.756,
+      "endSec": 36,
+      "startFrame": 1073,
+      "endFrame": 1080
+    },
+    {
+      "word": "numerical",
+      "startSec": 36.051,
+      "endSec": 36.412,
+      "startFrame": 1082,
+      "endFrame": 1092
+    },
+    {
+      "word": "face",
+      "startSec": 36.463,
+      "endSec": 36.648,
+      "startFrame": 1094,
+      "endFrame": 1099
+    },
+    {
+      "word": "models",
+      "startSec": 36.681,
+      "endSec": 36.925,
+      "startFrame": 1100,
+      "endFrame": 1108
+    },
+    {
+      "word": "to",
+      "startSec": 36.967,
+      "endSec": 37.009,
+      "startFrame": 1109,
+      "endFrame": 1110
+    },
+    {
+      "word": "estimate",
+      "startSec": 37.068,
+      "endSec": 37.388,
+      "startFrame": 1112,
+      "endFrame": 1122
+    },
+    {
+      "word": "which",
+      "startSec": 37.413,
+      "endSec": 37.573,
+      "startFrame": 1122,
+      "endFrame": 1127
+    },
+    {
+      "word": "faces",
+      "startSec": 37.615,
+      "endSec": 37.885,
+      "startFrame": 1128,
+      "endFrame": 1137
+    },
+    {
+      "word": "are",
+      "startSec": 37.918,
+      "endSec": 38.002,
+      "startFrame": 1138,
+      "endFrame": 1140
+    },
+    {
+      "word": "likely",
+      "startSec": 38.036,
+      "endSec": 38.288,
+      "startFrame": 1141,
+      "endFrame": 1149
+    },
+    {
+      "word": "to",
+      "startSec": 38.314,
+      "endSec": 38.347,
+      "startFrame": 1149,
+      "endFrame": 1150
+    },
+    {
+      "word": "belong",
+      "startSec": 38.389,
+      "endSec": 38.599,
+      "startFrame": 1152,
+      "endFrame": 1158
+    },
+    {
+      "word": "to",
+      "startSec": 38.642,
+      "endSec": 38.675,
+      "startFrame": 1159,
+      "endFrame": 1160
+    },
+    {
+      "word": "the",
+      "startSec": 38.717,
+      "endSec": 38.768,
+      "startFrame": 1162,
+      "endFrame": 1163
+    },
+    {
+      "word": "same",
+      "startSec": 38.801,
+      "endSec": 38.995,
+      "startFrame": 1164,
+      "endFrame": 1170
+    },
+    {
+      "word": "person,",
+      "startSec": 39.029,
+      "endSec": 39.441,
+      "startFrame": 1171,
+      "endFrame": 1183
+    },
+    {
+      "word": "then",
+      "startSec": 39.677,
+      "endSec": 39.82,
+      "startFrame": 1190,
+      "endFrame": 1195
+    },
+    {
+      "word": "groups",
+      "startSec": 39.878,
+      "endSec": 40.139,
+      "startFrame": 1196,
+      "endFrame": 1204
+    },
+    {
+      "word": "those",
+      "startSec": 40.181,
+      "endSec": 40.349,
+      "startFrame": 1205,
+      "endFrame": 1210
+    },
+    {
+      "word": "photos",
+      "startSec": 40.367,
+      "endSec": 40.661,
+      "startFrame": 1211,
+      "endFrame": 1220
+    },
+    {
+      "word": "together.",
+      "startSec": 40.694,
+      "endSec": 41.123,
+      "startFrame": 1221,
+      "endFrame": 1234
+    },
+    {
+      "word": "And",
+      "startSec": 41.561,
+      "endSec": 41.67,
+      "startFrame": 1247,
+      "endFrame": 1250
+    },
+    {
+      "word": "here's",
+      "startSec": 41.712,
+      "endSec": 41.847,
+      "startFrame": 1251,
+      "endFrame": 1255
+    },
+    {
+      "word": "something",
+      "startSec": 41.864,
+      "endSec": 42.083,
+      "startFrame": 1256,
+      "endFrame": 1262
+    },
+    {
+      "word": "even",
+      "startSec": 42.125,
+      "endSec": 42.259,
+      "startFrame": 1264,
+      "endFrame": 1268
+    },
+    {
+      "word": "more",
+      "startSec": 42.293,
+      "endSec": 42.445,
+      "startFrame": 1269,
+      "endFrame": 1273
+    },
+    {
+      "word": "interesting:",
+      "startSec": 42.478,
+      "endSec": 42.924,
+      "startFrame": 1274,
+      "endFrame": 1288
+    },
+    {
+      "word": "Google",
+      "startSec": 43.243,
+      "endSec": 43.513,
+      "startFrame": 1297,
+      "endFrame": 1305
+    },
+    {
+      "word": "says",
+      "startSec": 43.538,
+      "endSec": 43.69,
+      "startFrame": 1306,
+      "endFrame": 1311
+    },
+    {
+      "word": "it",
+      "startSec": 43.732,
+      "endSec": 43.783,
+      "startFrame": 1312,
+      "endFrame": 1313
+    },
+    {
+      "word": "can",
+      "startSec": 43.807,
+      "endSec": 43.891,
+      "startFrame": 1314,
+      "endFrame": 1317
+    },
+    {
+      "word": "sometimes",
+      "startSec": 43.933,
+      "endSec": 44.312,
+      "startFrame": 1318,
+      "endFrame": 1329
+    },
+    {
+      "word": "use",
+      "startSec": 44.371,
+      "endSec": 44.539,
+      "startFrame": 1331,
+      "endFrame": 1336
+    },
+    {
+      "word": "clues",
+      "startSec": 44.581,
+      "endSec": 44.884,
+      "startFrame": 1337,
+      "endFrame": 1347
+    },
+    {
+      "word": "like",
+      "startSec": 44.935,
+      "endSec": 45.07,
+      "startFrame": 1348,
+      "endFrame": 1352
+    },
+    {
+      "word": "photos",
+      "startSec": 45.095,
+      "endSec": 45.422,
+      "startFrame": 1353,
+      "endFrame": 1363
+    },
+    {
+      "word": "taken",
+      "startSec": 45.457,
+      "endSec": 45.65,
+      "startFrame": 1364,
+      "endFrame": 1370
+    },
+    {
+      "word": "close",
+      "startSec": 45.692,
+      "endSec": 45.886,
+      "startFrame": 1371,
+      "endFrame": 1377
+    },
+    {
+      "word": "together",
+      "startSec": 45.902,
+      "endSec": 46.155,
+      "startFrame": 1377,
+      "endFrame": 1385
+    },
+    {
+      "word": "in",
+      "startSec": 46.205,
+      "endSec": 46.264,
+      "startFrame": 1386,
+      "endFrame": 1388
+    },
+    {
+      "word": "time",
+      "startSec": 46.314,
+      "endSec": 46.693,
+      "startFrame": 1389,
+      "endFrame": 1401
+    },
+    {
+      "word": "or",
+      "startSec": 46.87,
+      "endSec": 46.954,
+      "startFrame": 1406,
+      "endFrame": 1409
+    },
+    {
+      "word": "the",
+      "startSec": 46.988,
+      "endSec": 47.038,
+      "startFrame": 1410,
+      "endFrame": 1411
+    },
+    {
+      "word": "same",
+      "startSec": 47.072,
+      "endSec": 47.24,
+      "startFrame": 1412,
+      "endFrame": 1417
+    },
+    {
+      "word": "clothing",
+      "startSec": 47.282,
+      "endSec": 47.619,
+      "startFrame": 1418,
+      "endFrame": 1429
+    },
+    {
+      "word": "to",
+      "startSec": 47.661,
+      "endSec": 47.703,
+      "startFrame": 1430,
+      "endFrame": 1431
+    },
+    {
+      "word": "group",
+      "startSec": 47.745,
+      "endSec": 47.888,
+      "startFrame": 1432,
+      "endFrame": 1437
+    },
+    {
+      "word": "pictures,",
+      "startSec": 47.93,
+      "endSec": 48.409,
+      "startFrame": 1438,
+      "endFrame": 1452
+    },
+    {
+      "word": "even",
+      "startSec": 48.586,
+      "endSec": 48.738,
+      "startFrame": 1458,
+      "endFrame": 1462
+    },
+    {
+      "word": "when",
+      "startSec": 48.771,
+      "endSec": 48.872,
+      "startFrame": 1463,
+      "endFrame": 1466
+    },
+    {
+      "word": "someone's",
+      "startSec": 48.914,
+      "endSec": 49.183,
+      "startFrame": 1467,
+      "endFrame": 1475
+    },
+    {
+      "word": "face",
+      "startSec": 49.217,
+      "endSec": 49.411,
+      "startFrame": 1477,
+      "endFrame": 1482
+    },
+    {
+      "word": "isn't",
+      "startSec": 49.444,
+      "endSec": 49.604,
+      "startFrame": 1483,
+      "endFrame": 1488
+    },
+    {
+      "word": "visible.",
+      "startSec": 49.638,
+      "endSec": 50.092,
+      "startFrame": 1489,
+      "endFrame": 1503
+    },
+    {
+      "word": "So",
+      "startSec": 50.681,
+      "endSec": 50.791,
+      "startFrame": 1520,
+      "endFrame": 1524
+    },
+    {
+      "word": "Google",
+      "startSec": 50.833,
+      "endSec": 51.059,
+      "startFrame": 1525,
+      "endFrame": 1532
+    },
+    {
+      "word": "Photos",
+      "startSec": 51.076,
+      "endSec": 51.43,
+      "startFrame": 1532,
+      "endFrame": 1543
+    },
+    {
+      "word": "isn't",
+      "startSec": 51.497,
+      "endSec": 51.716,
+      "startFrame": 1545,
+      "endFrame": 1551
+    },
+    {
+      "word": "searching",
+      "startSec": 51.758,
+      "endSec": 52.027,
+      "startFrame": 1553,
+      "endFrame": 1561
+    },
+    {
+      "word": "for",
+      "startSec": 52.078,
+      "endSec": 52.162,
+      "startFrame": 1562,
+      "endFrame": 1565
+    },
+    {
+      "word": "an",
+      "startSec": 52.204,
+      "endSec": 52.246,
+      "startFrame": 1566,
+      "endFrame": 1567
+    },
+    {
+      "word": "identical",
+      "startSec": 52.288,
+      "endSec": 52.607,
+      "startFrame": 1569,
+      "endFrame": 1578
+    },
+    {
+      "word": "picture",
+      "startSec": 52.649,
+      "endSec": 52.877,
+      "startFrame": 1579,
+      "endFrame": 1586
+    },
+    {
+      "word": "of",
+      "startSec": 52.902,
+      "endSec": 52.944,
+      "startFrame": 1587,
+      "endFrame": 1588
+    },
+    {
+      "word": "your",
+      "startSec": 52.978,
+      "endSec": 53.054,
+      "startFrame": 1589,
+      "endFrame": 1592
+    },
+    {
+      "word": "face.",
+      "startSec": 53.087,
+      "endSec": 53.491,
+      "startFrame": 1593,
+      "endFrame": 1605
+    },
+    {
+      "word": "It's",
+      "startSec": 53.811,
+      "endSec": 53.954,
+      "startFrame": 1614,
+      "endFrame": 1619
+    },
+    {
+      "word": "estimating",
+      "startSec": 53.996,
+      "endSec": 54.383,
+      "startFrame": 1620,
+      "endFrame": 1631
+    },
+    {
+      "word": "whether",
+      "startSec": 54.417,
+      "endSec": 54.593,
+      "startFrame": 1633,
+      "endFrame": 1638
+    },
+    {
+      "word": "two",
+      "startSec": 54.635,
+      "endSec": 54.786,
+      "startFrame": 1639,
+      "endFrame": 1644
+    },
+    {
+      "word": "different",
+      "startSec": 54.854,
+      "endSec": 55.089,
+      "startFrame": 1646,
+      "endFrame": 1653
+    },
+    {
+      "word": "pictures",
+      "startSec": 55.123,
+      "endSec": 55.443,
+      "startFrame": 1654,
+      "endFrame": 1663
+    },
+    {
+      "word": "represent",
+      "startSec": 55.501,
+      "endSec": 55.83,
+      "startFrame": 1665,
+      "endFrame": 1675
+    },
+    {
+      "word": "the",
+      "startSec": 55.864,
+      "endSec": 55.922,
+      "startFrame": 1676,
+      "endFrame": 1678
+    },
+    {
+      "word": "same",
+      "startSec": 55.972,
+      "endSec": 56.166,
+      "startFrame": 1679,
+      "endFrame": 1685
+    },
+    {
+      "word": "person.",
+      "startSec": 56.191,
+      "endSec": 56.612,
+      "startFrame": 1686,
+      "endFrame": 1698
+    },
+    {
+      "word": "That's",
+      "startSec": 56.932,
+      "endSec": 57.117,
+      "startFrame": 1708,
+      "endFrame": 1714
+    },
+    {
+      "word": "machine",
+      "startSec": 57.151,
+      "endSec": 57.412,
+      "startFrame": 1715,
+      "endFrame": 1722
+    },
+    {
+      "word": "learning",
+      "startSec": 57.445,
+      "endSec": 57.655,
+      "startFrame": 1723,
+      "endFrame": 1730
+    },
+    {
+      "word": "working",
+      "startSec": 57.706,
+      "endSec": 57.916,
+      "startFrame": 1731,
+      "endFrame": 1737
+    },
+    {
+      "word": "behind",
+      "startSec": 57.958,
+      "endSec": 58.186,
+      "startFrame": 1739,
+      "endFrame": 1746
+    },
+    {
+      "word": "a",
+      "startSec": 58.228,
+      "endSec": 58.253,
+      "startFrame": 1747,
+      "endFrame": 1748
+    },
+    {
+      "word": "feature",
+      "startSec": 58.295,
+      "endSec": 58.522,
+      "startFrame": 1749,
+      "endFrame": 1756
+    },
+    {
+      "word": "you",
+      "startSec": 58.556,
+      "endSec": 58.623,
+      "startFrame": 1757,
+      "endFrame": 1759
+    },
+    {
+      "word": "probably",
+      "startSec": 58.682,
+      "endSec": 59.001,
+      "startFrame": 1760,
+      "endFrame": 1770
+    },
+    {
+      "word": "use",
+      "startSec": 59.069,
+      "endSec": 59.237,
+      "startFrame": 1772,
+      "endFrame": 1777
+    },
+    {
+      "word": "every",
+      "startSec": 59.271,
+      "endSec": 59.422,
+      "startFrame": 1778,
+      "endFrame": 1783
+    },
+    {
+      "word": "day.",
+      "startSec": 59.456,
+      "endSec": 59.868,
+      "startFrame": 1784,
+      "endFrame": 1796
+    }
+  ]
+}

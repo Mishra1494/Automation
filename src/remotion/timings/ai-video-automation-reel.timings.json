@@ -1,0 +1,576 @@
+{
+  "id": "ai-video-automation-reel",
+  "fps": 30,
+  "durationSeconds": 39.59,
+  "durationInFrames": 1188,
+  "audioFile": "audio/ai-video-automation-reel.mp3",
+  "voiceId": "en-IN-PrabhatNeural",
+  "modelId": "edge-tts:+8%",
+  "generatedAt": "2026-12-05T11:31:06.523Z",
+  "mode": "edge-tts",
+  "cues": {
+    "hook": {
+      "id": "hook",
+      "text": "Stop spending 6 hours editing Reels.",
+      "startSec": 0,
+      "endSec": 3.36,
+      "startFrame": 0,
+      "endFrame": 101
+    },
+    "hook_sub": {
+      "id": "hook_sub",
+      "text": "One prompt builds this automatically.",
+      "startSec": 3.36,
+      "endSec": 6.36,
+      "startFrame": 101,
+      "endFrame": 191
+    },
+    "c1_manual": {
+      "id": "c1_manual",
+      "text": "Manual editing wastes hours on timelines.",
+      "startSec": 6.36,
+      "endSec": 9.936,
+      "startFrame": 191,
+      "endFrame": 298
+    },
+    "c1_ai": {
+      "id": "c1_ai",
+      "text": "Instead, an AI skill writes React scenes.",
+      "startSec": 9.936,
+      "endSec": 13.872,
+      "startFrame": 298,
+      "endFrame": 416
+    },
+    "c2_voice": {
+      "id": "c2_voice",
+      "text": "ElevenLabs creates voice with word timestamps.",
+      "startSec": 13.872,
+      "endSec": 17.736,
+      "startFrame": 416,
+      "endFrame": 532
+    },
+    "c2_highlight": {
+      "id": "c2_highlight",
+      "text": "Code highlights lock to the exact frame.",
+      "startSec": 17.736,
+      "endSec": 20.904,
+      "startFrame": 532,
+      "endFrame": 627
+    },
+    "c3_render": {
+      "id": "c3_render",
+      "text": "FFmpeg renders crisp 1080p vertical MP4s.",
+      "startSec": 20.904,
+      "endSec": 26.784,
+      "startFrame": 627,
+      "endFrame": 804
+    },
+    "c3_scale": {
+      "id": "c3_scale",
+      "text": "Ship daily Reels from one text prompt.",
+      "startSec": 26.784,
+      "endSec": 30.096,
+      "startFrame": 804,
+      "endFrame": 903
+    },
+    "cta_follow": {
+      "id": "cta_follow",
+      "text": "Follow for more AI and dev breakdowns,",
+      "startSec": 30.096,
+      "endSec": 33.72,
+      "startFrame": 903,
+      "endFrame": 1012
+    },
+    "cta_comment": {
+      "id": "cta_comment",
+      "text": "and comment 'WORKFLOW' below—I'll send you the complete step-by-step PDF.",
+      "startSec": 33.72,
+      "endSec": 39.168,
+      "startFrame": 1012,
+      "endFrame": 1175
+    }
+  },
+  "cueOrder": [
+    "hook",
+    "hook_sub",
+    "c1_manual",
+    "c1_ai",
+    "c2_voice",
+    "c2_highlight",
+    "c3_render",
+    "c3_scale",
+    "cta_follow",
+    "cta_comment"
+  ],
+  "words": [
+    {
+      "word": "Stop",
+      "startSec": 0.096,
+      "endSec": 0.251,
+      "startFrame": 3,
+      "endFrame": 8
+    },
+    {
+      "word": "spending",
+      "startSec": 0.264,
+      "endSec": 0.419,
+      "startFrame": 8,
+      "endFrame": 13
+    },
+    {
+      "word": "6",
+      "startSec": 0.432,
+      "endSec": 0.918,
+      "startFrame": 13,
+      "endFrame": 28
+    },
+    {
+      "word": "hours",
+      "startSec": 0.918,
+      "endSec": 1.647,
+      "startFrame": 28,
+      "endFrame": 49
+    },
+    {
+      "word": "editing",
+      "startSec": 1.717,
+      "endSec": 2.11,
+      "startFrame": 51,
+      "endFrame": 63
+    },
+    {
+      "word": "Reels.",
+      "startSec": 2.11,
+      "endSec": 2.538,
+      "startFrame": 63,
+      "endFrame": 76
+    },
+    {
+      "word": "One",
+      "startSec": 3.456,
+      "endSec": 3.699,
+      "startFrame": 104,
+      "endFrame": 111
+    },
+    {
+      "word": "prompt",
+      "startSec": 3.699,
+      "endSec": 4.058,
+      "startFrame": 111,
+      "endFrame": 122
+    },
+    {
+      "word": "builds",
+      "startSec": 4.093,
+      "endSec": 4.463,
+      "startFrame": 123,
+      "endFrame": 134
+    },
+    {
+      "word": "this",
+      "startSec": 4.463,
+      "endSec": 4.718,
+      "startFrame": 134,
+      "endFrame": 142
+    },
+    {
+      "word": "automatically.",
+      "startSec": 4.776,
+      "endSec": 5.528,
+      "startFrame": 143,
+      "endFrame": 166
+    },
+    {
+      "word": "Manual",
+      "startSec": 6.456,
+      "endSec": 6.896,
+      "startFrame": 194,
+      "endFrame": 207
+    },
+    {
+      "word": "editing",
+      "startSec": 6.954,
+      "endSec": 7.347,
+      "startFrame": 209,
+      "endFrame": 220
+    },
+    {
+      "word": "wastes",
+      "startSec": 7.347,
+      "endSec": 7.822,
+      "startFrame": 220,
+      "endFrame": 235
+    },
+    {
+      "word": "hours",
+      "startSec": 7.88,
+      "endSec": 8.192,
+      "startFrame": 236,
+      "endFrame": 246
+    },
+    {
+      "word": "on",
+      "startSec": 8.262,
+      "endSec": 8.459,
+      "startFrame": 248,
+      "endFrame": 254
+    },
+    {
+      "word": "timelines.",
+      "startSec": 8.459,
+      "endSec": 9.13,
+      "startFrame": 254,
+      "endFrame": 274
+    },
+    {
+      "word": "Instead,",
+      "startSec": 10.032,
+      "endSec": 10.507,
+      "startFrame": 301,
+      "endFrame": 315
+    },
+    {
+      "word": "an",
+      "startSec": 10.796,
+      "endSec": 11.016,
+      "startFrame": 324,
+      "endFrame": 330
+    },
+    {
+      "word": "AI",
+      "startSec": 11.086,
+      "endSec": 11.41,
+      "startFrame": 333,
+      "endFrame": 342
+    },
+    {
+      "word": "skill",
+      "startSec": 11.41,
+      "endSec": 11.768,
+      "startFrame": 342,
+      "endFrame": 353
+    },
+    {
+      "word": "writes",
+      "startSec": 11.768,
+      "endSec": 12.173,
+      "startFrame": 353,
+      "endFrame": 365
+    },
+    {
+      "word": "React",
+      "startSec": 12.22,
+      "endSec": 12.567,
+      "startFrame": 367,
+      "endFrame": 377
+    },
+    {
+      "word": "scenes.",
+      "startSec": 12.567,
+      "endSec": 13.042,
+      "startFrame": 377,
+      "endFrame": 391
+    },
+    {
+      "word": "ElevenLabs",
+      "startSec": 13.968,
+      "endSec": 14.651,
+      "startFrame": 419,
+      "endFrame": 440
+    },
+    {
+      "word": "creates",
+      "startSec": 14.651,
+      "endSec": 15.126,
+      "startFrame": 440,
+      "endFrame": 454
+    },
+    {
+      "word": "voice",
+      "startSec": 15.126,
+      "endSec": 15.508,
+      "startFrame": 454,
+      "endFrame": 465
+    },
+    {
+      "word": "with",
+      "startSec": 15.554,
+      "endSec": 15.797,
+      "startFrame": 467,
+      "endFrame": 474
+    },
+    {
+      "word": "word",
+      "startSec": 15.797,
+      "endSec": 16.144,
+      "startFrame": 474,
+      "endFrame": 484
+    },
+    {
+      "word": "timestamps.",
+      "startSec": 16.202,
+      "endSec": 16.908,
+      "startFrame": 486,
+      "endFrame": 507
+    },
+    {
+      "word": "Code",
+      "startSec": 17.832,
+      "endSec": 18.064,
+      "startFrame": 535,
+      "endFrame": 542
+    },
+    {
+      "word": "highlights",
+      "startSec": 18.064,
+      "endSec": 18.619,
+      "startFrame": 542,
+      "endFrame": 559
+    },
+    {
+      "word": "lock",
+      "startSec": 18.666,
+      "endSec": 18.967,
+      "startFrame": 560,
+      "endFrame": 569
+    },
+    {
+      "word": "to",
+      "startSec": 18.967,
+      "endSec": 19.082,
+      "startFrame": 569,
+      "endFrame": 572
+    },
+    {
+      "word": "the",
+      "startSec": 19.082,
+      "endSec": 19.244,
+      "startFrame": 572,
+      "endFrame": 577
+    },
+    {
+      "word": "exact",
+      "startSec": 19.244,
+      "endSec": 19.673,
+      "startFrame": 577,
+      "endFrame": 590
+    },
+    {
+      "word": "frame.",
+      "startSec": 19.673,
+      "endSec": 20.124,
+      "startFrame": 590,
+      "endFrame": 604
+    },
+    {
+      "word": "FFmpeg",
+      "startSec": 21,
+      "endSec": 21.88,
+      "startFrame": 630,
+      "endFrame": 656
+    },
+    {
+      "word": "renders",
+      "startSec": 21.88,
+      "endSec": 22.343,
+      "startFrame": 656,
+      "endFrame": 670
+    },
+    {
+      "word": "crisp",
+      "startSec": 22.412,
+      "endSec": 22.702,
+      "startFrame": 672,
+      "endFrame": 681
+    },
+    {
+      "word": "1080p",
+      "startSec": 22.725,
+      "endSec": 24.357,
+      "startFrame": 682,
+      "endFrame": 731
+    },
+    {
+      "word": "vertical",
+      "startSec": 24.38,
+      "endSec": 24.901,
+      "startFrame": 731,
+      "endFrame": 747
+    },
+    {
+      "word": "MP4s.",
+      "startSec": 24.97,
+      "endSec": 25.954,
+      "startFrame": 749,
+      "endFrame": 779
+    },
+    {
+      "word": "Ship",
+      "startSec": 26.88,
+      "endSec": 27.146,
+      "startFrame": 806,
+      "endFrame": 814
+    },
+    {
+      "word": "daily",
+      "startSec": 27.181,
+      "endSec": 27.552,
+      "startFrame": 815,
+      "endFrame": 827
+    },
+    {
+      "word": "Reels",
+      "startSec": 27.552,
+      "endSec": 27.945,
+      "startFrame": 827,
+      "endFrame": 838
+    },
+    {
+      "word": "from",
+      "startSec": 27.98,
+      "endSec": 28.281,
+      "startFrame": 839,
+      "endFrame": 848
+    },
+    {
+      "word": "one",
+      "startSec": 28.281,
+      "endSec": 28.547,
+      "startFrame": 848,
+      "endFrame": 856
+    },
+    {
+      "word": "text",
+      "startSec": 28.547,
+      "endSec": 28.848,
+      "startFrame": 856,
+      "endFrame": 865
+    },
+    {
+      "word": "prompt.",
+      "startSec": 28.859,
+      "endSec": 29.276,
+      "startFrame": 866,
+      "endFrame": 878
+    },
+    {
+      "word": "Follow",
+      "startSec": 30.192,
+      "endSec": 30.528,
+      "startFrame": 906,
+      "endFrame": 916
+    },
+    {
+      "word": "for",
+      "startSec": 30.54,
+      "endSec": 30.817,
+      "startFrame": 916,
+      "endFrame": 925
+    },
+    {
+      "word": "more",
+      "startSec": 30.817,
+      "endSec": 31.118,
+      "startFrame": 925,
+      "endFrame": 934
+    },
+    {
+      "word": "AI",
+      "startSec": 31.211,
+      "endSec": 31.604,
+      "startFrame": 936,
+      "endFrame": 948
+    },
+    {
+      "word": "and",
+      "startSec": 31.674,
+      "endSec": 31.894,
+      "startFrame": 950,
+      "endFrame": 957
+    },
+    {
+      "word": "dev",
+      "startSec": 31.894,
+      "endSec": 32.171,
+      "startFrame": 957,
+      "endFrame": 965
+    },
+    {
+      "word": "breakdowns,",
+      "startSec": 32.171,
+      "endSec": 32.901,
+      "startFrame": 965,
+      "endFrame": 987
+    },
+    {
+      "word": "and",
+      "startSec": 33.816,
+      "endSec": 34.025,
+      "startFrame": 1014,
+      "endFrame": 1021
+    },
+    {
+      "word": "comment",
+      "startSec": 34.025,
+      "endSec": 34.441,
+      "startFrame": 1021,
+      "endFrame": 1033
+    },
+    {
+      "word": "'WORKFLOW'",
+      "startSec": 34.476,
+      "endSec": 35.032,
+      "startFrame": 1034,
+      "endFrame": 1051
+    },
+    {
+      "word": "below—I'll",
+      "startSec": 35.032,
+      "endSec": 35.425,
+      "startFrame": 1051,
+      "endFrame": 1063
+    },
+    {
+      "word": "send",
+      "startSec": 35.645,
+      "endSec": 35.934,
+      "startFrame": 1069,
+      "endFrame": 1078
+    },
+    {
+      "word": "you",
+      "startSec": 35.934,
+      "endSec": 36.247,
+      "startFrame": 1078,
+      "endFrame": 1087
+    },
+    {
+      "word": "the",
+      "startSec": 36.247,
+      "endSec": 36.374,
+      "startFrame": 1087,
+      "endFrame": 1091
+    },
+    {
+      "word": "complete",
+      "startSec": 36.374,
+      "endSec": 36.49,
+      "startFrame": 1091,
+      "endFrame": 1095
+    },
+    {
+      "word": "step-by-step",
+      "startSec": 36.49,
+      "endSec": 37.011,
+      "startFrame": 1095,
+      "endFrame": 1110
+    },
+    {
+      "word": "PDF.",
+      "startSec": 37.011,
+      "endSec": 38.353,
+      "startFrame": 1110,
+      "endFrame": 1151
+    }
+  ]
+}

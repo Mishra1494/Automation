@@ -1,0 +1,7 @@
+[[cue:interview_hook]] An interviewer asked, "What is the difference between AI, Machine Learning, and Deep Learning?"
+[[cue:misconception]] The candidate replied, "Sir, aren't all three basically the same thing?" The interviewer smiled and said, "That is the biggest confusion of all. Let's break it down."
+[[cue:ai_section]] First, Artificial Intelligence, or AI. It enables machines to perform tasks that normally require human intelligence—such as reasoning, problem solving, and decision making.
+[[cue:ml_section]] Next, Machine Learning. It is a subset of AI where machines learn patterns from data to make predictions—for example, predicting house prices from historical data.
+[[cue:dl_section]] Now, Deep Learning. It is a subset of Machine Learning that uses multi-layered neural networks to learn complex patterns—like face recognition and object detection in self-driving cars.
+[[cue:hierarchy_recap]] So remember: AI is the broadest concept. Inside AI sits Machine Learning. And inside Machine Learning sits Deep Learning.
+[[cue:outro_cta]] Now here's an interesting question for you: is AI possible even without Machine Learning and Deep Learning? Drop your answer in the comments—we'll explain it in the next video!

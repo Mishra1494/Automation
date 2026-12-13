@@ -1,0 +1,312 @@
+{
+  "id": "linear-search-brute-force",
+  "fps": 30,
+  "durationSeconds": 18.518,
+  "durationInFrames": 556,
+  "audioFile": "audio/linear-search-brute-force.mp3",
+  "voiceId": "hi-IN-MadhurNeural",
+  "modelId": "edge-tts:+14%",
+  "generatedAt": "2026-12-04T14:55:27.056Z",
+  "mode": "edge-tts",
+  "cues": {
+    "hook": {
+      "id": "hook",
+      "text": "Unsorted array mein target element kaise dhoondhein?",
+      "startSec": 0,
+      "endSec": 3.72,
+      "startFrame": 0,
+      "endFrame": 112
+    },
+    "brute": {
+      "id": "brute",
+      "text": "Brute force yaani Linear Search! Index zero se ek-ek karke har element ko target se match karo.",
+      "startSec": 3.72,
+      "endSec": 11.208,
+      "startFrame": 112,
+      "endFrame": 336
+    },
+    "match": {
+      "id": "match",
+      "text": "Jab value mil jaaye, index return kar do.",
+      "startSec": 11.208,
+      "endSec": 14.736,
+      "startFrame": 336,
+      "endFrame": 442
+    },
+    "complexity": {
+      "id": "complexity",
+      "text": "Time complexity hoti hai O(n)!",
+      "startSec": 14.736,
+      "endSec": 18.096,
+      "startFrame": 442,
+      "endFrame": 543
+    }
+  },
+  "cueOrder": [
+    "hook",
+    "brute",
+    "match",
+    "complexity"
+  ],
+  "words": [
+    {
+      "word": "Unsorted",
+      "startSec": 0.094,
+      "endSec": 0.642,
+      "startFrame": 3,
+      "endFrame": 19
+    },
+    {
+      "word": "array",
+      "startSec": 0.686,
+      "endSec": 0.916,
+      "startFrame": 21,
+      "endFrame": 27
+    },
+    {
+      "word": "mein",
+      "startSec": 0.916,
+      "endSec": 1.037,
+      "startFrame": 27,
+      "endFrame": 31
+    },
+    {
+      "word": "target",
+      "startSec": 1.037,
+      "endSec": 1.464,
+      "startFrame": 31,
+      "endFrame": 44
+    },
+    {
+      "word": "element",
+      "startSec": 1.486,
+      "endSec": 1.914,
+      "startFrame": 45,
+      "endFrame": 57
+    },
+    {
+      "word": "kaise",
+      "startSec": 1.925,
+      "endSec": 2.254,
+      "startFrame": 58,
+      "endFrame": 68
+    },
+    {
+      "word": "dhoondhein?",
+      "startSec": 2.265,
+      "endSec": 2.802,
+      "startFrame": 68,
+      "endFrame": 84
+    },
+    {
+      "word": "Brute",
+      "startSec": 3.814,
+      "endSec": 4.121,
+      "startFrame": 114,
+      "endFrame": 124
+    },
+    {
+      "word": "force",
+      "startSec": 4.121,
+      "endSec": 4.483,
+      "startFrame": 124,
+      "endFrame": 134
+    },
+    {
+      "word": "yaani",
+      "startSec": 4.483,
+      "endSec": 4.801,
+      "startFrame": 134,
+      "endFrame": 144
+    },
+    {
+      "word": "Linear",
+      "startSec": 4.856,
+      "endSec": 5.195,
+      "startFrame": 146,
+      "endFrame": 156
+    },
+    {
+      "word": "Search!",
+      "startSec": 5.195,
+      "endSec": 5.59,
+      "startFrame": 156,
+      "endFrame": 168
+    },
+    {
+      "word": "Index",
+      "startSec": 6.417,
+      "endSec": 6.845,
+      "startFrame": 193,
+      "endFrame": 205
+    },
+    {
+      "word": "zero",
+      "startSec": 6.845,
+      "endSec": 7.163,
+      "startFrame": 205,
+      "endFrame": 215
+    },
+    {
+      "word": "se",
+      "startSec": 7.163,
+      "endSec": 7.338,
+      "startFrame": 215,
+      "endFrame": 220
+    },
+    {
+      "word": "ek-ek",
+      "startSec": 7.404,
+      "endSec": 7.843,
+      "startFrame": 222,
+      "endFrame": 235
+    },
+    {
+      "word": "karke",
+      "startSec": 7.843,
+      "endSec": 8.238,
+      "startFrame": 235,
+      "endFrame": 247
+    },
+    {
+      "word": "har",
+      "startSec": 8.238,
+      "endSec": 8.446,
+      "startFrame": 247,
+      "endFrame": 253
+    },
+    {
+      "word": "element",
+      "startSec": 8.534,
+      "endSec": 8.939,
+      "startFrame": 256,
+      "endFrame": 268
+    },
+    {
+      "word": "ko",
+      "startSec": 8.939,
+      "endSec": 9.115,
+      "startFrame": 268,
+      "endFrame": 273
+    },
+    {
+      "word": "target",
+      "startSec": 9.115,
+      "endSec": 9.553,
+      "startFrame": 273,
+      "endFrame": 287
+    },
+    {
+      "word": "se",
+      "startSec": 9.553,
+      "endSec": 9.718,
+      "startFrame": 287,
+      "endFrame": 292
+    },
+    {
+      "word": "match",
+      "startSec": 9.718,
+      "endSec": 9.981,
+      "startFrame": 292,
+      "endFrame": 299
+    },
+    {
+      "word": "karo.",
+      "startSec": 10.003,
+      "endSec": 10.343,
+      "startFrame": 300,
+      "endFrame": 310
+    },
+    {
+      "word": "Jab",
+      "startSec": 11.302,
+      "endSec": 11.565,
+      "startFrame": 339,
+      "endFrame": 347
+    },
+    {
+      "word": "value",
+      "startSec": 11.565,
+      "endSec": 11.905,
+      "startFrame": 347,
+      "endFrame": 357
+    },
+    {
+      "word": "mil",
+      "startSec": 11.905,
+      "endSec": 12.124,
+      "startFrame": 357,
+      "endFrame": 364
+    },
+    {
+      "word": "jaaye,",
+      "startSec": 12.124,
+      "endSec": 12.431,
+      "startFrame": 364,
+      "endFrame": 373
+    },
+    {
+      "word": "index",
+      "startSec": 12.574,
+      "endSec": 13.001,
+      "startFrame": 377,
+      "endFrame": 390
+    },
+    {
+      "word": "return",
+      "startSec": 13.001,
+      "endSec": 13.407,
+      "startFrame": 390,
+      "endFrame": 402
+    },
+    {
+      "word": "kar",
+      "startSec": 13.418,
+      "endSec": 13.572,
+      "startFrame": 403,
+      "endFrame": 407
+    },
+    {
+      "word": "do.",
+      "startSec": 13.572,
+      "endSec": 13.846,
+      "startFrame": 407,
+      "endFrame": 415
+    },
+    {
+      "word": "Time",
+      "startSec": 14.83,
+      "endSec": 15.115,
+      "startFrame": 445,
+      "endFrame": 453
+    },
+    {
+      "word": "complexity",
+      "startSec": 15.126,
+      "endSec": 15.915,
+      "startFrame": 454,
+      "endFrame": 477
+    },
+    {
+      "word": "hoti",
+      "startSec": 15.915,
+      "endSec": 16.431,
+      "startFrame": 477,
+      "endFrame": 493
+    },
+    {
+      "word": "hai",
+      "startSec": 16.529,
+      "endSec": 16.65,
+      "startFrame": 496,
+      "endFrame": 500
+    },
+    {
+      "word": "O(n)!",
+      "startSec": 16.716,
+      "endSec": 17.264,
+      "startFrame": 501,
+      "endFrame": 518
+    }
+  ]
+}

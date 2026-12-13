@@ -1,0 +1,7 @@
+[[cue:s1_hook]] An interviewer asked: Is Artificial Intelligence possible without Machine Learning and Deep Learning? The candidate replied, No, because ML and DL are the core foundations of AI. The interviewer smiled and said, That's the biggest misconception of all. Actually, the answer is YES—and here's how.
+[[cue:s2_chess]] Imagine a chess-playing computer. It is given the rules of chess and an algorithm called Minimax.
+[[cue:s3_minimax]] This algorithm evaluates all possible moves and the opponent's responses to pick the optimal next move.
+[[cue:s4_noml]] It doesn't need to learn from historical data—yet the computer is still reasoning and making decisions. And that is a classic example of Artificial Intelligence.
+[[cue:s5_trad_vs_ml]] In Traditional AI, machines make decisions based on predefined rules and algorithms. Whereas in Machine Learning, machines learn patterns from data—for example, a spam detection model learns from email data to identify which emails are spam.
+[[cue:s6_recap]] So remember: every Machine Learning system is part of AI, but not every AI system uses Machine Learning.
+[[cue:s7_cta]] Now here's an interview question for you: Can a rule-based chatbot be built without Machine Learning? Drop your answer in the comments!

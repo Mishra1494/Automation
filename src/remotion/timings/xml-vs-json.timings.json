@@ -1,0 +1,661 @@
+{
+  "id": "xml-vs-json",
+  "fps": 30,
+  "durationSeconds": 39.638,
+  "durationInFrames": 1189,
+  "audioFile": "audio/xml-vs-json.mp3",
+  "voiceId": "en-IN-PrabhatNeural",
+  "modelId": "edge-tts:+8%",
+  "generatedAt": "2026-12-05T11:30:30.822Z",
+  "mode": "edge-tts",
+  "cues": {
+    "s1_xml": {
+      "id": "s1_xml",
+      "text": "XML and JSON are both ways to structure data for sharing between systems.",
+      "startSec": 0,
+      "endSec": 6.024,
+      "startFrame": 0,
+      "endFrame": 181
+    },
+    "s1_json": {
+      "id": "s1_json",
+      "text": "They look different, but serve the same purpose.",
+      "startSec": 6.024,
+      "endSec": 9.576,
+      "startFrame": 181,
+      "endFrame": 287
+    },
+    "s2_xml": {
+      "id": "s2_xml",
+      "text": "For example, a book record in XML uses tags like book, title Example, and author Jane Doe.",
+      "startSec": 9.576,
+      "endSec": 17.352,
+      "startFrame": 287,
+      "endFrame": 521
+    },
+    "s2_json": {
+      "id": "s2_json",
+      "text": "In JSON, the same record uses clean key-value pairs.",
+      "startSec": 17.352,
+      "endSec": 21.792,
+      "startFrame": 521,
+      "endFrame": 654
+    },
+    "s2_highlight": {
+      "id": "s2_highlight",
+      "text": "Notice how both represent the exact same title field and value.",
+      "startSec": 21.792,
+      "endSec": 26.904,
+      "startFrame": 654,
+      "endFrame": 807
+    },
+    "s3_json": {
+      "id": "s3_json",
+      "text": "JSON is often shorter and easier to read in code,",
+      "startSec": 26.904,
+      "endSec": 31.416,
+      "startFrame": 807,
+      "endFrame": 942
+    },
+    "s3_xml": {
+      "id": "s3_xml",
+      "text": "while XML supports more complex data types and metadata. Choose based on your system needs.",
+      "startSec": 31.416,
+      "endSec": 39.216,
+      "startFrame": 942,
+      "endFrame": 1176
+    }
+  },
+  "cueOrder": [
+    "s1_xml",
+    "s1_json",
+    "s2_xml",
+    "s2_json",
+    "s2_highlight",
+    "s3_json",
+    "s3_xml"
+  ],
+  "words": [
+    {
+      "word": "XML",
+      "startSec": 0.096,
+      "endSec": 0.652,
+      "startFrame": 3,
+      "endFrame": 20
+    },
+    {
+      "word": "and",
+      "startSec": 0.71,
+      "endSec": 0.953,
+      "startFrame": 21,
+      "endFrame": 29
+    },
+    {
+      "word": "JSON",
+      "startSec": 0.953,
+      "endSec": 1.369,
+      "startFrame": 29,
+      "endFrame": 41
+    },
+    {
+      "word": "are",
+      "startSec": 1.416,
+      "endSec": 1.636,
+      "startFrame": 42,
+      "endFrame": 49
+    },
+    {
+      "word": "both",
+      "startSec": 1.636,
+      "endSec": 1.983,
+      "startFrame": 49,
+      "endFrame": 59
+    },
+    {
+      "word": "ways",
+      "startSec": 2.075,
+      "endSec": 2.446,
+      "startFrame": 62,
+      "endFrame": 73
+    },
+    {
+      "word": "to",
+      "startSec": 2.469,
+      "endSec": 2.573,
+      "startFrame": 74,
+      "endFrame": 77
+    },
+    {
+      "word": "structure",
+      "startSec": 2.573,
+      "endSec": 3.082,
+      "startFrame": 77,
+      "endFrame": 92
+    },
+    {
+      "word": "data",
+      "startSec": 3.082,
+      "endSec": 3.476,
+      "startFrame": 92,
+      "endFrame": 104
+    },
+    {
+      "word": "for",
+      "startSec": 3.476,
+      "endSec": 3.754,
+      "startFrame": 104,
+      "endFrame": 113
+    },
+    {
+      "word": "sharing",
+      "startSec": 3.754,
+      "endSec": 4.182,
+      "startFrame": 113,
+      "endFrame": 125
+    },
+    {
+      "word": "between",
+      "startSec": 4.182,
+      "endSec": 4.645,
+      "startFrame": 125,
+      "endFrame": 139
+    },
+    {
+      "word": "systems.",
+      "startSec": 4.645,
+      "endSec": 5.224,
+      "startFrame": 139,
+      "endFrame": 157
+    },
+    {
+      "word": "They",
+      "startSec": 6.12,
+      "endSec": 6.282,
+      "startFrame": 184,
+      "endFrame": 188
+    },
+    {
+      "word": "look",
+      "startSec": 6.329,
+      "endSec": 6.537,
+      "startFrame": 190,
+      "endFrame": 196
+    },
+    {
+      "word": "different,",
+      "startSec": 6.583,
+      "endSec": 7.058,
+      "startFrame": 197,
+      "endFrame": 212
+    },
+    {
+      "word": "but",
+      "startSec": 7.197,
+      "endSec": 7.405,
+      "startFrame": 216,
+      "endFrame": 222
+    },
+    {
+      "word": "serve",
+      "startSec": 7.405,
+      "endSec": 7.764,
+      "startFrame": 222,
+      "endFrame": 233
+    },
+    {
+      "word": "the",
+      "startSec": 7.764,
+      "endSec": 7.891,
+      "startFrame": 233,
+      "endFrame": 237
+    },
+    {
+      "word": "same",
+      "startSec": 7.891,
+      "endSec": 8.227,
+      "startFrame": 237,
+      "endFrame": 247
+    },
+    {
+      "word": "purpose.",
+      "startSec": 8.227,
+      "endSec": 8.759,
+      "startFrame": 247,
+      "endFrame": 263
+    },
+    {
+      "word": "For",
+      "startSec": 9.672,
+      "endSec": 9.857,
+      "startFrame": 290,
+      "endFrame": 296
+    },
+    {
+      "word": "example,",
+      "startSec": 9.869,
+      "endSec": 10.448,
+      "startFrame": 296,
+      "endFrame": 313
+    },
+    {
+      "word": "a",
+      "startSec": 10.737,
+      "endSec": 10.807,
+      "startFrame": 322,
+      "endFrame": 324
+    },
+    {
+      "word": "book",
+      "startSec": 10.807,
+      "endSec": 11.061,
+      "startFrame": 324,
+      "endFrame": 332
+    },
+    {
+      "word": "record",
+      "startSec": 11.096,
+      "endSec": 11.547,
+      "startFrame": 333,
+      "endFrame": 346
+    },
+    {
+      "word": "in",
+      "startSec": 11.628,
+      "endSec": 11.779,
+      "startFrame": 349,
+      "endFrame": 353
+    },
+    {
+      "word": "XML",
+      "startSec": 11.86,
+      "endSec": 12.334,
+      "startFrame": 356,
+      "endFrame": 370
+    },
+    {
+      "word": "uses",
+      "startSec": 12.334,
+      "endSec": 12.728,
+      "startFrame": 370,
+      "endFrame": 382
+    },
+    {
+      "word": "tags",
+      "startSec": 12.728,
+      "endSec": 13.098,
+      "startFrame": 382,
+      "endFrame": 393
+    },
+    {
+      "word": "like",
+      "startSec": 13.098,
+      "endSec": 13.411,
+      "startFrame": 393,
+      "endFrame": 402
+    },
+    {
+      "word": "book,",
+      "startSec": 13.411,
+      "endSec": 13.712,
+      "startFrame": 402,
+      "endFrame": 411
+    },
+    {
+      "word": "title",
+      "startSec": 14.024,
+      "endSec": 14.371,
+      "startFrame": 421,
+      "endFrame": 431
+    },
+    {
+      "word": "Example,",
+      "startSec": 14.418,
+      "endSec": 15.043,
+      "startFrame": 433,
+      "endFrame": 451
+    },
+    {
+      "word": "and",
+      "startSec": 15.274,
+      "endSec": 15.506,
+      "startFrame": 458,
+      "endFrame": 465
+    },
+    {
+      "word": "author",
+      "startSec": 15.587,
+      "endSec": 15.934,
+      "startFrame": 468,
+      "endFrame": 478
+    },
+    {
+      "word": "Jane",
+      "startSec": 15.934,
+      "endSec": 16.27,
+      "startFrame": 478,
+      "endFrame": 488
+    },
+    {
+      "word": "Doe.",
+      "startSec": 16.27,
+      "endSec": 16.478,
+      "startFrame": 488,
+      "endFrame": 494
+    },
+    {
+      "word": "In",
+      "startSec": 17.448,
+      "endSec": 17.61,
+      "startFrame": 523,
+      "endFrame": 528
+    },
+    {
+      "word": "JSON,",
+      "startSec": 17.61,
+      "endSec": 18.062,
+      "startFrame": 528,
+      "endFrame": 542
+    },
+    {
+      "word": "the",
+      "startSec": 18.282,
+      "endSec": 18.386,
+      "startFrame": 548,
+      "endFrame": 552
+    },
+    {
+      "word": "same",
+      "startSec": 18.421,
+      "endSec": 18.791,
+      "startFrame": 553,
+      "endFrame": 564
+    },
+    {
+      "word": "record",
+      "startSec": 18.791,
+      "endSec": 19.219,
+      "startFrame": 564,
+      "endFrame": 577
+    },
+    {
+      "word": "uses",
+      "startSec": 19.219,
+      "endSec": 19.636,
+      "startFrame": 577,
+      "endFrame": 589
+    },
+    {
+      "word": "clean",
+      "startSec": 19.694,
+      "endSec": 19.983,
+      "startFrame": 591,
+      "endFrame": 599
+    },
+    {
+      "word": "key-value",
+      "startSec": 19.995,
+      "endSec": 20.458,
+      "startFrame": 600,
+      "endFrame": 614
+    },
+    {
+      "word": "pairs.",
+      "startSec": 20.458,
+      "endSec": 20.955,
+      "startFrame": 614,
+      "endFrame": 629
+    },
+    {
+      "word": "Notice",
+      "startSec": 21.888,
+      "endSec": 22.305,
+      "startFrame": 657,
+      "endFrame": 669
+    },
+    {
+      "word": "how",
+      "startSec": 22.305,
+      "endSec": 22.56,
+      "startFrame": 669,
+      "endFrame": 677
+    },
+    {
+      "word": "both",
+      "startSec": 22.56,
+      "endSec": 22.895,
+      "startFrame": 677,
+      "endFrame": 687
+    },
+    {
+      "word": "represent",
+      "startSec": 22.965,
+      "endSec": 23.509,
+      "startFrame": 689,
+      "endFrame": 705
+    },
+    {
+      "word": "the",
+      "startSec": 23.567,
+      "endSec": 23.729,
+      "startFrame": 707,
+      "endFrame": 712
+    },
+    {
+      "word": "exact",
+      "startSec": 23.729,
+      "endSec": 24.157,
+      "startFrame": 712,
+      "endFrame": 725
+    },
+    {
+      "word": "same",
+      "startSec": 24.157,
+      "endSec": 24.527,
+      "startFrame": 725,
+      "endFrame": 736
+    },
+    {
+      "word": "title",
+      "startSec": 24.527,
+      "endSec": 24.921,
+      "startFrame": 736,
+      "endFrame": 748
+    },
+    {
+      "word": "field",
+      "startSec": 24.921,
+      "endSec": 25.326,
+      "startFrame": 748,
+      "endFrame": 760
+    },
+    {
+      "word": "and",
+      "startSec": 25.395,
+      "endSec": 25.661,
+      "startFrame": 762,
+      "endFrame": 770
+    },
+    {
+      "word": "value.",
+      "startSec": 25.661,
+      "endSec": 26.055,
+      "startFrame": 770,
+      "endFrame": 782
+    },
+    {
+      "word": "JSON",
+      "startSec": 27,
+      "endSec": 27.417,
+      "startFrame": 810,
+      "endFrame": 823
+    },
+    {
+      "word": "is",
+      "startSec": 27.486,
+      "endSec": 27.672,
+      "startFrame": 825,
+      "endFrame": 830
+    },
+    {
+      "word": "often",
+      "startSec": 27.753,
+      "endSec": 28.1,
+      "startFrame": 833,
+      "endFrame": 843
+    },
+    {
+      "word": "shorter",
+      "startSec": 28.1,
+      "endSec": 28.574,
+      "startFrame": 843,
+      "endFrame": 857
+    },
+    {
+      "word": "and",
+      "startSec": 28.713,
+      "endSec": 28.945,
+      "startFrame": 861,
+      "endFrame": 868
+    },
+    {
+      "word": "easier",
+      "startSec": 29.014,
+      "endSec": 29.489,
+      "startFrame": 870,
+      "endFrame": 885
+    },
+    {
+      "word": "to",
+      "startSec": 29.489,
+      "endSec": 29.651,
+      "startFrame": 885,
+      "endFrame": 890
+    },
+    {
+      "word": "read",
+      "startSec": 29.651,
+      "endSec": 29.963,
+      "startFrame": 890,
+      "endFrame": 899
+    },
+    {
+      "word": "in",
+      "startSec": 30.044,
+      "endSec": 30.218,
+      "startFrame": 901,
+      "endFrame": 907
+    },
+    {
+      "word": "code,",
+      "startSec": 30.229,
+      "endSec": 30.588,
+      "startFrame": 907,
+      "endFrame": 918
+    },
+    {
+      "word": "while",
+      "startSec": 31.512,
+      "endSec": 31.79,
+      "startFrame": 945,
+      "endFrame": 954
+    },
+    {
+      "word": "XML",
+      "startSec": 31.871,
+      "endSec": 32.357,
+      "startFrame": 956,
+      "endFrame": 971
+    },
+    {
+      "word": "supports",
+      "startSec": 32.357,
+      "endSec": 32.936,
+      "startFrame": 971,
+      "endFrame": 988
+    },
+    {
+      "word": "more",
+      "startSec": 32.994,
+      "endSec": 33.295,
+      "startFrame": 990,
+      "endFrame": 999
+    },
+    {
+      "word": "complex",
+      "startSec": 33.295,
+      "endSec": 33.816,
+      "startFrame": 999,
+      "endFrame": 1014
+    },
+    {
+      "word": "data",
+      "startSec": 33.85,
+      "endSec": 34.209,
+      "startFrame": 1016,
+      "endFrame": 1026
+    },
+    {
+      "word": "types",
+      "startSec": 34.221,
+      "endSec": 34.626,
+      "startFrame": 1027,
+      "endFrame": 1039
+    },
+    {
+      "word": "and",
+      "startSec": 34.695,
+      "endSec": 34.903,
+      "startFrame": 1041,
+      "endFrame": 1047
+    },
+    {
+      "word": "metadata.",
+      "startSec": 34.904,
+      "endSec": 35.517,
+      "startFrame": 1047,
+      "endFrame": 1066
+    },
+    {
+      "word": "Choose",
+      "startSec": 36.3,
+      "endSec": 36.624,
+      "startFrame": 1089,
+      "endFrame": 1099
+    },
+    {
+      "word": "based",
+      "startSec": 36.624,
+      "endSec": 36.972,
+      "startFrame": 1099,
+      "endFrame": 1109
+    },
+    {
+      "word": "on",
+      "startSec": 37.006,
+      "endSec": 37.215,
+      "startFrame": 1110,
+      "endFrame": 1116
+    },
+    {
+      "word": "your",
+      "startSec": 37.215,
+      "endSec": 37.469,
+      "startFrame": 1116,
+      "endFrame": 1124
+    },
+    {
+      "word": "system",
+      "startSec": 37.469,
+      "endSec": 37.921,
+      "startFrame": 1124,
+      "endFrame": 1138
+    },
+    {
+      "word": "needs.",
+      "startSec": 37.921,
+      "endSec": 38.372,
+      "startFrame": 1138,
+      "endFrame": 1151
+    }
+  ]
+}

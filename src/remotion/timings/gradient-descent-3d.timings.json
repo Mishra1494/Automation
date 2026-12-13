@@ -1,0 +1,59 @@
+{
+  "id": "gradient-descent-3d",
+  "fps": 30,
+  "durationSeconds": 15.0,
+  "durationInFrames": 450,
+  "audioFile": null,
+  "generatedAt": "2026-12-10T18:15:00.000Z",
+  "mode": "estimated",
+  "cues": {
+    "init": {
+      "id": "init",
+      "text": "init w = -3.20 | loss = 4.82",
+      "startSec": 0,
+      "endSec": 2.0,
+      "startFrame": 0,
+      "endFrame": 60
+    },
+    "grad_slope": {
+      "id": "grad_slope",
+      "text": "grad = -2.24 -> step right",
+      "startSec": 2.0,
+      "endSec": 5.0,
+      "startFrame": 60,
+      "endFrame": 150
+    },
+    "overshoot": {
+      "id": "overshoot",
+      "text": "overshoot! w = +1.45",
+      "startSec": 5.0,
+      "endSec": 8.0,
+      "startFrame": 150,
+      "endFrame": 240
+    },
+    "damped": {
+      "id": "damped",
+      "text": "grad = +1.01 -> step left",
+      "startSec": 8.0,
+      "endSec": 12.0,
+      "startFrame": 240,
+      "endFrame": 360
+    },
+    "converged": {
+      "id": "converged",
+      "text": "converged! global min = 0.01",
+      "startSec": 12.0,
+      "endSec": 15.0,
+      "startFrame": 360,
+      "endFrame": 450
+    }
+  },
+  "cueOrder": [
+    "init",
+    "grad_slope",
+    "overshoot",
+    "damped",
+    "converged"
+  ],
+  "words": []
+}

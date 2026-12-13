@@ -1,0 +1,1088 @@
+{
+  "id": "cnn-how-ai-sees-images",
+  "fps": 30,
+  "durationSeconds": 63.782,
+  "durationInFrames": 1913,
+  "audioFile": "audio/cnn-how-ai-sees-images.mp3",
+  "voiceId": "hi-IN-MadhurNeural",
+  "modelId": "edge-tts:+10%",
+  "generatedAt": "2026-12-04T14:07:52.163Z",
+  "mode": "edge-tts",
+  "cues": {
+    "hook": {
+      "id": "hook",
+      "text": "AI ko aapki photo nahi dikhti—sirf numbers ka ek grid dikhta hai!",
+      "startSec": 0,
+      "endSec": 5.784,
+      "startFrame": 0,
+      "endFrame": 174
+    },
+    "pixels": {
+      "id": "pixels",
+      "text": "Jab hum neighboring pixels ke ek chhote group ko dekhte hain, toh ek local pattern milta hai.",
+      "startSec": 5.784,
+      "endSec": 12.648,
+      "startFrame": 174,
+      "endFrame": 379
+    },
+    "conv": {
+      "id": "conv",
+      "text": "Aur jab ek chhota filter poore image par slide karke us pattern ko detect karta hai—ise kehte hain Convolution!",
+      "startSec": 12.648,
+      "endSec": 20.592,
+      "startFrame": 379,
+      "endFrame": 618
+    },
+    "fmaps": {
+      "id": "fmaps",
+      "text": "Alag-alag patterns detect karne ke liye AI alag-alag filters seekhta hai, jisse bante hain Feature Maps—aur inhe stack karne par banti hai ek Convolutional Layer!",
+      "startSec": 20.592,
+      "endSec": 31.632,
+      "startFrame": 618,
+      "endFrame": 949
+    },
+    "layers": {
+      "id": "layers",
+      "text": "Jab aisi kai convolutional layers ko stack kiya jata hai, toh network pehle edges, phir textures, shapes, aur finally complex visual features samajhne lagta hai.",
+      "startSec": 31.632,
+      "endSec": 42.96,
+      "startFrame": 949,
+      "endFrame": 1289
+    },
+    "predict": {
+      "id": "predict",
+      "text": "In saare features ko combine karke network predict karta hai ki image mein kya hai—aur yahi hai Convolutional Neural Network!",
+      "startSec": 42.96,
+      "endSec": 51.384,
+      "startFrame": 1289,
+      "endFrame": 1542
+    },
+    "cta": {
+      "id": "cta",
+      "text": "Deep Learning aur CNNs ko zero se master karna hai? Neeche comment karo \"PDF\", main aapko complete visual notes DM kar dunga—aur follow zaroor kar lena!",
+      "startSec": 51.384,
+      "endSec": 63.36,
+      "startFrame": 1542,
+      "endFrame": 1901
+    }
+  },
+  "cueOrder": [
+    "hook",
+    "pixels",
+    "conv",
+    "fmaps",
+    "layers",
+    "predict",
+    "cta"
+  ],
+  "words": [
+    {
+      "word": "AI",
+      "startSec": 0.095,
+      "endSec": 0.425,
+      "startFrame": 3,
+      "endFrame": 13
+    },
+    {
+      "word": "ko",
+      "startSec": 0.425,
+      "endSec": 0.618,
+      "startFrame": 13,
+      "endFrame": 19
+    },
+    {
+      "word": "aapki",
+      "startSec": 0.686,
+      "endSec": 1.084,
+      "startFrame": 21,
+      "endFrame": 33
+    },
+    {
+      "word": "photo",
+      "startSec": 1.084,
+      "endSec": 1.459,
+      "startFrame": 33,
+      "endFrame": 44
+    },
+    {
+      "word": "nahi",
+      "startSec": 1.459,
+      "endSec": 1.72,
+      "startFrame": 44,
+      "endFrame": 52
+    },
+    {
+      "word": "dikhti—sirf",
+      "startSec": 1.72,
+      "endSec": 2.209,
+      "startFrame": 52,
+      "endFrame": 66
+    },
+    {
+      "word": "numbers",
+      "startSec": 2.357,
+      "endSec": 2.72,
+      "startFrame": 71,
+      "endFrame": 82
+    },
+    {
+      "word": "ka",
+      "startSec": 2.72,
+      "endSec": 3.175,
+      "startFrame": 82,
+      "endFrame": 95
+    },
+    {
+      "word": "ek",
+      "startSec": 3.175,
+      "endSec": 3.311,
+      "startFrame": 95,
+      "endFrame": 99
+    },
+    {
+      "word": "grid",
+      "startSec": 3.391,
+      "endSec": 3.584,
+      "startFrame": 102,
+      "endFrame": 108
+    },
+    {
+      "word": "dikhta",
+      "startSec": 3.584,
+      "endSec": 3.834,
+      "startFrame": 108,
+      "endFrame": 115
+    },
+    {
+      "word": "hai!",
+      "startSec": 3.845,
+      "endSec": 4.55,
+      "startFrame": 115,
+      "endFrame": 136
+    },
+    {
+      "word": "Jab",
+      "startSec": 5.879,
+      "endSec": 6.175,
+      "startFrame": 176,
+      "endFrame": 185
+    },
+    {
+      "word": "hum",
+      "startSec": 6.175,
+      "endSec": 6.402,
+      "startFrame": 185,
+      "endFrame": 192
+    },
+    {
+      "word": "neighboring",
+      "startSec": 6.402,
+      "endSec": 6.789,
+      "startFrame": 192,
+      "endFrame": 204
+    },
+    {
+      "word": "pixels",
+      "startSec": 6.789,
+      "endSec": 7.323,
+      "startFrame": 204,
+      "endFrame": 220
+    },
+    {
+      "word": "ke",
+      "startSec": 7.323,
+      "endSec": 7.493,
+      "startFrame": 220,
+      "endFrame": 225
+    },
+    {
+      "word": "ek",
+      "startSec": 7.561,
+      "endSec": 7.789,
+      "startFrame": 227,
+      "endFrame": 234
+    },
+    {
+      "word": "chhote",
+      "startSec": 7.811,
+      "endSec": 8.198,
+      "startFrame": 234,
+      "endFrame": 246
+    },
+    {
+      "word": "group",
+      "startSec": 8.198,
+      "endSec": 8.482,
+      "startFrame": 246,
+      "endFrame": 254
+    },
+    {
+      "word": "ko",
+      "startSec": 8.504,
+      "endSec": 8.629,
+      "startFrame": 255,
+      "endFrame": 259
+    },
+    {
+      "word": "dekhte",
+      "startSec": 8.629,
+      "endSec": 9.095,
+      "startFrame": 259,
+      "endFrame": 273
+    },
+    {
+      "word": "hain,",
+      "startSec": 9.095,
+      "endSec": 9.323,
+      "startFrame": 273,
+      "endFrame": 280
+    },
+    {
+      "word": "toh",
+      "startSec": 9.539,
+      "endSec": 9.743,
+      "startFrame": 286,
+      "endFrame": 292
+    },
+    {
+      "word": "ek",
+      "startSec": 9.811,
+      "endSec": 10.039,
+      "startFrame": 294,
+      "endFrame": 301
+    },
+    {
+      "word": "local",
+      "startSec": 10.05,
+      "endSec": 10.402,
+      "startFrame": 301,
+      "endFrame": 312
+    },
+    {
+      "word": "pattern",
+      "startSec": 10.402,
+      "endSec": 10.789,
+      "startFrame": 312,
+      "endFrame": 324
+    },
+    {
+      "word": "milta",
+      "startSec": 10.811,
+      "endSec": 11.198,
+      "startFrame": 324,
+      "endFrame": 336
+    },
+    {
+      "word": "hai.",
+      "startSec": 11.198,
+      "endSec": 11.482,
+      "startFrame": 336,
+      "endFrame": 344
+    },
+    {
+      "word": "Aur",
+      "startSec": 12.743,
+      "endSec": 12.937,
+      "startFrame": 382,
+      "endFrame": 388
+    },
+    {
+      "word": "jab",
+      "startSec": 12.982,
+      "endSec": 13.243,
+      "startFrame": 389,
+      "endFrame": 397
+    },
+    {
+      "word": "ek",
+      "startSec": 13.334,
+      "endSec": 13.55,
+      "startFrame": 400,
+      "endFrame": 407
+    },
+    {
+      "word": "chhota",
+      "startSec": 13.55,
+      "endSec": 13.937,
+      "startFrame": 407,
+      "endFrame": 418
+    },
+    {
+      "word": "filter",
+      "startSec": 13.937,
+      "endSec": 14.323,
+      "startFrame": 418,
+      "endFrame": 430
+    },
+    {
+      "word": "poore",
+      "startSec": 14.334,
+      "endSec": 14.664,
+      "startFrame": 430,
+      "endFrame": 440
+    },
+    {
+      "word": "image",
+      "startSec": 14.709,
+      "endSec": 15.062,
+      "startFrame": 441,
+      "endFrame": 452
+    },
+    {
+      "word": "par",
+      "startSec": 15.062,
+      "endSec": 15.266,
+      "startFrame": 452,
+      "endFrame": 458
+    },
+    {
+      "word": "slide",
+      "startSec": 15.266,
+      "endSec": 15.618,
+      "startFrame": 458,
+      "endFrame": 469
+    },
+    {
+      "word": "karke",
+      "startSec": 15.641,
+      "endSec": 16.073,
+      "startFrame": 469,
+      "endFrame": 482
+    },
+    {
+      "word": "us",
+      "startSec": 16.187,
+      "endSec": 16.357,
+      "startFrame": 486,
+      "endFrame": 491
+    },
+    {
+      "word": "pattern",
+      "startSec": 16.357,
+      "endSec": 16.789,
+      "startFrame": 491,
+      "endFrame": 504
+    },
+    {
+      "word": "ko",
+      "startSec": 16.834,
+      "endSec": 16.982,
+      "startFrame": 505,
+      "endFrame": 509
+    },
+    {
+      "word": "detect",
+      "startSec": 16.982,
+      "endSec": 17.3,
+      "startFrame": 509,
+      "endFrame": 519
+    },
+    {
+      "word": "karta",
+      "startSec": 17.346,
+      "endSec": 17.721,
+      "startFrame": 520,
+      "endFrame": 532
+    },
+    {
+      "word": "hai—ise",
+      "startSec": 17.721,
+      "endSec": 17.948,
+      "startFrame": 532,
+      "endFrame": 538
+    },
+    {
+      "word": "kehte",
+      "startSec": 18.096,
+      "endSec": 18.346,
+      "startFrame": 543,
+      "endFrame": 550
+    },
+    {
+      "word": "hain",
+      "startSec": 18.357,
+      "endSec": 18.743,
+      "startFrame": 551,
+      "endFrame": 562
+    },
+    {
+      "word": "Convolution!",
+      "startSec": 18.743,
+      "endSec": 19.709,
+      "startFrame": 562,
+      "endFrame": 591
+    },
+    {
+      "word": "Alag-alag",
+      "startSec": 20.687,
+      "endSec": 21.199,
+      "startFrame": 621,
+      "endFrame": 636
+    },
+    {
+      "word": "patterns",
+      "startSec": 21.199,
+      "endSec": 21.778,
+      "startFrame": 636,
+      "endFrame": 653
+    },
+    {
+      "word": "detect",
+      "startSec": 21.801,
+      "endSec": 22.142,
+      "startFrame": 654,
+      "endFrame": 664
+    },
+    {
+      "word": "karne",
+      "startSec": 22.176,
+      "endSec": 22.483,
+      "startFrame": 665,
+      "endFrame": 674
+    },
+    {
+      "word": "ke",
+      "startSec": 22.483,
+      "endSec": 22.653,
+      "startFrame": 674,
+      "endFrame": 680
+    },
+    {
+      "word": "liye",
+      "startSec": 22.687,
+      "endSec": 22.949,
+      "startFrame": 681,
+      "endFrame": 688
+    },
+    {
+      "word": "AI",
+      "startSec": 23.051,
+      "endSec": 23.381,
+      "startFrame": 692,
+      "endFrame": 701
+    },
+    {
+      "word": "alag-alag",
+      "startSec": 23.392,
+      "endSec": 23.915,
+      "startFrame": 702,
+      "endFrame": 717
+    },
+    {
+      "word": "filters",
+      "startSec": 23.915,
+      "endSec": 24.426,
+      "startFrame": 717,
+      "endFrame": 733
+    },
+    {
+      "word": "seekhta",
+      "startSec": 24.426,
+      "endSec": 24.869,
+      "startFrame": 733,
+      "endFrame": 746
+    },
+    {
+      "word": "hai,",
+      "startSec": 24.869,
+      "endSec": 25.097,
+      "startFrame": 746,
+      "endFrame": 753
+    },
+    {
+      "word": "jisse",
+      "startSec": 25.335,
+      "endSec": 25.699,
+      "startFrame": 760,
+      "endFrame": 771
+    },
+    {
+      "word": "bante",
+      "startSec": 25.699,
+      "endSec": 26.074,
+      "startFrame": 771,
+      "endFrame": 782
+    },
+    {
+      "word": "hain",
+      "startSec": 26.074,
+      "endSec": 26.312,
+      "startFrame": 782,
+      "endFrame": 789
+    },
+    {
+      "word": "Feature",
+      "startSec": 26.312,
+      "endSec": 26.744,
+      "startFrame": 789,
+      "endFrame": 802
+    },
+    {
+      "word": "Maps—aur",
+      "startSec": 26.744,
+      "endSec": 27.119,
+      "startFrame": 802,
+      "endFrame": 814
+    },
+    {
+      "word": "inhe",
+      "startSec": 27.222,
+      "endSec": 27.392,
+      "startFrame": 817,
+      "endFrame": 822
+    },
+    {
+      "word": "stack",
+      "startSec": 27.472,
+      "endSec": 27.756,
+      "startFrame": 824,
+      "endFrame": 833
+    },
+    {
+      "word": "karne",
+      "startSec": 27.756,
+      "endSec": 28.074,
+      "startFrame": 833,
+      "endFrame": 842
+    },
+    {
+      "word": "par",
+      "startSec": 28.074,
+      "endSec": 28.392,
+      "startFrame": 842,
+      "endFrame": 852
+    },
+    {
+      "word": "banti",
+      "startSec": 28.392,
+      "endSec": 28.574,
+      "startFrame": 852,
+      "endFrame": 857
+    },
+    {
+      "word": "hai",
+      "startSec": 28.574,
+      "endSec": 28.972,
+      "startFrame": 857,
+      "endFrame": 869
+    },
+    {
+      "word": "ek",
+      "startSec": 28.972,
+      "endSec": 29.176,
+      "startFrame": 869,
+      "endFrame": 875
+    },
+    {
+      "word": "Convolutional",
+      "startSec": 29.369,
+      "endSec": 29.574,
+      "startFrame": 881,
+      "endFrame": 887
+    },
+    {
+      "word": "Layer!",
+      "startSec": 29.585,
+      "endSec": 30.79,
+      "startFrame": 888,
+      "endFrame": 924
+    },
+    {
+      "word": "Jab",
+      "startSec": 31.727,
+      "endSec": 31.989,
+      "startFrame": 952,
+      "endFrame": 960
+    },
+    {
+      "word": "aisi",
+      "startSec": 32.046,
+      "endSec": 32.352,
+      "startFrame": 961,
+      "endFrame": 971
+    },
+    {
+      "word": "kai",
+      "startSec": 32.364,
+      "endSec": 32.637,
+      "startFrame": 971,
+      "endFrame": 979
+    },
+    {
+      "word": "convolutional",
+      "startSec": 32.637,
+      "endSec": 33.398,
+      "startFrame": 979,
+      "endFrame": 1002
+    },
+    {
+      "word": "layers",
+      "startSec": 33.398,
+      "endSec": 33.807,
+      "startFrame": 1002,
+      "endFrame": 1014
+    },
+    {
+      "word": "ko",
+      "startSec": 33.807,
+      "endSec": 33.943,
+      "startFrame": 1014,
+      "endFrame": 1018
+    },
+    {
+      "word": "stack",
+      "startSec": 33.943,
+      "endSec": 34.284,
+      "startFrame": 1018,
+      "endFrame": 1029
+    },
+    {
+      "word": "kiya",
+      "startSec": 34.284,
+      "endSec": 34.546,
+      "startFrame": 1029,
+      "endFrame": 1036
+    },
+    {
+      "word": "jata",
+      "startSec": 34.546,
+      "endSec": 34.875,
+      "startFrame": 1036,
+      "endFrame": 1046
+    },
+    {
+      "word": "hai,",
+      "startSec": 34.875,
+      "endSec": 35.125,
+      "startFrame": 1046,
+      "endFrame": 1054
+    },
+    {
+      "word": "toh",
+      "startSec": 35.33,
+      "endSec": 35.512,
+      "startFrame": 1060,
+      "endFrame": 1065
+    },
+    {
+      "word": "network",
+      "startSec": 35.512,
+      "endSec": 35.966,
+      "startFrame": 1065,
+      "endFrame": 1079
+    },
+    {
+      "word": "pehle",
+      "startSec": 35.966,
+      "endSec": 36.341,
+      "startFrame": 1079,
+      "endFrame": 1090
+    },
+    {
+      "word": "edges,",
+      "startSec": 36.421,
+      "endSec": 36.818,
+      "startFrame": 1093,
+      "endFrame": 1105
+    },
+    {
+      "word": "phir",
+      "startSec": 37,
+      "endSec": 37.125,
+      "startFrame": 1110,
+      "endFrame": 1114
+    },
+    {
+      "word": "textures,",
+      "startSec": 37.148,
+      "endSec": 37.739,
+      "startFrame": 1114,
+      "endFrame": 1132
+    },
+    {
+      "word": "shapes,",
+      "startSec": 37.852,
+      "endSec": 38.296,
+      "startFrame": 1136,
+      "endFrame": 1149
+    },
+    {
+      "word": "aur",
+      "startSec": 38.432,
+      "endSec": 38.602,
+      "startFrame": 1153,
+      "endFrame": 1158
+    },
+    {
+      "word": "finally",
+      "startSec": 38.602,
+      "endSec": 39,
+      "startFrame": 1158,
+      "endFrame": 1170
+    },
+    {
+      "word": "complex",
+      "startSec": 39.012,
+      "endSec": 39.557,
+      "startFrame": 1170,
+      "endFrame": 1187
+    },
+    {
+      "word": "visual",
+      "startSec": 39.591,
+      "endSec": 40.046,
+      "startFrame": 1188,
+      "endFrame": 1201
+    },
+    {
+      "word": "features",
+      "startSec": 40.046,
+      "endSec": 40.58,
+      "startFrame": 1201,
+      "endFrame": 1217
+    },
+    {
+      "word": "samajhne",
+      "startSec": 40.625,
+      "endSec": 41.102,
+      "startFrame": 1219,
+      "endFrame": 1233
+    },
+    {
+      "word": "lagta",
+      "startSec": 41.102,
+      "endSec": 41.477,
+      "startFrame": 1233,
+      "endFrame": 1244
+    },
+    {
+      "word": "hai.",
+      "startSec": 41.477,
+      "endSec": 41.762,
+      "startFrame": 1244,
+      "endFrame": 1253
+    },
+    {
+      "word": "In",
+      "startSec": 43.055,
+      "endSec": 43.203,
+      "startFrame": 1292,
+      "endFrame": 1296
+    },
+    {
+      "word": "saare",
+      "startSec": 43.26,
+      "endSec": 43.59,
+      "startFrame": 1298,
+      "endFrame": 1308
+    },
+    {
+      "word": "features",
+      "startSec": 43.59,
+      "endSec": 44.112,
+      "startFrame": 1308,
+      "endFrame": 1323
+    },
+    {
+      "word": "ko",
+      "startSec": 44.124,
+      "endSec": 44.215,
+      "startFrame": 1324,
+      "endFrame": 1326
+    },
+    {
+      "word": "combine",
+      "startSec": 44.226,
+      "endSec": 44.669,
+      "startFrame": 1327,
+      "endFrame": 1340
+    },
+    {
+      "word": "karke",
+      "startSec": 44.715,
+      "endSec": 45.055,
+      "startFrame": 1341,
+      "endFrame": 1352
+    },
+    {
+      "word": "network",
+      "startSec": 45.055,
+      "endSec": 45.521,
+      "startFrame": 1352,
+      "endFrame": 1366
+    },
+    {
+      "word": "predict",
+      "startSec": 45.521,
+      "endSec": 45.84,
+      "startFrame": 1366,
+      "endFrame": 1375
+    },
+    {
+      "word": "karta",
+      "startSec": 45.862,
+      "endSec": 46.237,
+      "startFrame": 1376,
+      "endFrame": 1387
+    },
+    {
+      "word": "hai",
+      "startSec": 46.237,
+      "endSec": 46.476,
+      "startFrame": 1387,
+      "endFrame": 1394
+    },
+    {
+      "word": "ki",
+      "startSec": 46.658,
+      "endSec": 46.794,
+      "startFrame": 1400,
+      "endFrame": 1404
+    },
+    {
+      "word": "image",
+      "startSec": 46.851,
+      "endSec": 47.18,
+      "startFrame": 1406,
+      "endFrame": 1415
+    },
+    {
+      "word": "mein",
+      "startSec": 47.18,
+      "endSec": 47.328,
+      "startFrame": 1415,
+      "endFrame": 1420
+    },
+    {
+      "word": "kya",
+      "startSec": 47.328,
+      "endSec": 47.567,
+      "startFrame": 1420,
+      "endFrame": 1427
+    },
+    {
+      "word": "hai—aur",
+      "startSec": 47.567,
+      "endSec": 47.828,
+      "startFrame": 1427,
+      "endFrame": 1435
+    },
+    {
+      "word": "yahi",
+      "startSec": 47.976,
+      "endSec": 48.158,
+      "startFrame": 1439,
+      "endFrame": 1445
+    },
+    {
+      "word": "hai",
+      "startSec": 48.158,
+      "endSec": 48.476,
+      "startFrame": 1445,
+      "endFrame": 1454
+    },
+    {
+      "word": "Convolutional",
+      "startSec": 48.476,
+      "endSec": 48.669,
+      "startFrame": 1454,
+      "endFrame": 1460
+    },
+    {
+      "word": "Neural",
+      "startSec": 48.703,
+      "endSec": 49.521,
+      "startFrame": 1461,
+      "endFrame": 1486
+    },
+    {
+      "word": "Network!",
+      "startSec": 49.521,
+      "endSec": 50.499,
+      "startFrame": 1486,
+      "endFrame": 1515
+    },
+    {
+      "word": "Deep",
+      "startSec": 51.479,
+      "endSec": 51.786,
+      "startFrame": 1544,
+      "endFrame": 1554
+    },
+    {
+      "word": "Learning",
+      "startSec": 51.786,
+      "endSec": 52.275,
+      "startFrame": 1554,
+      "endFrame": 1568
+    },
+    {
+      "word": "aur",
+      "startSec": 52.298,
+      "endSec": 52.491,
+      "startFrame": 1569,
+      "endFrame": 1575
+    },
+    {
+      "word": "CNNs",
+      "startSec": 52.491,
+      "endSec": 53.07,
+      "startFrame": 1575,
+      "endFrame": 1592
+    },
+    {
+      "word": "ko",
+      "startSec": 53.07,
+      "endSec": 53.218,
+      "startFrame": 1592,
+      "endFrame": 1597
+    },
+    {
+      "word": "zero",
+      "startSec": 53.218,
+      "endSec": 53.559,
+      "startFrame": 1597,
+      "endFrame": 1607
+    },
+    {
+      "word": "se",
+      "startSec": 53.559,
+      "endSec": 53.729,
+      "startFrame": 1607,
+      "endFrame": 1612
+    },
+    {
+      "word": "master",
+      "startSec": 53.729,
+      "endSec": 54.127,
+      "startFrame": 1612,
+      "endFrame": 1624
+    },
+    {
+      "word": "karna",
+      "startSec": 54.127,
+      "endSec": 54.468,
+      "startFrame": 1624,
+      "endFrame": 1634
+    },
+    {
+      "word": "hai?",
+      "startSec": 54.468,
+      "endSec": 54.752,
+      "startFrame": 1634,
+      "endFrame": 1643
+    },
+    {
+      "word": "Neeche",
+      "startSec": 55.941,
+      "endSec": 56.304,
+      "startFrame": 1678,
+      "endFrame": 1689
+    },
+    {
+      "word": "comment",
+      "startSec": 56.316,
+      "endSec": 56.657,
+      "startFrame": 1689,
+      "endFrame": 1700
+    },
+    {
+      "word": "karo",
+      "startSec": 56.657,
+      "endSec": 56.986,
+      "startFrame": 1700,
+      "endFrame": 1710
+    },
+    {
+      "word": "\"PDF\",",
+      "startSec": 57.032,
+      "endSec": 57.645,
+      "startFrame": 1711,
+      "endFrame": 1729
+    },
+    {
+      "word": "main",
+      "startSec": 57.804,
+      "endSec": 57.998,
+      "startFrame": 1734,
+      "endFrame": 1740
+    },
+    {
+      "word": "aapko",
+      "startSec": 58.089,
+      "endSec": 58.475,
+      "startFrame": 1743,
+      "endFrame": 1754
+    },
+    {
+      "word": "complete",
+      "startSec": 58.498,
+      "endSec": 58.998,
+      "startFrame": 1755,
+      "endFrame": 1770
+    },
+    {
+      "word": "visual",
+      "startSec": 59.009,
+      "endSec": 59.475,
+      "startFrame": 1770,
+      "endFrame": 1784
+    },
+    {
+      "word": "notes",
+      "startSec": 59.475,
+      "endSec": 59.873,
+      "startFrame": 1784,
+      "endFrame": 1796
+    },
+    {
+      "word": "DM",
+      "startSec": 59.884,
+      "endSec": 60.214,
+      "startFrame": 1797,
+      "endFrame": 1806
+    },
+    {
+      "word": "kar",
+      "startSec": 60.214,
+      "endSec": 60.395,
+      "startFrame": 1806,
+      "endFrame": 1812
+    },
+    {
+      "word": "dunga—aur",
+      "startSec": 60.395,
+      "endSec": 60.793,
+      "startFrame": 1812,
+      "endFrame": 1824
+    },
+    {
+      "word": "follow",
+      "startSec": 61.02,
+      "endSec": 61.179,
+      "startFrame": 1831,
+      "endFrame": 1835
+    },
+    {
+      "word": "zaroor",
+      "startSec": 61.191,
+      "endSec": 61.589,
+      "startFrame": 1836,
+      "endFrame": 1848
+    },
+    {
+      "word": "kar",
+      "startSec": 61.589,
+      "endSec": 61.85,
+      "startFrame": 1848,
+      "endFrame": 1855
+    },
+    {
+      "word": "lena!",
+      "startSec": 61.85,
+      "endSec": 62.418,
+      "startFrame": 1855,
+      "endFrame": 1873
+    }
+  ]
+}

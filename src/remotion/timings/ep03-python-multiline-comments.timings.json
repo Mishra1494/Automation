@@ -1,0 +1,1061 @@
+{
+  "id": "ep03-python-multiline-comments",
+  "fps": 30,
+  "durationSeconds": 44.211,
+  "durationInFrames": 1327,
+  "audioFile": "audio/ep03-python-multiline-comments.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_flash_v2_5+reels-1.42x-loudnorm",
+  "generatedAt": "2026-12-11T16:18:35.944Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_hook": {
+      "id": "s1_hook",
+      "text": "An interviewer asked: How do we write a multiline comment in Python? The candidate replied: We write multiline comments using triple double-quotes or triple single-quotes. The interviewer smiled and said: No. Python does not support multiline comments. Here's why.",
+      "startSec": 0,
+      "endSec": 13.36,
+      "startFrame": 0,
+      "endFrame": 401
+    },
+    "s2_docs": {
+      "id": "s2_docs",
+      "text": "If you check the official Python documentation, it only defines single-line comments using hash. So what are triple double-quotes and triple single-quotes? They're actually string literals which are used as comments—but how do they behave like comments?",
+      "startSec": 13.67,
+      "endSec": 24.904,
+      "startFrame": 410,
+      "endFrame": 747
+    },
+    "s3_code": {
+      "id": "s3_code",
+      "text": "Take a triple-quoted string, assign it to a variable text, and run print text—it prints straight to the console! That means triple double-quotes or triple single-quotes is just a string literal—and because it sits unused during code execution, it behaves like a comment.",
+      "startSec": 25.215,
+      "endSec": 37.021,
+      "startFrame": 756,
+      "endFrame": 1111
+    },
+    "s4_runtime": {
+      "id": "s4_runtime",
+      "text": "But wait—if it's a string literal, does it still take up space in memory during runtime? Comment your answer below, and follow mlexplainer for more!",
+      "startSec": 37.381,
+      "endSec": 43.758,
+      "startFrame": 1121,
+      "endFrame": 1313
+    }
+  },
+  "cueOrder": [
+    "s1_hook",
+    "s2_docs",
+    "s3_code",
+    "s4_runtime"
+  ],
+  "words": [
+    {
+      "word": "An",
+      "startSec": 0,
+      "endSec": 0.131,
+      "startFrame": 0,
+      "endFrame": 4
+    },
+    {
+      "word": "interviewer",
+      "startSec": 0.188,
+      "endSec": 0.58,
+      "startFrame": 6,
+      "endFrame": 17
+    },
+    {
+      "word": "asked:",
+      "startSec": 0.638,
+      "endSec": 1.014,
+      "startFrame": 19,
+      "endFrame": 30
+    },
+    {
+      "word": "How",
+      "startSec": 1.186,
+      "endSec": 1.308,
+      "startFrame": 36,
+      "endFrame": 39
+    },
+    {
+      "word": "do",
+      "startSec": 1.341,
+      "endSec": 1.39,
+      "startFrame": 40,
+      "endFrame": 42
+    },
+    {
+      "word": "we",
+      "startSec": 1.423,
+      "endSec": 1.472,
+      "startFrame": 43,
+      "endFrame": 44
+    },
+    {
+      "word": "write",
+      "startSec": 1.505,
+      "endSec": 1.644,
+      "startFrame": 45,
+      "endFrame": 49
+    },
+    {
+      "word": "a",
+      "startSec": 1.66,
+      "endSec": 1.676,
+      "startFrame": 50,
+      "endFrame": 51
+    },
+    {
+      "word": "multiline",
+      "startSec": 1.718,
+      "endSec": 2.167,
+      "startFrame": 52,
+      "endFrame": 65
+    },
+    {
+      "word": "comment",
+      "startSec": 2.2,
+      "endSec": 2.518,
+      "startFrame": 66,
+      "endFrame": 76
+    },
+    {
+      "word": "in",
+      "startSec": 2.559,
+      "endSec": 2.608,
+      "startFrame": 77,
+      "endFrame": 78
+    },
+    {
+      "word": "Python?",
+      "startSec": 2.658,
+      "endSec": 3.14,
+      "startFrame": 80,
+      "endFrame": 94
+    },
+    {
+      "word": "The",
+      "startSec": 3.369,
+      "endSec": 3.458,
+      "startFrame": 101,
+      "endFrame": 104
+    },
+    {
+      "word": "candidate",
+      "startSec": 3.492,
+      "endSec": 3.811,
+      "startFrame": 105,
+      "endFrame": 114
+    },
+    {
+      "word": "replied:",
+      "startSec": 3.835,
+      "endSec": 4.268,
+      "startFrame": 115,
+      "endFrame": 128
+    },
+    {
+      "word": "We",
+      "startSec": 4.44,
+      "endSec": 4.546,
+      "startFrame": 133,
+      "endFrame": 136
+    },
+    {
+      "word": "write",
+      "startSec": 4.579,
+      "endSec": 4.742,
+      "startFrame": 137,
+      "endFrame": 142
+    },
+    {
+      "word": "multiline",
+      "startSec": 4.775,
+      "endSec": 5.241,
+      "startFrame": 143,
+      "endFrame": 157
+    },
+    {
+      "word": "comments",
+      "startSec": 5.274,
+      "endSec": 5.609,
+      "startFrame": 158,
+      "endFrame": 168
+    },
+    {
+      "word": "using",
+      "startSec": 5.666,
+      "endSec": 5.854,
+      "startFrame": 170,
+      "endFrame": 176
+    },
+    {
+      "word": "triple",
+      "startSec": 5.895,
+      "endSec": 6.124,
+      "startFrame": 177,
+      "endFrame": 184
+    },
+    {
+      "word": "double-quotes",
+      "startSec": 6.157,
+      "endSec": 6.582,
+      "startFrame": 185,
+      "endFrame": 197
+    },
+    {
+      "word": "or",
+      "startSec": 6.623,
+      "endSec": 6.713,
+      "startFrame": 199,
+      "endFrame": 201
+    },
+    {
+      "word": "triple",
+      "startSec": 6.762,
+      "endSec": 7.007,
+      "startFrame": 203,
+      "endFrame": 210
+    },
+    {
+      "word": "single-quotes.",
+      "startSec": 7.039,
+      "endSec": 7.694,
+      "startFrame": 211,
+      "endFrame": 231
+    },
+    {
+      "word": "The",
+      "startSec": 8.266,
+      "endSec": 8.356,
+      "startFrame": 248,
+      "endFrame": 251
+    },
+    {
+      "word": "interviewer",
+      "startSec": 8.389,
+      "endSec": 8.692,
+      "startFrame": 252,
+      "endFrame": 261
+    },
+    {
+      "word": "smiled",
+      "startSec": 8.724,
+      "endSec": 9.068,
+      "startFrame": 262,
+      "endFrame": 272
+    },
+    {
+      "word": "and",
+      "startSec": 9.092,
+      "endSec": 9.157,
+      "startFrame": 273,
+      "endFrame": 275
+    },
+    {
+      "word": "said:",
+      "startSec": 9.199,
+      "endSec": 9.534,
+      "startFrame": 276,
+      "endFrame": 286
+    },
+    {
+      "word": "No.",
+      "startSec": 9.804,
+      "endSec": 10.114,
+      "startFrame": 294,
+      "endFrame": 303
+    },
+    {
+      "word": "Python",
+      "startSec": 10.474,
+      "endSec": 10.866,
+      "startFrame": 314,
+      "endFrame": 326
+    },
+    {
+      "word": "does",
+      "startSec": 10.915,
+      "endSec": 11.03,
+      "startFrame": 327,
+      "endFrame": 331
+    },
+    {
+      "word": "not",
+      "startSec": 11.079,
+      "endSec": 11.201,
+      "startFrame": 332,
+      "endFrame": 336
+    },
+    {
+      "word": "support",
+      "startSec": 11.242,
+      "endSec": 11.512,
+      "startFrame": 337,
+      "endFrame": 345
+    },
+    {
+      "word": "multiline",
+      "startSec": 11.553,
+      "endSec": 11.978,
+      "startFrame": 347,
+      "endFrame": 359
+    },
+    {
+      "word": "comments.",
+      "startSec": 12.011,
+      "endSec": 12.518,
+      "startFrame": 360,
+      "endFrame": 376
+    },
+    {
+      "word": "Here's",
+      "startSec": 12.877,
+      "endSec": 13.041,
+      "startFrame": 386,
+      "endFrame": 391
+    },
+    {
+      "word": "why.",
+      "startSec": 13.065,
+      "endSec": 13.36,
+      "startFrame": 392,
+      "endFrame": 401
+    },
+    {
+      "word": "If",
+      "startSec": 13.67,
+      "endSec": 13.752,
+      "startFrame": 410,
+      "endFrame": 413
+    },
+    {
+      "word": "you",
+      "startSec": 13.777,
+      "endSec": 13.826,
+      "startFrame": 413,
+      "endFrame": 415
+    },
+    {
+      "word": "check",
+      "startSec": 13.875,
+      "endSec": 13.998,
+      "startFrame": 416,
+      "endFrame": 420
+    },
+    {
+      "word": "the",
+      "startSec": 14.03,
+      "endSec": 14.08,
+      "startFrame": 421,
+      "endFrame": 422
+    },
+    {
+      "word": "official",
+      "startSec": 14.12,
+      "endSec": 14.341,
+      "startFrame": 424,
+      "endFrame": 430
+    },
+    {
+      "word": "Python",
+      "startSec": 14.382,
+      "endSec": 14.635,
+      "startFrame": 431,
+      "endFrame": 439
+    },
+    {
+      "word": "documentation,",
+      "startSec": 14.676,
+      "endSec": 15.314,
+      "startFrame": 440,
+      "endFrame": 459
+    },
+    {
+      "word": "it",
+      "startSec": 15.461,
+      "endSec": 15.551,
+      "startFrame": 464,
+      "endFrame": 467
+    },
+    {
+      "word": "only",
+      "startSec": 15.6,
+      "endSec": 15.788,
+      "startFrame": 468,
+      "endFrame": 474
+    },
+    {
+      "word": "defines",
+      "startSec": 15.821,
+      "endSec": 16.148,
+      "startFrame": 475,
+      "endFrame": 484
+    },
+    {
+      "word": "single-line",
+      "startSec": 16.23,
+      "endSec": 16.72,
+      "startFrame": 487,
+      "endFrame": 502
+    },
+    {
+      "word": "comments",
+      "startSec": 16.753,
+      "endSec": 17.056,
+      "startFrame": 503,
+      "endFrame": 512
+    },
+    {
+      "word": "using",
+      "startSec": 17.104,
+      "endSec": 17.276,
+      "startFrame": 513,
+      "endFrame": 518
+    },
+    {
+      "word": "hash.",
+      "startSec": 17.325,
+      "endSec": 17.726,
+      "startFrame": 520,
+      "endFrame": 532
+    },
+    {
+      "word": "So",
+      "startSec": 18.216,
+      "endSec": 18.404,
+      "startFrame": 546,
+      "endFrame": 552
+    },
+    {
+      "word": "what",
+      "startSec": 18.715,
+      "endSec": 18.854,
+      "startFrame": 561,
+      "endFrame": 566
+    },
+    {
+      "word": "are",
+      "startSec": 18.879,
+      "endSec": 18.969,
+      "startFrame": 566,
+      "endFrame": 569
+    },
+    {
+      "word": "triple",
+      "startSec": 18.993,
+      "endSec": 19.255,
+      "startFrame": 570,
+      "endFrame": 578
+    },
+    {
+      "word": "double-quotes",
+      "startSec": 19.296,
+      "endSec": 19.713,
+      "startFrame": 579,
+      "endFrame": 591
+    },
+    {
+      "word": "and",
+      "startSec": 19.746,
+      "endSec": 19.827,
+      "startFrame": 592,
+      "endFrame": 595
+    },
+    {
+      "word": "triple",
+      "startSec": 19.868,
+      "endSec": 20.105,
+      "startFrame": 596,
+      "endFrame": 603
+    },
+    {
+      "word": "single-quotes?",
+      "startSec": 20.138,
+      "endSec": 20.792,
+      "startFrame": 604,
+      "endFrame": 624
+    },
+    {
+      "word": "They're",
+      "startSec": 20.963,
+      "endSec": 21.144,
+      "startFrame": 629,
+      "endFrame": 634
+    },
+    {
+      "word": "actually",
+      "startSec": 21.168,
+      "endSec": 21.413,
+      "startFrame": 635,
+      "endFrame": 642
+    },
+    {
+      "word": "string",
+      "startSec": 21.47,
+      "endSec": 21.757,
+      "startFrame": 644,
+      "endFrame": 653
+    },
+    {
+      "word": "literals",
+      "startSec": 21.822,
+      "endSec": 22.149,
+      "startFrame": 655,
+      "endFrame": 664
+    },
+    {
+      "word": "which",
+      "startSec": 22.174,
+      "endSec": 22.296,
+      "startFrame": 665,
+      "endFrame": 669
+    },
+    {
+      "word": "are",
+      "startSec": 22.329,
+      "endSec": 22.411,
+      "startFrame": 670,
+      "endFrame": 672
+    },
+    {
+      "word": "used",
+      "startSec": 22.468,
+      "endSec": 22.664,
+      "startFrame": 674,
+      "endFrame": 680
+    },
+    {
+      "word": "as",
+      "startSec": 22.697,
+      "endSec": 22.763,
+      "startFrame": 681,
+      "endFrame": 683
+    },
+    {
+      "word": "comments—but",
+      "startSec": 22.82,
+      "endSec": 23.678,
+      "startFrame": 685,
+      "endFrame": 710
+    },
+    {
+      "word": "how",
+      "startSec": 23.711,
+      "endSec": 23.785,
+      "startFrame": 711,
+      "endFrame": 714
+    },
+    {
+      "word": "do",
+      "startSec": 23.809,
+      "endSec": 23.85,
+      "startFrame": 714,
+      "endFrame": 716
+    },
+    {
+      "word": "they",
+      "startSec": 23.891,
+      "endSec": 23.973,
+      "startFrame": 717,
+      "endFrame": 719
+    },
+    {
+      "word": "behave",
+      "startSec": 24.022,
+      "endSec": 24.283,
+      "startFrame": 721,
+      "endFrame": 728
+    },
+    {
+      "word": "like",
+      "startSec": 24.315,
+      "endSec": 24.439,
+      "startFrame": 729,
+      "endFrame": 733
+    },
+    {
+      "word": "comments?",
+      "startSec": 24.463,
+      "endSec": 24.904,
+      "startFrame": 734,
+      "endFrame": 747
+    },
+    {
+      "word": "Take",
+      "startSec": 25.215,
+      "endSec": 25.379,
+      "startFrame": 756,
+      "endFrame": 761
+    },
+    {
+      "word": "a",
+      "startSec": 25.404,
+      "endSec": 25.42,
+      "startFrame": 762,
+      "endFrame": 763
+    },
+    {
+      "word": "triple-quoted",
+      "startSec": 25.461,
+      "endSec": 25.918,
+      "startFrame": 764,
+      "endFrame": 778
+    },
+    {
+      "word": "string,",
+      "startSec": 25.959,
+      "endSec": 26.311,
+      "startFrame": 779,
+      "endFrame": 789
+    },
+    {
+      "word": "assign",
+      "startSec": 26.368,
+      "endSec": 26.663,
+      "startFrame": 791,
+      "endFrame": 800
+    },
+    {
+      "word": "it",
+      "startSec": 26.695,
+      "endSec": 26.744,
+      "startFrame": 801,
+      "endFrame": 802
+    },
+    {
+      "word": "to",
+      "startSec": 26.768,
+      "endSec": 26.81,
+      "startFrame": 803,
+      "endFrame": 804
+    },
+    {
+      "word": "a",
+      "startSec": 26.875,
+      "endSec": 26.899,
+      "startFrame": 806,
+      "endFrame": 807
+    },
+    {
+      "word": "variable",
+      "startSec": 26.94,
+      "endSec": 27.275,
+      "startFrame": 808,
+      "endFrame": 818
+    },
+    {
+      "word": "text,",
+      "startSec": 27.3,
+      "endSec": 27.635,
+      "startFrame": 819,
+      "endFrame": 829
+    },
+    {
+      "word": "and",
+      "startSec": 27.717,
+      "endSec": 27.832,
+      "startFrame": 832,
+      "endFrame": 835
+    },
+    {
+      "word": "run",
+      "startSec": 27.889,
+      "endSec": 28.036,
+      "startFrame": 837,
+      "endFrame": 841
+    },
+    {
+      "word": "print",
+      "startSec": 28.085,
+      "endSec": 28.249,
+      "startFrame": 843,
+      "endFrame": 847
+    },
+    {
+      "word": "text—it",
+      "startSec": 28.281,
+      "endSec": 28.919,
+      "startFrame": 848,
+      "endFrame": 868
+    },
+    {
+      "word": "prints",
+      "startSec": 28.96,
+      "endSec": 29.164,
+      "startFrame": 869,
+      "endFrame": 875
+    },
+    {
+      "word": "straight",
+      "startSec": 29.23,
+      "endSec": 29.451,
+      "startFrame": 877,
+      "endFrame": 884
+    },
+    {
+      "word": "to",
+      "startSec": 29.475,
+      "endSec": 29.508,
+      "startFrame": 884,
+      "endFrame": 885
+    },
+    {
+      "word": "the",
+      "startSec": 29.549,
+      "endSec": 29.598,
+      "startFrame": 886,
+      "endFrame": 888
+    },
+    {
+      "word": "console!",
+      "startSec": 29.622,
+      "endSec": 30.145,
+      "startFrame": 889,
+      "endFrame": 904
+    },
+    {
+      "word": "That",
+      "startSec": 30.718,
+      "endSec": 30.856,
+      "startFrame": 922,
+      "endFrame": 926
+    },
+    {
+      "word": "means",
+      "startSec": 30.898,
+      "endSec": 31.077,
+      "startFrame": 927,
+      "endFrame": 932
+    },
+    {
+      "word": "triple",
+      "startSec": 31.118,
+      "endSec": 31.331,
+      "startFrame": 934,
+      "endFrame": 940
+    },
+    {
+      "word": "double-quotes",
+      "startSec": 31.356,
+      "endSec": 31.739,
+      "startFrame": 941,
+      "endFrame": 952
+    },
+    {
+      "word": "or",
+      "startSec": 31.78,
+      "endSec": 31.863,
+      "startFrame": 953,
+      "endFrame": 956
+    },
+    {
+      "word": "triple",
+      "startSec": 31.904,
+      "endSec": 32.108,
+      "startFrame": 957,
+      "endFrame": 963
+    },
+    {
+      "word": "single-quotes",
+      "startSec": 32.14,
+      "endSec": 32.582,
+      "startFrame": 964,
+      "endFrame": 977
+    },
+    {
+      "word": "is",
+      "startSec": 32.63,
+      "endSec": 32.72,
+      "startFrame": 979,
+      "endFrame": 982
+    },
+    {
+      "word": "just",
+      "startSec": 32.761,
+      "endSec": 32.901,
+      "startFrame": 983,
+      "endFrame": 987
+    },
+    {
+      "word": "a",
+      "startSec": 32.933,
+      "endSec": 32.949,
+      "startFrame": 988,
+      "endFrame": 989
+    },
+    {
+      "word": "string",
+      "startSec": 32.99,
+      "endSec": 33.227,
+      "startFrame": 990,
+      "endFrame": 997
+    },
+    {
+      "word": "literal—and",
+      "startSec": 33.293,
+      "endSec": 33.906,
+      "startFrame": 999,
+      "endFrame": 1017
+    },
+    {
+      "word": "because",
+      "startSec": 33.947,
+      "endSec": 34.16,
+      "startFrame": 1018,
+      "endFrame": 1025
+    },
+    {
+      "word": "it",
+      "startSec": 34.184,
+      "endSec": 34.233,
+      "startFrame": 1026,
+      "endFrame": 1027
+    },
+    {
+      "word": "sits",
+      "startSec": 34.265,
+      "endSec": 34.405,
+      "startFrame": 1028,
+      "endFrame": 1032
+    },
+    {
+      "word": "unused",
+      "startSec": 34.454,
+      "endSec": 34.846,
+      "startFrame": 1034,
+      "endFrame": 1045
+    },
+    {
+      "word": "during",
+      "startSec": 34.895,
+      "endSec": 35.092,
+      "startFrame": 1047,
+      "endFrame": 1053
+    },
+    {
+      "word": "code",
+      "startSec": 35.132,
+      "endSec": 35.288,
+      "startFrame": 1054,
+      "endFrame": 1059
+    },
+    {
+      "word": "execution,",
+      "startSec": 35.313,
+      "endSec": 35.868,
+      "startFrame": 1059,
+      "endFrame": 1076
+    },
+    {
+      "word": "it",
+      "startSec": 35.991,
+      "endSec": 36.073,
+      "startFrame": 1080,
+      "endFrame": 1082
+    },
+    {
+      "word": "behaves",
+      "startSec": 36.106,
+      "endSec": 36.367,
+      "startFrame": 1083,
+      "endFrame": 1091
+    },
+    {
+      "word": "like",
+      "startSec": 36.392,
+      "endSec": 36.498,
+      "startFrame": 1092,
+      "endFrame": 1095
+    },
+    {
+      "word": "a",
+      "startSec": 36.514,
+      "endSec": 36.53,
+      "startFrame": 1095,
+      "endFrame": 1096
+    },
+    {
+      "word": "comment.",
+      "startSec": 36.571,
+      "endSec": 37.021,
+      "startFrame": 1097,
+      "endFrame": 1111
+    },
+    {
+      "word": "But",
+      "startSec": 37.381,
+      "endSec": 37.495,
+      "startFrame": 1121,
+      "endFrame": 1125
+    },
+    {
+      "word": "wait—if",
+      "startSec": 37.528,
+      "endSec": 38.101,
+      "startFrame": 1126,
+      "endFrame": 1143
+    },
+    {
+      "word": "it's",
+      "startSec": 38.133,
+      "endSec": 38.223,
+      "startFrame": 1144,
+      "endFrame": 1147
+    },
+    {
+      "word": "a",
+      "startSec": 38.248,
+      "endSec": 38.264,
+      "startFrame": 1147,
+      "endFrame": 1148
+    },
+    {
+      "word": "string",
+      "startSec": 38.305,
+      "endSec": 38.509,
+      "startFrame": 1149,
+      "endFrame": 1155
+    },
+    {
+      "word": "literal,",
+      "startSec": 38.566,
+      "endSec": 38.894,
+      "startFrame": 1157,
+      "endFrame": 1167
+    },
+    {
+      "word": "does",
+      "startSec": 38.983,
+      "endSec": 39.098,
+      "startFrame": 1169,
+      "endFrame": 1173
+    },
+    {
+      "word": "it",
+      "startSec": 39.13,
+      "endSec": 39.171,
+      "startFrame": 1174,
+      "endFrame": 1175
+    },
+    {
+      "word": "still",
+      "startSec": 39.196,
+      "endSec": 39.343,
+      "startFrame": 1176,
+      "endFrame": 1180
+    },
+    {
+      "word": "take",
+      "startSec": 39.384,
+      "endSec": 39.515,
+      "startFrame": 1182,
+      "endFrame": 1185
+    },
+    {
+      "word": "up",
+      "startSec": 39.539,
+      "endSec": 39.605,
+      "startFrame": 1186,
+      "endFrame": 1188
+    },
+    {
+      "word": "space",
+      "startSec": 39.637,
+      "endSec": 39.875,
+      "startFrame": 1189,
+      "endFrame": 1196
+    },
+    {
+      "word": "in",
+      "startSec": 39.907,
+      "endSec": 39.948,
+      "startFrame": 1197,
+      "endFrame": 1198
+    },
+    {
+      "word": "memory",
+      "startSec": 39.989,
+      "endSec": 40.185,
+      "startFrame": 1200,
+      "endFrame": 1206
+    },
+    {
+      "word": "during",
+      "startSec": 40.226,
+      "endSec": 40.398,
+      "startFrame": 1207,
+      "endFrame": 1212
+    },
+    {
+      "word": "runtime?",
+      "startSec": 40.455,
+      "endSec": 40.97,
+      "startFrame": 1214,
+      "endFrame": 1229
+    },
+    {
+      "word": "Comment",
+      "startSec": 41.199,
+      "endSec": 41.469,
+      "startFrame": 1236,
+      "endFrame": 1244
+    },
+    {
+      "word": "your",
+      "startSec": 41.494,
+      "endSec": 41.575,
+      "startFrame": 1245,
+      "endFrame": 1247
+    },
+    {
+      "word": "answer",
+      "startSec": 41.616,
+      "endSec": 41.788,
+      "startFrame": 1248,
+      "endFrame": 1254
+    },
+    {
+      "word": "below,",
+      "startSec": 41.829,
+      "endSec": 42.205,
+      "startFrame": 1255,
+      "endFrame": 1266
+    },
+    {
+      "word": "and",
+      "startSec": 42.287,
+      "endSec": 42.401,
+      "startFrame": 1269,
+      "endFrame": 1272
+    },
+    {
+      "word": "follow",
+      "startSec": 42.45,
+      "endSec": 42.671,
+      "startFrame": 1274,
+      "endFrame": 1280
+    },
+    {
+      "word": "mlexplainer",
+      "startSec": 42.72,
+      "endSec": 43.186,
+      "startFrame": 1282,
+      "endFrame": 1296
+    },
+    {
+      "word": "for",
+      "startSec": 43.227,
+      "endSec": 43.3,
+      "startFrame": 1297,
+      "endFrame": 1299
+    },
+    {
+      "word": "more!",
+      "startSec": 43.333,
+      "endSec": 43.758,
+      "startFrame": 1300,
+      "endFrame": 1313
+    }
+  ]
+}

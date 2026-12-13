@@ -1,0 +1,1032 @@
+{
+  "id": "ai-vs-automation-hinglish",
+  "fps": 30,
+  "durationSeconds": 66.806,
+  "durationInFrames": 2004,
+  "audioFile": "audio/ai-vs-automation-hinglish.mp3",
+  "voiceId": "hi-IN-MadhurNeural",
+  "modelId": "edge-tts:+16%",
+  "generatedAt": "2026-12-05T12:20:57.794Z",
+  "mode": "edge-tts",
+  "cues": {
+    "hook": {
+      "id": "hook",
+      "text": "Tumhara elevator khud decide karta hai kis floor pe jaana hai... but kya woh AI hai?",
+      "startSec": 0,
+      "endSec": 6.048,
+      "startFrame": 0,
+      "endFrame": 181
+    },
+    "s1_auto": {
+      "id": "s1_auto",
+      "text": "Not really! Most elevators bas pre-programmed instructions follow karte hain. No learning, no intelligence — just automation!",
+      "startSec": 6.048,
+      "endSec": 16.056,
+      "startFrame": 181,
+      "endFrame": 482
+    },
+    "s2_ai": {
+      "id": "s2_ai",
+      "text": "AI tab hota hai jab machines data se patterns identify karke predictions, recommendations ya decisions generate karti hain.",
+      "startSec": 16.056,
+      "endSec": 24.648,
+      "startFrame": 482,
+      "endFrame": 739
+    },
+    "s3_examples": {
+      "id": "s3_examples",
+      "text": "Jaise phone ka face unlock, Netflix recommendations, ya ChatGPT. Ye sab AI ke examples hain!",
+      "startSec": 24.648,
+      "endSec": 32.904,
+      "startFrame": 739,
+      "endFrame": 987
+    },
+    "s4_diff": {
+      "id": "s4_diff",
+      "text": "Simple difference samjho: Automation follows fixed rules. AI uses data aur inference to handle tasks intelligently.",
+      "startSec": 32.904,
+      "endSec": 42.432,
+      "startFrame": 987,
+      "endFrame": 1273
+    },
+    "s5_ml": {
+      "id": "s5_ml",
+      "text": "Machine Learning, AI ka ek subset hai, jahan systems training data se patterns learn karte hain. Matlab, all ML is AI, but all AI is not ML!",
+      "startSec": 42.432,
+      "endSec": 54.072,
+      "startFrame": 1273,
+      "endFrame": 1622
+    },
+    "ending": {
+      "id": "ending",
+      "text": "Toh yaad rakho — har smart machine AI nahi hoti! Smart lagna aur actually AI use karna, dono alag cheezein hain. Follow for more AI, simply explained!",
+      "startSec": 54.072,
+      "endSec": 66.384,
+      "startFrame": 1622,
+      "endFrame": 1992
+    }
+  },
+  "cueOrder": [
+    "hook",
+    "s1_auto",
+    "s2_ai",
+    "s3_examples",
+    "s4_diff",
+    "s5_ml",
+    "ending"
+  ],
+  "words": [
+    {
+      "word": "Tumhara",
+      "startSec": 0.093,
+      "endSec": 0.492,
+      "startFrame": 3,
+      "endFrame": 15
+    },
+    {
+      "word": "elevator",
+      "startSec": 0.546,
+      "endSec": 1.009,
+      "startFrame": 16,
+      "endFrame": 30
+    },
+    {
+      "word": "khud",
+      "startSec": 1.02,
+      "endSec": 1.268,
+      "startFrame": 31,
+      "endFrame": 38
+    },
+    {
+      "word": "decide",
+      "startSec": 1.268,
+      "endSec": 1.656,
+      "startFrame": 38,
+      "endFrame": 50
+    },
+    {
+      "word": "karta",
+      "startSec": 1.677,
+      "endSec": 2.033,
+      "startFrame": 50,
+      "endFrame": 61
+    },
+    {
+      "word": "hai",
+      "startSec": 2.033,
+      "endSec": 2.237,
+      "startFrame": 61,
+      "endFrame": 67
+    },
+    {
+      "word": "kis",
+      "startSec": 2.313,
+      "endSec": 2.539,
+      "startFrame": 69,
+      "endFrame": 76
+    },
+    {
+      "word": "floor",
+      "startSec": 2.539,
+      "endSec": 2.798,
+      "startFrame": 76,
+      "endFrame": 84
+    },
+    {
+      "word": "pe",
+      "startSec": 2.798,
+      "endSec": 2.97,
+      "startFrame": 84,
+      "endFrame": 89
+    },
+    {
+      "word": "jaana",
+      "startSec": 2.97,
+      "endSec": 3.283,
+      "startFrame": 89,
+      "endFrame": 98
+    },
+    {
+      "word": "hai...",
+      "startSec": 3.283,
+      "endSec": 3.509,
+      "startFrame": 98,
+      "endFrame": 105
+    },
+    {
+      "word": "but",
+      "startSec": 3.606,
+      "endSec": 3.832,
+      "startFrame": 108,
+      "endFrame": 115
+    },
+    {
+      "word": "kya",
+      "startSec": 3.843,
+      "endSec": 4.048,
+      "startFrame": 115,
+      "endFrame": 121
+    },
+    {
+      "word": "woh",
+      "startSec": 4.059,
+      "endSec": 4.242,
+      "startFrame": 122,
+      "endFrame": 127
+    },
+    {
+      "word": "AI",
+      "startSec": 4.285,
+      "endSec": 4.608,
+      "startFrame": 129,
+      "endFrame": 138
+    },
+    {
+      "word": "hai?",
+      "startSec": 4.608,
+      "endSec": 4.888,
+      "startFrame": 138,
+      "endFrame": 147
+    },
+    {
+      "word": "Not",
+      "startSec": 6.141,
+      "endSec": 6.275,
+      "startFrame": 184,
+      "endFrame": 188
+    },
+    {
+      "word": "really!",
+      "startSec": 6.287,
+      "endSec": 6.42,
+      "startFrame": 189,
+      "endFrame": 193
+    },
+    {
+      "word": "Most",
+      "startSec": 6.443,
+      "endSec": 6.82,
+      "startFrame": 193,
+      "endFrame": 205
+    },
+    {
+      "word": "elevators",
+      "startSec": 7.643,
+      "endSec": 7.955,
+      "startFrame": 229,
+      "endFrame": 239
+    },
+    {
+      "word": "bas",
+      "startSec": 8.009,
+      "endSec": 8.58,
+      "startFrame": 240,
+      "endFrame": 257
+    },
+    {
+      "word": "pre-programmed",
+      "startSec": 8.58,
+      "endSec": 8.839,
+      "startFrame": 257,
+      "endFrame": 265
+    },
+    {
+      "word": "instructions",
+      "startSec": 8.839,
+      "endSec": 9.572,
+      "startFrame": 265,
+      "endFrame": 287
+    },
+    {
+      "word": "follow",
+      "startSec": 9.647,
+      "endSec": 10.304,
+      "startFrame": 289,
+      "endFrame": 309
+    },
+    {
+      "word": "karte",
+      "startSec": 10.304,
+      "endSec": 10.563,
+      "startFrame": 309,
+      "endFrame": 317
+    },
+    {
+      "word": "hain.",
+      "startSec": 10.563,
+      "endSec": 10.929,
+      "startFrame": 317,
+      "endFrame": 328
+    },
+    {
+      "word": "No",
+      "startSec": 10.94,
+      "endSec": 11.598,
+      "startFrame": 328,
+      "endFrame": 348
+    },
+    {
+      "word": "learning,",
+      "startSec": 12.373,
+      "endSec": 12.524,
+      "startFrame": 371,
+      "endFrame": 376
+    },
+    {
+      "word": "no",
+      "startSec": 12.578,
+      "endSec": 13.052,
+      "startFrame": 377,
+      "endFrame": 392
+    },
+    {
+      "word": "intelligence",
+      "startSec": 13.139,
+      "endSec": 13.397,
+      "startFrame": 394,
+      "endFrame": 402
+    },
+    {
+      "word": "—",
+      "startSec": 13.419,
+      "endSec": 14.098,
+      "startFrame": 403,
+      "endFrame": 423
+    },
+    {
+      "word": "just",
+      "startSec": 14.195,
+      "endSec": 14.529,
+      "startFrame": 426,
+      "endFrame": 436
+    },
+    {
+      "word": "automation!",
+      "startSec": 14.582,
+      "endSec": 15.207,
+      "startFrame": 437,
+      "endFrame": 456
+    },
+    {
+      "word": "AI",
+      "startSec": 16.149,
+      "endSec": 16.472,
+      "startFrame": 484,
+      "endFrame": 494
+    },
+    {
+      "word": "tab",
+      "startSec": 16.472,
+      "endSec": 16.699,
+      "startFrame": 494,
+      "endFrame": 501
+    },
+    {
+      "word": "hota",
+      "startSec": 16.699,
+      "endSec": 17.043,
+      "startFrame": 501,
+      "endFrame": 511
+    },
+    {
+      "word": "hai",
+      "startSec": 17.043,
+      "endSec": 17.259,
+      "startFrame": 511,
+      "endFrame": 518
+    },
+    {
+      "word": "jab",
+      "startSec": 17.345,
+      "endSec": 17.615,
+      "startFrame": 520,
+      "endFrame": 528
+    },
+    {
+      "word": "machines",
+      "startSec": 17.615,
+      "endSec": 18.035,
+      "startFrame": 528,
+      "endFrame": 541
+    },
+    {
+      "word": "data",
+      "startSec": 18.035,
+      "endSec": 18.39,
+      "startFrame": 541,
+      "endFrame": 552
+    },
+    {
+      "word": "se",
+      "startSec": 18.39,
+      "endSec": 18.563,
+      "startFrame": 552,
+      "endFrame": 557
+    },
+    {
+      "word": "patterns",
+      "startSec": 18.563,
+      "endSec": 19.112,
+      "startFrame": 557,
+      "endFrame": 573
+    },
+    {
+      "word": "identify",
+      "startSec": 19.166,
+      "endSec": 19.824,
+      "startFrame": 575,
+      "endFrame": 595
+    },
+    {
+      "word": "karke",
+      "startSec": 19.824,
+      "endSec": 20.168,
+      "startFrame": 595,
+      "endFrame": 605
+    },
+    {
+      "word": "predictions,",
+      "startSec": 20.168,
+      "endSec": 20.793,
+      "startFrame": 605,
+      "endFrame": 624
+    },
+    {
+      "word": "recommendations",
+      "startSec": 20.923,
+      "endSec": 21.72,
+      "startFrame": 628,
+      "endFrame": 652
+    },
+    {
+      "word": "ya",
+      "startSec": 21.72,
+      "endSec": 21.871,
+      "startFrame": 652,
+      "endFrame": 656
+    },
+    {
+      "word": "decisions",
+      "startSec": 21.893,
+      "endSec": 22.41,
+      "startFrame": 657,
+      "endFrame": 672
+    },
+    {
+      "word": "generate",
+      "startSec": 22.431,
+      "endSec": 22.798,
+      "startFrame": 673,
+      "endFrame": 684
+    },
+    {
+      "word": "karti",
+      "startSec": 22.809,
+      "endSec": 23.164,
+      "startFrame": 684,
+      "endFrame": 695
+    },
+    {
+      "word": "hain.",
+      "startSec": 23.164,
+      "endSec": 23.886,
+      "startFrame": 695,
+      "endFrame": 717
+    },
+    {
+      "word": "Jaise",
+      "startSec": 24.741,
+      "endSec": 25.129,
+      "startFrame": 742,
+      "endFrame": 754
+    },
+    {
+      "word": "phone",
+      "startSec": 25.129,
+      "endSec": 25.409,
+      "startFrame": 754,
+      "endFrame": 762
+    },
+    {
+      "word": "ka",
+      "startSec": 25.442,
+      "endSec": 25.592,
+      "startFrame": 763,
+      "endFrame": 768
+    },
+    {
+      "word": "face",
+      "startSec": 25.592,
+      "endSec": 25.916,
+      "startFrame": 768,
+      "endFrame": 777
+    },
+    {
+      "word": "unlock,",
+      "startSec": 25.948,
+      "endSec": 26.379,
+      "startFrame": 778,
+      "endFrame": 791
+    },
+    {
+      "word": "Netflix",
+      "startSec": 26.476,
+      "endSec": 27.026,
+      "startFrame": 794,
+      "endFrame": 811
+    },
+    {
+      "word": "recommendations,",
+      "startSec": 27.026,
+      "endSec": 27.823,
+      "startFrame": 811,
+      "endFrame": 835
+    },
+    {
+      "word": "ya",
+      "startSec": 27.888,
+      "endSec": 28.06,
+      "startFrame": 837,
+      "endFrame": 842
+    },
+    {
+      "word": "ChatGPT.",
+      "startSec": 28.082,
+      "endSec": 28.89,
+      "startFrame": 842,
+      "endFrame": 867
+    },
+    {
+      "word": "Ye",
+      "startSec": 29.756,
+      "endSec": 29.96,
+      "startFrame": 893,
+      "endFrame": 899
+    },
+    {
+      "word": "sab",
+      "startSec": 29.96,
+      "endSec": 30.219,
+      "startFrame": 899,
+      "endFrame": 907
+    },
+    {
+      "word": "AI",
+      "startSec": 30.295,
+      "endSec": 30.629,
+      "startFrame": 909,
+      "endFrame": 919
+    },
+    {
+      "word": "ke",
+      "startSec": 30.629,
+      "endSec": 30.79,
+      "startFrame": 919,
+      "endFrame": 924
+    },
+    {
+      "word": "examples",
+      "startSec": 30.844,
+      "endSec": 31.588,
+      "startFrame": 925,
+      "endFrame": 948
+    },
+    {
+      "word": "hain!",
+      "startSec": 31.588,
+      "endSec": 32.04,
+      "startFrame": 948,
+      "endFrame": 961
+    },
+    {
+      "word": "Simple",
+      "startSec": 32.997,
+      "endSec": 33.46,
+      "startFrame": 990,
+      "endFrame": 1004
+    },
+    {
+      "word": "difference",
+      "startSec": 33.46,
+      "endSec": 33.902,
+      "startFrame": 1004,
+      "endFrame": 1017
+    },
+    {
+      "word": "samjho:",
+      "startSec": 33.913,
+      "endSec": 34.376,
+      "startFrame": 1017,
+      "endFrame": 1031
+    },
+    {
+      "word": "Automation",
+      "startSec": 34.516,
+      "endSec": 35.379,
+      "startFrame": 1035,
+      "endFrame": 1061
+    },
+    {
+      "word": "follows",
+      "startSec": 35.379,
+      "endSec": 35.745,
+      "startFrame": 1061,
+      "endFrame": 1072
+    },
+    {
+      "word": "fixed",
+      "startSec": 35.745,
+      "endSec": 35.917,
+      "startFrame": 1072,
+      "endFrame": 1078
+    },
+    {
+      "word": "rules.",
+      "startSec": 35.917,
+      "endSec": 36.284,
+      "startFrame": 1078,
+      "endFrame": 1089
+    },
+    {
+      "word": "AI",
+      "startSec": 36.284,
+      "endSec": 37.753,
+      "startFrame": 1089,
+      "endFrame": 1133
+    },
+    {
+      "word": "uses",
+      "startSec": 37.775,
+      "endSec": 38.055,
+      "startFrame": 1133,
+      "endFrame": 1142
+    },
+    {
+      "word": "data",
+      "startSec": 38.066,
+      "endSec": 38.4,
+      "startFrame": 1142,
+      "endFrame": 1152
+    },
+    {
+      "word": "aur",
+      "startSec": 38.4,
+      "endSec": 38.572,
+      "startFrame": 1152,
+      "endFrame": 1157
+    },
+    {
+      "word": "inference",
+      "startSec": 38.583,
+      "endSec": 39.229,
+      "startFrame": 1157,
+      "endFrame": 1177
+    },
+    {
+      "word": "to",
+      "startSec": 39.305,
+      "endSec": 39.801,
+      "startFrame": 1179,
+      "endFrame": 1194
+    },
+    {
+      "word": "handle",
+      "startSec": 39.801,
+      "endSec": 39.919,
+      "startFrame": 1194,
+      "endFrame": 1198
+    },
+    {
+      "word": "tasks",
+      "startSec": 39.941,
+      "endSec": 40.318,
+      "startFrame": 1198,
+      "endFrame": 1210
+    },
+    {
+      "word": "intelligently.",
+      "startSec": 40.318,
+      "endSec": 41.557,
+      "startFrame": 1210,
+      "endFrame": 1247
+    },
+    {
+      "word": "Machine",
+      "startSec": 42.525,
+      "endSec": 42.924,
+      "startFrame": 1276,
+      "endFrame": 1288
+    },
+    {
+      "word": "Learning,",
+      "startSec": 42.924,
+      "endSec": 43.312,
+      "startFrame": 1288,
+      "endFrame": 1299
+    },
+    {
+      "word": "AI",
+      "startSec": 43.463,
+      "endSec": 43.764,
+      "startFrame": 1304,
+      "endFrame": 1313
+    },
+    {
+      "word": "ka",
+      "startSec": 43.764,
+      "endSec": 43.937,
+      "startFrame": 1313,
+      "endFrame": 1318
+    },
+    {
+      "word": "ek",
+      "startSec": 44.012,
+      "endSec": 44.206,
+      "startFrame": 1320,
+      "endFrame": 1326
+    },
+    {
+      "word": "subset",
+      "startSec": 44.206,
+      "endSec": 44.669,
+      "startFrame": 1326,
+      "endFrame": 1340
+    },
+    {
+      "word": "hai,",
+      "startSec": 44.669,
+      "endSec": 44.928,
+      "startFrame": 1340,
+      "endFrame": 1348
+    },
+    {
+      "word": "jahan",
+      "startSec": 45.187,
+      "endSec": 45.467,
+      "startFrame": 1356,
+      "endFrame": 1364
+    },
+    {
+      "word": "systems",
+      "startSec": 45.467,
+      "endSec": 45.963,
+      "startFrame": 1364,
+      "endFrame": 1379
+    },
+    {
+      "word": "training",
+      "startSec": 45.963,
+      "endSec": 46.329,
+      "startFrame": 1379,
+      "endFrame": 1390
+    },
+    {
+      "word": "data",
+      "startSec": 46.351,
+      "endSec": 46.652,
+      "startFrame": 1391,
+      "endFrame": 1400
+    },
+    {
+      "word": "se",
+      "startSec": 46.652,
+      "endSec": 46.803,
+      "startFrame": 1400,
+      "endFrame": 1404
+    },
+    {
+      "word": "patterns",
+      "startSec": 46.814,
+      "endSec": 47.342,
+      "startFrame": 1404,
+      "endFrame": 1420
+    },
+    {
+      "word": "learn",
+      "startSec": 47.374,
+      "endSec": 47.665,
+      "startFrame": 1421,
+      "endFrame": 1430
+    },
+    {
+      "word": "karte",
+      "startSec": 47.697,
+      "endSec": 48.021,
+      "startFrame": 1431,
+      "endFrame": 1441
+    },
+    {
+      "word": "hain.",
+      "startSec": 48.032,
+      "endSec": 48.7,
+      "startFrame": 1441,
+      "endFrame": 1461
+    },
+    {
+      "word": "Matlab,",
+      "startSec": 49.469,
+      "endSec": 49.91,
+      "startFrame": 1484,
+      "endFrame": 1497
+    },
+    {
+      "word": "all",
+      "startSec": 49.954,
+      "endSec": 50.147,
+      "startFrame": 1499,
+      "endFrame": 1504
+    },
+    {
+      "word": "ML",
+      "startSec": 50.201,
+      "endSec": 50.546,
+      "startFrame": 1506,
+      "endFrame": 1516
+    },
+    {
+      "word": "is",
+      "startSec": 50.611,
+      "endSec": 50.762,
+      "startFrame": 1518,
+      "endFrame": 1523
+    },
+    {
+      "word": "AI,",
+      "startSec": 50.837,
+      "endSec": 51.257,
+      "startFrame": 1525,
+      "endFrame": 1538
+    },
+    {
+      "word": "but",
+      "startSec": 51.376,
+      "endSec": 51.624,
+      "startFrame": 1541,
+      "endFrame": 1549
+    },
+    {
+      "word": "all",
+      "startSec": 51.678,
+      "endSec": 51.861,
+      "startFrame": 1550,
+      "endFrame": 1556
+    },
+    {
+      "word": "AI",
+      "startSec": 51.936,
+      "endSec": 52.26,
+      "startFrame": 1558,
+      "endFrame": 1568
+    },
+    {
+      "word": "is",
+      "startSec": 52.324,
+      "endSec": 52.497,
+      "startFrame": 1570,
+      "endFrame": 1575
+    },
+    {
+      "word": "not",
+      "startSec": 52.497,
+      "endSec": 52.766,
+      "startFrame": 1575,
+      "endFrame": 1583
+    },
+    {
+      "word": "ML!",
+      "startSec": 52.82,
+      "endSec": 53.219,
+      "startFrame": 1585,
+      "endFrame": 1597
+    },
+    {
+      "word": "Toh",
+      "startSec": 54.165,
+      "endSec": 54.225,
+      "startFrame": 1625,
+      "endFrame": 1627
+    },
+    {
+      "word": "yaad",
+      "startSec": 54.23,
+      "endSec": 54.289,
+      "startFrame": 1627,
+      "endFrame": 1629
+    },
+    {
+      "word": "rakho",
+      "startSec": 54.294,
+      "endSec": 54.585,
+      "startFrame": 1629,
+      "endFrame": 1638
+    },
+    {
+      "word": "—",
+      "startSec": 54.585,
+      "endSec": 54.941,
+      "startFrame": 1638,
+      "endFrame": 1648
+    },
+    {
+      "word": "har",
+      "startSec": 55.006,
+      "endSec": 55.221,
+      "startFrame": 1650,
+      "endFrame": 1657
+    },
+    {
+      "word": "smart",
+      "startSec": 55.221,
+      "endSec": 55.598,
+      "startFrame": 1657,
+      "endFrame": 1668
+    },
+    {
+      "word": "machine",
+      "startSec": 55.609,
+      "endSec": 55.975,
+      "startFrame": 1668,
+      "endFrame": 1679
+    },
+    {
+      "word": "AI",
+      "startSec": 56.051,
+      "endSec": 56.353,
+      "startFrame": 1682,
+      "endFrame": 1691
+    },
+    {
+      "word": "nahi",
+      "startSec": 56.353,
+      "endSec": 56.611,
+      "startFrame": 1691,
+      "endFrame": 1698
+    },
+    {
+      "word": "hoti!",
+      "startSec": 56.611,
+      "endSec": 56.999,
+      "startFrame": 1698,
+      "endFrame": 1710
+    },
+    {
+      "word": "Smart",
+      "startSec": 57.822,
+      "endSec": 58.21,
+      "startFrame": 1735,
+      "endFrame": 1746
+    },
+    {
+      "word": "lagna",
+      "startSec": 58.221,
+      "endSec": 58.609,
+      "startFrame": 1747,
+      "endFrame": 1758
+    },
+    {
+      "word": "aur",
+      "startSec": 58.641,
+      "endSec": 58.803,
+      "startFrame": 1759,
+      "endFrame": 1764
+    },
+    {
+      "word": "actually",
+      "startSec": 58.889,
+      "endSec": 59.438,
+      "startFrame": 1767,
+      "endFrame": 1783
+    },
+    {
+      "word": "AI",
+      "startSec": 59.471,
+      "endSec": 59.816,
+      "startFrame": 1784,
+      "endFrame": 1794
+    },
+    {
+      "word": "use",
+      "startSec": 59.837,
+      "endSec": 60.117,
+      "startFrame": 1795,
+      "endFrame": 1804
+    },
+    {
+      "word": "karna,",
+      "startSec": 60.117,
+      "endSec": 60.441,
+      "startFrame": 1804,
+      "endFrame": 1813
+    },
+    {
+      "word": "dono",
+      "startSec": 60.613,
+      "endSec": 60.979,
+      "startFrame": 1818,
+      "endFrame": 1829
+    },
+    {
+      "word": "alag",
+      "startSec": 61.001,
+      "endSec": 61.249,
+      "startFrame": 1830,
+      "endFrame": 1837
+    },
+    {
+      "word": "cheezein",
+      "startSec": 61.27,
+      "endSec": 61.626,
+      "startFrame": 1838,
+      "endFrame": 1849
+    },
+    {
+      "word": "hain.",
+      "startSec": 61.626,
+      "endSec": 62.326,
+      "startFrame": 1849,
+      "endFrame": 1870
+    },
+    {
+      "word": "Follow",
+      "startSec": 63.134,
+      "endSec": 63.447,
+      "startFrame": 1894,
+      "endFrame": 1903
+    },
+    {
+      "word": "for",
+      "startSec": 63.447,
+      "endSec": 63.706,
+      "startFrame": 1903,
+      "endFrame": 1911
+    },
+    {
+      "word": "more",
+      "startSec": 63.706,
+      "endSec": 63.932,
+      "startFrame": 1911,
+      "endFrame": 1918
+    },
+    {
+      "word": "AI,",
+      "startSec": 64.018,
+      "endSec": 64.417,
+      "startFrame": 1921,
+      "endFrame": 1933
+    },
+    {
+      "word": "simply",
+      "startSec": 64.492,
+      "endSec": 64.956,
+      "startFrame": 1935,
+      "endFrame": 1949
+    },
+    {
+      "word": "explained!",
+      "startSec": 64.999,
+      "endSec": 65.548,
+      "startFrame": 1950,
+      "endFrame": 1966
+    }
+  ]
+}

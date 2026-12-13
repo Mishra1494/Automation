@@ -1,0 +1,1326 @@
+{
+  "id": "ep02-ai-without-ml",
+  "fps": 30,
+  "durationSeconds": 64.288,
+  "durationInFrames": 1929,
+  "audioFile": "audio/ep02-ai-without-ml.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_flash_v2_5+reels-1.21x-loudnorm",
+  "generatedAt": "2026-12-10T17:50:17.784Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_hook": {
+      "id": "s1_hook",
+      "text": "An interviewer asked: Is Artificial Intelligence possible without Machine Learning and Deep Learning? The candidate replied, No, because ML and DL are the core foundations of AI. The interviewer smiled and said, That's the biggest misconception of all. Actually, the answer is YES—and here's how.",
+      "startSec": 0,
+      "endSec": 17.309,
+      "startFrame": 0,
+      "endFrame": 519
+    },
+    "s2_chess": {
+      "id": "s2_chess",
+      "text": "Imagine a chess-playing computer. It is given the rules of chess and an algorithm called Minimax.",
+      "startSec": 17.731,
+      "endSec": 23.047,
+      "startFrame": 532,
+      "endFrame": 691
+    },
+    "s3_minimax": {
+      "id": "s3_minimax",
+      "text": "This algorithm evaluates all possible moves and the opponent's responses to pick the optimal next move.",
+      "startSec": 23.545,
+      "endSec": 28.832,
+      "startFrame": 706,
+      "endFrame": 865
+    },
+    "s4_noml": {
+      "id": "s4_noml",
+      "text": "It doesn't need to learn from historical data—yet the computer is still reasoning and making decisions. And that is a classic example of Artificial Intelligence.",
+      "startSec": 29.255,
+      "endSec": 37.065,
+      "startFrame": 878,
+      "endFrame": 1112
+    },
+    "s5_trad_vs_ml": {
+      "id": "s5_trad_vs_ml",
+      "text": "In Traditional AI, machines make decisions based on predefined rules and algorithms. Whereas in Machine Learning, machines learn patterns from data—for example, a spam detection model learns from email data to identify which emails are spam.",
+      "startSec": 37.852,
+      "endSec": 50.622,
+      "startFrame": 1136,
+      "endFrame": 1519
+    },
+    "s6_recap": {
+      "id": "s6_recap",
+      "text": "So remember: every Machine Learning system is part of AI, but not every AI system uses Machine Learning.",
+      "startSec": 50.939,
+      "endSec": 56.774,
+      "startFrame": 1528,
+      "endFrame": 1703
+    },
+    "s7_cta": {
+      "id": "s7_cta",
+      "text": "Now here's an interview question for you: Can a rule-based chatbot be built without Machine Learning? Drop your answer in the comments!",
+      "startSec": 57.195,
+      "endSec": 63.826,
+      "startFrame": 1716,
+      "endFrame": 1915
+    }
+  },
+  "cueOrder": [
+    "s1_hook",
+    "s2_chess",
+    "s3_minimax",
+    "s4_noml",
+    "s5_trad_vs_ml",
+    "s6_recap",
+    "s7_cta"
+  ],
+  "words": [
+    {
+      "word": "An",
+      "startSec": 0,
+      "endSec": 0.144,
+      "startFrame": 0,
+      "endFrame": 4
+    },
+    {
+      "word": "interviewer",
+      "startSec": 0.202,
+      "endSec": 0.633,
+      "startFrame": 6,
+      "endFrame": 19
+    },
+    {
+      "word": "asked:",
+      "startSec": 0.701,
+      "endSec": 1.189,
+      "startFrame": 21,
+      "endFrame": 36
+    },
+    {
+      "word": "Is",
+      "startSec": 1.765,
+      "endSec": 1.947,
+      "startFrame": 53,
+      "endFrame": 58
+    },
+    {
+      "word": "Artificial",
+      "startSec": 2.024,
+      "endSec": 2.494,
+      "startFrame": 61,
+      "endFrame": 75
+    },
+    {
+      "word": "Intelligence",
+      "startSec": 2.542,
+      "endSec": 3.041,
+      "startFrame": 76,
+      "endFrame": 91
+    },
+    {
+      "word": "possible",
+      "startSec": 3.07,
+      "endSec": 3.454,
+      "startFrame": 92,
+      "endFrame": 104
+    },
+    {
+      "word": "without",
+      "startSec": 3.483,
+      "endSec": 3.722,
+      "startFrame": 104,
+      "endFrame": 112
+    },
+    {
+      "word": "Machine",
+      "startSec": 3.78,
+      "endSec": 4.087,
+      "startFrame": 113,
+      "endFrame": 123
+    },
+    {
+      "word": "Learning",
+      "startSec": 4.126,
+      "endSec": 4.413,
+      "startFrame": 124,
+      "endFrame": 132
+    },
+    {
+      "word": "and",
+      "startSec": 4.461,
+      "endSec": 4.567,
+      "startFrame": 134,
+      "endFrame": 137
+    },
+    {
+      "word": "Deep",
+      "startSec": 4.624,
+      "endSec": 4.817,
+      "startFrame": 139,
+      "endFrame": 145
+    },
+    {
+      "word": "Learning?",
+      "startSec": 4.883,
+      "endSec": 5.344,
+      "startFrame": 146,
+      "endFrame": 160
+    },
+    {
+      "word": "The",
+      "startSec": 5.92,
+      "endSec": 6.025,
+      "startFrame": 178,
+      "endFrame": 181
+    },
+    {
+      "word": "candidate",
+      "startSec": 6.064,
+      "endSec": 6.409,
+      "startFrame": 182,
+      "endFrame": 192
+    },
+    {
+      "word": "replied,",
+      "startSec": 6.438,
+      "endSec": 6.936,
+      "startFrame": 193,
+      "endFrame": 208
+    },
+    {
+      "word": "No,",
+      "startSec": 7.081,
+      "endSec": 7.369,
+      "startFrame": 212,
+      "endFrame": 221
+    },
+    {
+      "word": "because",
+      "startSec": 7.398,
+      "endSec": 7.656,
+      "startFrame": 222,
+      "endFrame": 230
+    },
+    {
+      "word": "ML",
+      "startSec": 7.695,
+      "endSec": 7.993,
+      "startFrame": 231,
+      "endFrame": 240
+    },
+    {
+      "word": "and",
+      "startSec": 8.05,
+      "endSec": 8.136,
+      "startFrame": 242,
+      "endFrame": 244
+    },
+    {
+      "word": "DL",
+      "startSec": 8.174,
+      "endSec": 8.491,
+      "startFrame": 245,
+      "endFrame": 255
+    },
+    {
+      "word": "are",
+      "startSec": 8.568,
+      "endSec": 8.655,
+      "startFrame": 257,
+      "endFrame": 260
+    },
+    {
+      "word": "the",
+      "startSec": 8.683,
+      "endSec": 8.74,
+      "startFrame": 260,
+      "endFrame": 262
+    },
+    {
+      "word": "core",
+      "startSec": 8.807,
+      "endSec": 9.057,
+      "startFrame": 264,
+      "endFrame": 272
+    },
+    {
+      "word": "foundations",
+      "startSec": 9.105,
+      "endSec": 9.69,
+      "startFrame": 273,
+      "endFrame": 291
+    },
+    {
+      "word": "of",
+      "startSec": 9.719,
+      "endSec": 9.777,
+      "startFrame": 292,
+      "endFrame": 293
+    },
+    {
+      "word": "AI.",
+      "startSec": 9.825,
+      "endSec": 10.381,
+      "startFrame": 295,
+      "endFrame": 311
+    },
+    {
+      "word": "The",
+      "startSec": 10.88,
+      "endSec": 10.995,
+      "startFrame": 326,
+      "endFrame": 330
+    },
+    {
+      "word": "interviewer",
+      "startSec": 11.043,
+      "endSec": 11.379,
+      "startFrame": 331,
+      "endFrame": 341
+    },
+    {
+      "word": "smiled",
+      "startSec": 11.427,
+      "endSec": 11.831,
+      "startFrame": 343,
+      "endFrame": 355
+    },
+    {
+      "word": "and",
+      "startSec": 11.869,
+      "endSec": 11.945,
+      "startFrame": 356,
+      "endFrame": 358
+    },
+    {
+      "word": "said,",
+      "startSec": 11.993,
+      "endSec": 12.377,
+      "startFrame": 360,
+      "endFrame": 371
+    },
+    {
+      "word": "That's",
+      "startSec": 12.579,
+      "endSec": 12.818,
+      "startFrame": 377,
+      "endFrame": 385
+    },
+    {
+      "word": "the",
+      "startSec": 12.866,
+      "endSec": 12.934,
+      "startFrame": 386,
+      "endFrame": 388
+    },
+    {
+      "word": "biggest",
+      "startSec": 13.001,
+      "endSec": 13.279,
+      "startFrame": 390,
+      "endFrame": 398
+    },
+    {
+      "word": "misconception",
+      "startSec": 13.327,
+      "endSec": 13.893,
+      "startFrame": 400,
+      "endFrame": 417
+    },
+    {
+      "word": "of",
+      "startSec": 13.921,
+      "endSec": 13.97,
+      "startFrame": 418,
+      "endFrame": 419
+    },
+    {
+      "word": "all.",
+      "startSec": 14.027,
+      "endSec": 14.344,
+      "startFrame": 421,
+      "endFrame": 430
+    },
+    {
+      "word": "Actually,",
+      "startSec": 14.708,
+      "endSec": 15.102,
+      "startFrame": 441,
+      "endFrame": 453
+    },
+    {
+      "word": "the",
+      "startSec": 15.121,
+      "endSec": 15.179,
+      "startFrame": 454,
+      "endFrame": 455
+    },
+    {
+      "word": "answer",
+      "startSec": 15.226,
+      "endSec": 15.467,
+      "startFrame": 457,
+      "endFrame": 464
+    },
+    {
+      "word": "is",
+      "startSec": 15.534,
+      "endSec": 15.659,
+      "startFrame": 466,
+      "endFrame": 470
+    },
+    {
+      "word": "YES—and",
+      "startSec": 15.802,
+      "endSec": 16.618,
+      "startFrame": 474,
+      "endFrame": 499
+    },
+    {
+      "word": "here's",
+      "startSec": 16.666,
+      "endSec": 16.839,
+      "startFrame": 500,
+      "endFrame": 505
+    },
+    {
+      "word": "how.",
+      "startSec": 16.887,
+      "endSec": 17.309,
+      "startFrame": 507,
+      "endFrame": 519
+    },
+    {
+      "word": "Imagine",
+      "startSec": 17.731,
+      "endSec": 18.086,
+      "startFrame": 532,
+      "endFrame": 543
+    },
+    {
+      "word": "a",
+      "startSec": 18.105,
+      "endSec": 18.134,
+      "startFrame": 543,
+      "endFrame": 544
+    },
+    {
+      "word": "chess-playing",
+      "startSec": 18.192,
+      "endSec": 18.758,
+      "startFrame": 546,
+      "endFrame": 563
+    },
+    {
+      "word": "computer.",
+      "startSec": 18.806,
+      "endSec": 19.42,
+      "startFrame": 564,
+      "endFrame": 583
+    },
+    {
+      "word": "It",
+      "startSec": 19.688,
+      "endSec": 19.794,
+      "startFrame": 591,
+      "endFrame": 594
+    },
+    {
+      "word": "is",
+      "startSec": 19.832,
+      "endSec": 19.89,
+      "startFrame": 595,
+      "endFrame": 597
+    },
+    {
+      "word": "given",
+      "startSec": 19.938,
+      "endSec": 20.13,
+      "startFrame": 598,
+      "endFrame": 604
+    },
+    {
+      "word": "the",
+      "startSec": 20.169,
+      "endSec": 20.226,
+      "startFrame": 605,
+      "endFrame": 607
+    },
+    {
+      "word": "rules",
+      "startSec": 20.274,
+      "endSec": 20.59,
+      "startFrame": 608,
+      "endFrame": 618
+    },
+    {
+      "word": "of",
+      "startSec": 20.638,
+      "endSec": 20.696,
+      "startFrame": 619,
+      "endFrame": 621
+    },
+    {
+      "word": "chess",
+      "startSec": 20.744,
+      "endSec": 21.099,
+      "startFrame": 622,
+      "endFrame": 633
+    },
+    {
+      "word": "and",
+      "startSec": 21.3,
+      "endSec": 21.445,
+      "startFrame": 639,
+      "endFrame": 643
+    },
+    {
+      "word": "an",
+      "startSec": 21.502,
+      "endSec": 21.55,
+      "startFrame": 645,
+      "endFrame": 647
+    },
+    {
+      "word": "algorithm",
+      "startSec": 21.598,
+      "endSec": 22.02,
+      "startFrame": 648,
+      "endFrame": 661
+    },
+    {
+      "word": "called",
+      "startSec": 22.078,
+      "endSec": 22.327,
+      "startFrame": 662,
+      "endFrame": 670
+    },
+    {
+      "word": "Minimax.",
+      "startSec": 22.384,
+      "endSec": 23.047,
+      "startFrame": 672,
+      "endFrame": 691
+    },
+    {
+      "word": "This",
+      "startSec": 23.545,
+      "endSec": 23.718,
+      "startFrame": 706,
+      "endFrame": 712
+    },
+    {
+      "word": "algorithm",
+      "startSec": 23.785,
+      "endSec": 24.217,
+      "startFrame": 714,
+      "endFrame": 727
+    },
+    {
+      "word": "evaluates",
+      "startSec": 24.275,
+      "endSec": 24.783,
+      "startFrame": 728,
+      "endFrame": 743
+    },
+    {
+      "word": "all",
+      "startSec": 24.831,
+      "endSec": 25.042,
+      "startFrame": 745,
+      "endFrame": 751
+    },
+    {
+      "word": "possible",
+      "startSec": 25.1,
+      "endSec": 25.474,
+      "startFrame": 753,
+      "endFrame": 764
+    },
+    {
+      "word": "moves",
+      "startSec": 25.503,
+      "endSec": 25.82,
+      "startFrame": 765,
+      "endFrame": 775
+    },
+    {
+      "word": "and",
+      "startSec": 25.993,
+      "endSec": 26.126,
+      "startFrame": 780,
+      "endFrame": 784
+    },
+    {
+      "word": "the",
+      "startSec": 26.165,
+      "endSec": 26.222,
+      "startFrame": 785,
+      "endFrame": 787
+    },
+    {
+      "word": "opponent's",
+      "startSec": 26.27,
+      "endSec": 26.626,
+      "startFrame": 788,
+      "endFrame": 799
+    },
+    {
+      "word": "responses",
+      "startSec": 26.664,
+      "endSec": 27.144,
+      "startFrame": 800,
+      "endFrame": 814
+    },
+    {
+      "word": "to",
+      "startSec": 27.192,
+      "endSec": 27.24,
+      "startFrame": 816,
+      "endFrame": 817
+    },
+    {
+      "word": "pick",
+      "startSec": 27.307,
+      "endSec": 27.47,
+      "startFrame": 819,
+      "endFrame": 824
+    },
+    {
+      "word": "the",
+      "startSec": 27.518,
+      "endSec": 27.575,
+      "startFrame": 826,
+      "endFrame": 827
+    },
+    {
+      "word": "optimal",
+      "startSec": 27.633,
+      "endSec": 28.036,
+      "startFrame": 829,
+      "endFrame": 841
+    },
+    {
+      "word": "next",
+      "startSec": 28.132,
+      "endSec": 28.362,
+      "startFrame": 844,
+      "endFrame": 851
+    },
+    {
+      "word": "move.",
+      "startSec": 28.43,
+      "endSec": 28.832,
+      "startFrame": 853,
+      "endFrame": 865
+    },
+    {
+      "word": "It",
+      "startSec": 29.255,
+      "endSec": 29.35,
+      "startFrame": 878,
+      "endFrame": 881
+    },
+    {
+      "word": "doesn't",
+      "startSec": 29.389,
+      "endSec": 29.591,
+      "startFrame": 882,
+      "endFrame": 888
+    },
+    {
+      "word": "need",
+      "startSec": 29.619,
+      "endSec": 29.744,
+      "startFrame": 889,
+      "endFrame": 892
+    },
+    {
+      "word": "to",
+      "startSec": 29.773,
+      "endSec": 29.821,
+      "startFrame": 893,
+      "endFrame": 895
+    },
+    {
+      "word": "learn",
+      "startSec": 29.869,
+      "endSec": 30.032,
+      "startFrame": 896,
+      "endFrame": 901
+    },
+    {
+      "word": "from",
+      "startSec": 30.07,
+      "endSec": 30.176,
+      "startFrame": 902,
+      "endFrame": 905
+    },
+    {
+      "word": "historical",
+      "startSec": 30.224,
+      "endSec": 30.636,
+      "startFrame": 907,
+      "endFrame": 919
+    },
+    {
+      "word": "data—yet",
+      "startSec": 30.684,
+      "endSec": 31.327,
+      "startFrame": 921,
+      "endFrame": 940
+    },
+    {
+      "word": "the",
+      "startSec": 31.356,
+      "endSec": 31.413,
+      "startFrame": 941,
+      "endFrame": 942
+    },
+    {
+      "word": "computer",
+      "startSec": 31.461,
+      "endSec": 31.855,
+      "startFrame": 944,
+      "endFrame": 956
+    },
+    {
+      "word": "is",
+      "startSec": 31.931,
+      "endSec": 32.066,
+      "startFrame": 958,
+      "endFrame": 962
+    },
+    {
+      "word": "still",
+      "startSec": 32.133,
+      "endSec": 32.393,
+      "startFrame": 964,
+      "endFrame": 972
+    },
+    {
+      "word": "reasoning",
+      "startSec": 32.498,
+      "endSec": 32.891,
+      "startFrame": 975,
+      "endFrame": 987
+    },
+    {
+      "word": "and",
+      "startSec": 32.949,
+      "endSec": 33.064,
+      "startFrame": 988,
+      "endFrame": 992
+    },
+    {
+      "word": "making",
+      "startSec": 33.121,
+      "endSec": 33.361,
+      "startFrame": 994,
+      "endFrame": 1001
+    },
+    {
+      "word": "decisions.",
+      "startSec": 33.409,
+      "endSec": 34.043,
+      "startFrame": 1002,
+      "endFrame": 1021
+    },
+    {
+      "word": "And",
+      "startSec": 34.36,
+      "endSec": 34.484,
+      "startFrame": 1031,
+      "endFrame": 1035
+    },
+    {
+      "word": "that",
+      "startSec": 34.532,
+      "endSec": 34.676,
+      "startFrame": 1036,
+      "endFrame": 1040
+    },
+    {
+      "word": "is",
+      "startSec": 34.714,
+      "endSec": 34.782,
+      "startFrame": 1041,
+      "endFrame": 1043
+    },
+    {
+      "word": "a",
+      "startSec": 34.82,
+      "endSec": 34.839,
+      "startFrame": 1045,
+      "endFrame": 1046
+    },
+    {
+      "word": "classic",
+      "startSec": 34.897,
+      "endSec": 35.261,
+      "startFrame": 1047,
+      "endFrame": 1058
+    },
+    {
+      "word": "example",
+      "startSec": 35.319,
+      "endSec": 35.721,
+      "startFrame": 1060,
+      "endFrame": 1072
+    },
+    {
+      "word": "of",
+      "startSec": 35.76,
+      "endSec": 35.817,
+      "startFrame": 1073,
+      "endFrame": 1075
+    },
+    {
+      "word": "Artificial",
+      "startSec": 35.885,
+      "endSec": 36.345,
+      "startFrame": 1077,
+      "endFrame": 1090
+    },
+    {
+      "word": "Intelligence.",
+      "startSec": 36.393,
+      "endSec": 37.065,
+      "startFrame": 1092,
+      "endFrame": 1112
+    },
+    {
+      "word": "In",
+      "startSec": 37.852,
+      "endSec": 37.977,
+      "startFrame": 1136,
+      "endFrame": 1139
+    },
+    {
+      "word": "Traditional",
+      "startSec": 38.015,
+      "endSec": 38.437,
+      "startFrame": 1140,
+      "endFrame": 1153
+    },
+    {
+      "word": "AI,",
+      "startSec": 38.504,
+      "endSec": 39.06,
+      "startFrame": 1155,
+      "endFrame": 1172
+    },
+    {
+      "word": "machines",
+      "startSec": 39.204,
+      "endSec": 39.645,
+      "startFrame": 1176,
+      "endFrame": 1189
+    },
+    {
+      "word": "make",
+      "startSec": 39.693,
+      "endSec": 39.838,
+      "startFrame": 1191,
+      "endFrame": 1195
+    },
+    {
+      "word": "decisions",
+      "startSec": 39.866,
+      "endSec": 40.26,
+      "startFrame": 1196,
+      "endFrame": 1208
+    },
+    {
+      "word": "based",
+      "startSec": 40.317,
+      "endSec": 40.538,
+      "startFrame": 1210,
+      "endFrame": 1216
+    },
+    {
+      "word": "on",
+      "startSec": 40.577,
+      "endSec": 40.653,
+      "startFrame": 1217,
+      "endFrame": 1220
+    },
+    {
+      "word": "predefined",
+      "startSec": 40.721,
+      "endSec": 41.267,
+      "startFrame": 1222,
+      "endFrame": 1238
+    },
+    {
+      "word": "rules",
+      "startSec": 41.315,
+      "endSec": 41.612,
+      "startFrame": 1239,
+      "endFrame": 1248
+    },
+    {
+      "word": "and",
+      "startSec": 41.651,
+      "endSec": 41.728,
+      "startFrame": 1250,
+      "endFrame": 1252
+    },
+    {
+      "word": "algorithms.",
+      "startSec": 41.785,
+      "endSec": 42.438,
+      "startFrame": 1254,
+      "endFrame": 1273
+    },
+    {
+      "word": "Whereas",
+      "startSec": 42.707,
+      "endSec": 43.119,
+      "startFrame": 1281,
+      "endFrame": 1294
+    },
+    {
+      "word": "in",
+      "startSec": 43.177,
+      "endSec": 43.234,
+      "startFrame": 1295,
+      "endFrame": 1297
+    },
+    {
+      "word": "Machine",
+      "startSec": 43.273,
+      "endSec": 43.57,
+      "startFrame": 1298,
+      "endFrame": 1307
+    },
+    {
+      "word": "Learning,",
+      "startSec": 43.599,
+      "endSec": 43.849,
+      "startFrame": 1308,
+      "endFrame": 1315
+    },
+    {
+      "word": "machines",
+      "startSec": 43.868,
+      "endSec": 44.184,
+      "startFrame": 1316,
+      "endFrame": 1326
+    },
+    {
+      "word": "learn",
+      "startSec": 44.232,
+      "endSec": 44.424,
+      "startFrame": 1327,
+      "endFrame": 1333
+    },
+    {
+      "word": "patterns",
+      "startSec": 44.501,
+      "endSec": 44.894,
+      "startFrame": 1335,
+      "endFrame": 1347
+    },
+    {
+      "word": "from",
+      "startSec": 44.932,
+      "endSec": 45.048,
+      "startFrame": 1348,
+      "endFrame": 1351
+    },
+    {
+      "word": "data—for",
+      "startSec": 45.096,
+      "endSec": 45.671,
+      "startFrame": 1353,
+      "endFrame": 1370
+    },
+    {
+      "word": "example,",
+      "startSec": 45.719,
+      "endSec": 46.189,
+      "startFrame": 1372,
+      "endFrame": 1386
+    },
+    {
+      "word": "a",
+      "startSec": 46.295,
+      "endSec": 46.353,
+      "startFrame": 1389,
+      "endFrame": 1391
+    },
+    {
+      "word": "spam",
+      "startSec": 46.42,
+      "endSec": 46.765,
+      "startFrame": 1393,
+      "endFrame": 1403
+    },
+    {
+      "word": "detection",
+      "startSec": 46.832,
+      "endSec": 47.197,
+      "startFrame": 1405,
+      "endFrame": 1416
+    },
+    {
+      "word": "model",
+      "startSec": 47.245,
+      "endSec": 47.465,
+      "startFrame": 1417,
+      "endFrame": 1424
+    },
+    {
+      "word": "learns",
+      "startSec": 47.514,
+      "endSec": 47.715,
+      "startFrame": 1425,
+      "endFrame": 1431
+    },
+    {
+      "word": "from",
+      "startSec": 47.754,
+      "endSec": 47.879,
+      "startFrame": 1433,
+      "endFrame": 1436
+    },
+    {
+      "word": "email",
+      "startSec": 47.974,
+      "endSec": 48.339,
+      "startFrame": 1439,
+      "endFrame": 1450
+    },
+    {
+      "word": "data",
+      "startSec": 48.397,
+      "endSec": 48.607,
+      "startFrame": 1452,
+      "endFrame": 1458
+    },
+    {
+      "word": "to",
+      "startSec": 48.751,
+      "endSec": 48.847,
+      "startFrame": 1463,
+      "endFrame": 1465
+    },
+    {
+      "word": "identify",
+      "startSec": 48.924,
+      "endSec": 49.356,
+      "startFrame": 1468,
+      "endFrame": 1481
+    },
+    {
+      "word": "which",
+      "startSec": 49.423,
+      "endSec": 49.586,
+      "startFrame": 1483,
+      "endFrame": 1488
+    },
+    {
+      "word": "emails",
+      "startSec": 49.644,
+      "endSec": 49.941,
+      "startFrame": 1489,
+      "endFrame": 1498
+    },
+    {
+      "word": "are",
+      "startSec": 49.97,
+      "endSec": 50.066,
+      "startFrame": 1499,
+      "endFrame": 1502
+    },
+    {
+      "word": "spam.",
+      "startSec": 50.095,
+      "endSec": 50.622,
+      "startFrame": 1503,
+      "endFrame": 1519
+    },
+    {
+      "word": "So",
+      "startSec": 50.939,
+      "endSec": 51.131,
+      "startFrame": 1528,
+      "endFrame": 1534
+    },
+    {
+      "word": "remember:",
+      "startSec": 51.227,
+      "endSec": 51.793,
+      "startFrame": 1537,
+      "endFrame": 1554
+    },
+    {
+      "word": "every",
+      "startSec": 52.11,
+      "endSec": 52.398,
+      "startFrame": 1563,
+      "endFrame": 1572
+    },
+    {
+      "word": "Machine",
+      "startSec": 52.455,
+      "endSec": 52.782,
+      "startFrame": 1574,
+      "endFrame": 1583
+    },
+    {
+      "word": "Learning",
+      "startSec": 52.811,
+      "endSec": 53.05,
+      "startFrame": 1584,
+      "endFrame": 1592
+    },
+    {
+      "word": "system",
+      "startSec": 53.108,
+      "endSec": 53.367,
+      "startFrame": 1593,
+      "endFrame": 1601
+    },
+    {
+      "word": "is",
+      "startSec": 53.405,
+      "endSec": 53.473,
+      "startFrame": 1602,
+      "endFrame": 1604
+    },
+    {
+      "word": "part",
+      "startSec": 53.53,
+      "endSec": 53.741,
+      "startFrame": 1606,
+      "endFrame": 1612
+    },
+    {
+      "word": "of",
+      "startSec": 53.77,
+      "endSec": 53.818,
+      "startFrame": 1613,
+      "endFrame": 1615
+    },
+    {
+      "word": "AI,",
+      "startSec": 53.866,
+      "endSec": 54.326,
+      "startFrame": 1616,
+      "endFrame": 1630
+    },
+    {
+      "word": "but",
+      "startSec": 54.499,
+      "endSec": 54.614,
+      "startFrame": 1635,
+      "endFrame": 1638
+    },
+    {
+      "word": "not",
+      "startSec": 54.653,
+      "endSec": 54.778,
+      "startFrame": 1640,
+      "endFrame": 1643
+    },
+    {
+      "word": "every",
+      "startSec": 54.826,
+      "endSec": 55.007,
+      "startFrame": 1645,
+      "endFrame": 1650
+    },
+    {
+      "word": "AI",
+      "startSec": 55.055,
+      "endSec": 55.334,
+      "startFrame": 1652,
+      "endFrame": 1660
+    },
+    {
+      "word": "system",
+      "startSec": 55.382,
+      "endSec": 55.66,
+      "startFrame": 1661,
+      "endFrame": 1670
+    },
+    {
+      "word": "uses",
+      "startSec": 55.756,
+      "endSec": 56.015,
+      "startFrame": 1673,
+      "endFrame": 1680
+    },
+    {
+      "word": "Machine",
+      "startSec": 56.073,
+      "endSec": 56.38,
+      "startFrame": 1682,
+      "endFrame": 1691
+    },
+    {
+      "word": "Learning.",
+      "startSec": 56.408,
+      "endSec": 56.774,
+      "startFrame": 1692,
+      "endFrame": 1703
+    },
+    {
+      "word": "Now",
+      "startSec": 57.195,
+      "endSec": 57.311,
+      "startFrame": 1716,
+      "endFrame": 1719
+    },
+    {
+      "word": "here's",
+      "startSec": 57.359,
+      "endSec": 57.521,
+      "startFrame": 1721,
+      "endFrame": 1726
+    },
+    {
+      "word": "an",
+      "startSec": 57.54,
+      "endSec": 57.588,
+      "startFrame": 1726,
+      "endFrame": 1728
+    },
+    {
+      "word": "interview",
+      "startSec": 57.617,
+      "endSec": 57.877,
+      "startFrame": 1729,
+      "endFrame": 1736
+    },
+    {
+      "word": "question",
+      "startSec": 57.934,
+      "endSec": 58.251,
+      "startFrame": 1738,
+      "endFrame": 1748
+    },
+    {
+      "word": "for",
+      "startSec": 58.308,
+      "endSec": 58.424,
+      "startFrame": 1749,
+      "endFrame": 1753
+    },
+    {
+      "word": "you:",
+      "startSec": 58.481,
+      "endSec": 58.731,
+      "startFrame": 1754,
+      "endFrame": 1762
+    },
+    {
+      "word": "Can",
+      "startSec": 58.999,
+      "endSec": 59.134,
+      "startFrame": 1770,
+      "endFrame": 1774
+    },
+    {
+      "word": "a",
+      "startSec": 59.162,
+      "endSec": 59.191,
+      "startFrame": 1775,
+      "endFrame": 1776
+    },
+    {
+      "word": "rule-based",
+      "startSec": 59.259,
+      "endSec": 59.767,
+      "startFrame": 1778,
+      "endFrame": 1793
+    },
+    {
+      "word": "chatbot",
+      "startSec": 59.834,
+      "endSec": 60.333,
+      "startFrame": 1795,
+      "endFrame": 1810
+    },
+    {
+      "word": "be",
+      "startSec": 60.381,
+      "endSec": 60.477,
+      "startFrame": 1811,
+      "endFrame": 1814
+    },
+    {
+      "word": "built",
+      "startSec": 60.535,
+      "endSec": 60.736,
+      "startFrame": 1816,
+      "endFrame": 1822
+    },
+    {
+      "word": "without",
+      "startSec": 60.774,
+      "endSec": 61.062,
+      "startFrame": 1823,
+      "endFrame": 1832
+    },
+    {
+      "word": "Machine",
+      "startSec": 61.11,
+      "endSec": 61.398,
+      "startFrame": 1833,
+      "endFrame": 1842
+    },
+    {
+      "word": "Learning?",
+      "startSec": 61.426,
+      "endSec": 61.782,
+      "startFrame": 1843,
+      "endFrame": 1853
+    },
+    {
+      "word": "Drop",
+      "startSec": 62.281,
+      "endSec": 62.502,
+      "startFrame": 1868,
+      "endFrame": 1875
+    },
+    {
+      "word": "your",
+      "startSec": 62.55,
+      "endSec": 62.655,
+      "startFrame": 1877,
+      "endFrame": 1880
+    },
+    {
+      "word": "answer",
+      "startSec": 62.703,
+      "endSec": 62.914,
+      "startFrame": 1881,
+      "endFrame": 1887
+    },
+    {
+      "word": "in",
+      "startSec": 62.952,
+      "endSec": 63,
+      "startFrame": 1889,
+      "endFrame": 1890
+    },
+    {
+      "word": "the",
+      "startSec": 63.02,
+      "endSec": 63.077,
+      "startFrame": 1891,
+      "endFrame": 1892
+    },
+    {
+      "word": "comments!",
+      "startSec": 63.106,
+      "endSec": 63.826,
+      "startFrame": 1893,
+      "endFrame": 1915
+    }
+  ]
+}
