@@ -5,3 +5,4 @@ out/
 .env.local
 public/audio/*.mp3
 !public/audio/.gitkeep
+VisualRefrence/
