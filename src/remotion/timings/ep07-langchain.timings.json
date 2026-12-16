@@ -1,0 +1,1135 @@
+{
+  "id": "ep07-langchain",
+  "fps": 30,
+  "durationSeconds": 54.095,
+  "durationInFrames": 1623,
+  "audioFile": "audio/ep07-langchain.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_multilingual_v2+reels-1.25x-loudnorm",
+  "generatedAt": "2026-12-15T17:12:13.148Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_hook": {
+      "id": "s1_hook",
+      "text": "What is LangChain? Simple:",
+      "startSec": 0,
+      "endSec": 2.322,
+      "startFrame": 0,
+      "endFrame": 70
+    },
+    "s1_not_ai": {
+      "id": "s1_not_ai",
+      "text": "LangChain is NOT an AI model.",
+      "startSec": 2.675,
+      "endSec": 5.015,
+      "startFrame": 80,
+      "endFrame": 150
+    },
+    "s2_raw": {
+      "id": "s2_raw",
+      "text": "A standalone LLM only generates text—it doesn't have your private data, APIs, or memory.",
+      "startSec": 5.322,
+      "endSec": 10.644,
+      "startFrame": 160,
+      "endFrame": 319
+    },
+    "s2_lc": {
+      "id": "s2_lc",
+      "text": "LangChain is an open-source framework that connects LLMs to data, tools, and memory,",
+      "startSec": 10.942,
+      "endSec": 15.697,
+      "startFrame": 328,
+      "endFrame": 471
+    },
+    "s2_swap": {
+      "id": "s2_swap",
+      "text": "and lets you swap models easily.",
+      "startSec": 15.762,
+      "endSec": 17.47,
+      "startFrame": 473,
+      "endFrame": 524
+    },
+    "s3_intro": {
+      "id": "s3_intro",
+      "text": "Take a quick example. Suppose you're building a chatbot on your company PDF,",
+      "startSec": 17.777,
+      "endSec": 21.641,
+      "startFrame": 533,
+      "endFrame": 649
+    },
+    "s3_ask": {
+      "id": "s3_ask",
+      "text": "and a user asks: \"What is the refund policy?\"",
+      "startSec": 21.762,
+      "endSec": 24.353,
+      "startFrame": 653,
+      "endFrame": 731
+    },
+    "s3_rag": {
+      "id": "s3_rag",
+      "text": "LangChain retrieves the relevant section from the PDF, injects it into the prompt, and the LLM gives a grounded answer.",
+      "startSec": 24.91,
+      "endSec": 31.374,
+      "startFrame": 747,
+      "endFrame": 941
+    },
+    "s3_api": {
+      "id": "s3_api",
+      "text": "It can even call an API to check order status.",
+      "startSec": 31.682,
+      "endSec": 34.523,
+      "startFrame": 950,
+      "endFrame": 1036
+    },
+    "s4_when": {
+      "id": "s4_when",
+      "text": "Skip it for a single simple prompt—but for multi-step workflows, it's super useful.",
+      "startSec": 34.746,
+      "endSec": 39.177,
+      "startFrame": 1042,
+      "endFrame": 1175
+    },
+    "s5_int_a": {
+      "id": "s5_int_a",
+      "text": "In an interview, say: \"LangChain is an open-source framework for building LLM apps and agents.",
+      "startSec": 39.483,
+      "endSec": 44.276,
+      "startFrame": 1184,
+      "endFrame": 1328
+    },
+    "s5_int_b": {
+      "id": "s5_int_b",
+      "text": "It connects models to external data, tools, and memory to orchestrate multi-step workflows.\"",
+      "startSec": 44.498,
+      "endSec": 49.682,
+      "startFrame": 1335,
+      "endFrame": 1490
+    },
+    "s5_cta": {
+      "id": "s5_cta",
+      "text": "Follow mlexplainer for more AI engineering concepts!",
+      "startSec": 49.904,
+      "endSec": 53.647,
+      "startFrame": 1497,
+      "endFrame": 1609
+    }
+  },
+  "cueOrder": [
+    "s1_hook",
+    "s1_not_ai",
+    "s2_raw",
+    "s2_lc",
+    "s2_swap",
+    "s3_intro",
+    "s3_ask",
+    "s3_rag",
+    "s3_api",
+    "s4_when",
+    "s5_int_a",
+    "s5_int_b",
+    "s5_cta"
+  ],
+  "words": [
+    {
+      "word": "What",
+      "startSec": 0,
+      "endSec": 0.214,
+      "startFrame": 0,
+      "endFrame": 6
+    },
+    {
+      "word": "is",
+      "startSec": 0.27,
+      "endSec": 0.455,
+      "startFrame": 8,
+      "endFrame": 14
+    },
+    {
+      "word": "LangChain?",
+      "startSec": 0.548,
+      "endSec": 1.402,
+      "startFrame": 16,
+      "endFrame": 42
+    },
+    {
+      "word": "Simple:",
+      "startSec": 1.876,
+      "endSec": 2.322,
+      "startFrame": 56,
+      "endFrame": 70
+    },
+    {
+      "word": "LangChain",
+      "startSec": 2.675,
+      "endSec": 3.288,
+      "startFrame": 80,
+      "endFrame": 99
+    },
+    {
+      "word": "is",
+      "startSec": 3.353,
+      "endSec": 3.483,
+      "startFrame": 101,
+      "endFrame": 104
+    },
+    {
+      "word": "NOT",
+      "startSec": 3.576,
+      "endSec": 3.873,
+      "startFrame": 107,
+      "endFrame": 116
+    },
+    {
+      "word": "an",
+      "startSec": 3.938,
+      "endSec": 4.086,
+      "startFrame": 118,
+      "endFrame": 123
+    },
+    {
+      "word": "AI",
+      "startSec": 4.161,
+      "endSec": 4.486,
+      "startFrame": 125,
+      "endFrame": 135
+    },
+    {
+      "word": "model.",
+      "startSec": 4.542,
+      "endSec": 5.015,
+      "startFrame": 136,
+      "endFrame": 150
+    },
+    {
+      "word": "A",
+      "startSec": 5.322,
+      "endSec": 5.387,
+      "startFrame": 160,
+      "endFrame": 162
+    },
+    {
+      "word": "standalone",
+      "startSec": 5.442,
+      "endSec": 5.982,
+      "startFrame": 163,
+      "endFrame": 179
+    },
+    {
+      "word": "LLM",
+      "startSec": 6.037,
+      "endSec": 6.455,
+      "startFrame": 181,
+      "endFrame": 194
+    },
+    {
+      "word": "only",
+      "startSec": 6.548,
+      "endSec": 6.826,
+      "startFrame": 196,
+      "endFrame": 205
+    },
+    {
+      "word": "generates",
+      "startSec": 6.873,
+      "endSec": 7.273,
+      "startFrame": 206,
+      "endFrame": 218
+    },
+    {
+      "word": "text—it",
+      "startSec": 7.328,
+      "endSec": 8.155,
+      "startFrame": 220,
+      "endFrame": 245
+    },
+    {
+      "word": "doesn't",
+      "startSec": 8.174,
+      "endSec": 8.35,
+      "startFrame": 245,
+      "endFrame": 251
+    },
+    {
+      "word": "have",
+      "startSec": 8.378,
+      "endSec": 8.49,
+      "startFrame": 251,
+      "endFrame": 255
+    },
+    {
+      "word": "your",
+      "startSec": 8.517,
+      "endSec": 8.591,
+      "startFrame": 256,
+      "endFrame": 258
+    },
+    {
+      "word": "private",
+      "startSec": 8.629,
+      "endSec": 8.935,
+      "startFrame": 259,
+      "endFrame": 268
+    },
+    {
+      "word": "data,",
+      "startSec": 8.972,
+      "endSec": 9.325,
+      "startFrame": 269,
+      "endFrame": 280
+    },
+    {
+      "word": "APIs,",
+      "startSec": 9.399,
+      "endSec": 10.022,
+      "startFrame": 282,
+      "endFrame": 301
+    },
+    {
+      "word": "or",
+      "startSec": 10.05,
+      "endSec": 10.142,
+      "startFrame": 302,
+      "endFrame": 304
+    },
+    {
+      "word": "memory.",
+      "startSec": 10.207,
+      "endSec": 10.644,
+      "startFrame": 306,
+      "endFrame": 319
+    },
+    {
+      "word": "LangChain",
+      "startSec": 10.942,
+      "endSec": 11.601,
+      "startFrame": 328,
+      "endFrame": 348
+    },
+    {
+      "word": "is",
+      "startSec": 11.694,
+      "endSec": 11.833,
+      "startFrame": 351,
+      "endFrame": 355
+    },
+    {
+      "word": "an",
+      "startSec": 11.879,
+      "endSec": 11.935,
+      "startFrame": 356,
+      "endFrame": 358
+    },
+    {
+      "word": "open-source",
+      "startSec": 11.99,
+      "endSec": 12.52,
+      "startFrame": 360,
+      "endFrame": 376
+    },
+    {
+      "word": "framework",
+      "startSec": 12.558,
+      "endSec": 13.013,
+      "startFrame": 377,
+      "endFrame": 390
+    },
+    {
+      "word": "that",
+      "startSec": 13.059,
+      "endSec": 13.189,
+      "startFrame": 392,
+      "endFrame": 396
+    },
+    {
+      "word": "connects",
+      "startSec": 13.235,
+      "endSec": 13.57,
+      "startFrame": 397,
+      "endFrame": 407
+    },
+    {
+      "word": "LLMs",
+      "startSec": 13.644,
+      "endSec": 14.062,
+      "startFrame": 409,
+      "endFrame": 422
+    },
+    {
+      "word": "to",
+      "startSec": 14.099,
+      "endSec": 14.155,
+      "startFrame": 423,
+      "endFrame": 425
+    },
+    {
+      "word": "data,",
+      "startSec": 14.22,
+      "endSec": 14.582,
+      "startFrame": 427,
+      "endFrame": 437
+    },
+    {
+      "word": "tools,",
+      "startSec": 14.703,
+      "endSec": 15.093,
+      "startFrame": 441,
+      "endFrame": 453
+    },
+    {
+      "word": "and",
+      "startSec": 15.111,
+      "endSec": 15.222,
+      "startFrame": 453,
+      "endFrame": 457
+    },
+    {
+      "word": "memory,",
+      "startSec": 15.278,
+      "endSec": 15.697,
+      "startFrame": 458,
+      "endFrame": 471
+    },
+    {
+      "word": "and",
+      "startSec": 15.762,
+      "endSec": 15.891,
+      "startFrame": 473,
+      "endFrame": 477
+    },
+    {
+      "word": "lets",
+      "startSec": 15.947,
+      "endSec": 16.096,
+      "startFrame": 478,
+      "endFrame": 483
+    },
+    {
+      "word": "you",
+      "startSec": 16.133,
+      "endSec": 16.207,
+      "startFrame": 484,
+      "endFrame": 486
+    },
+    {
+      "word": "swap",
+      "startSec": 16.263,
+      "endSec": 16.505,
+      "startFrame": 488,
+      "endFrame": 495
+    },
+    {
+      "word": "models",
+      "startSec": 16.57,
+      "endSec": 16.876,
+      "startFrame": 497,
+      "endFrame": 506
+    },
+    {
+      "word": "easily.",
+      "startSec": 16.932,
+      "endSec": 17.47,
+      "startFrame": 508,
+      "endFrame": 524
+    },
+    {
+      "word": "Take",
+      "startSec": 17.777,
+      "endSec": 17.944,
+      "startFrame": 533,
+      "endFrame": 538
+    },
+    {
+      "word": "a",
+      "startSec": 17.972,
+      "endSec": 17.99,
+      "startFrame": 539,
+      "endFrame": 540
+    },
+    {
+      "word": "quick",
+      "startSec": 18.028,
+      "endSec": 18.176,
+      "startFrame": 541,
+      "endFrame": 545
+    },
+    {
+      "word": "example.",
+      "startSec": 18.222,
+      "endSec": 18.65,
+      "startFrame": 547,
+      "endFrame": 560
+    },
+    {
+      "word": "Suppose",
+      "startSec": 18.79,
+      "endSec": 19.086,
+      "startFrame": 564,
+      "endFrame": 573
+    },
+    {
+      "word": "you're",
+      "startSec": 19.114,
+      "endSec": 19.254,
+      "startFrame": 573,
+      "endFrame": 578
+    },
+    {
+      "word": "building",
+      "startSec": 19.272,
+      "endSec": 19.579,
+      "startFrame": 578,
+      "endFrame": 587
+    },
+    {
+      "word": "a",
+      "startSec": 19.634,
+      "endSec": 19.69,
+      "startFrame": 589,
+      "endFrame": 591
+    },
+    {
+      "word": "chatbot",
+      "startSec": 19.765,
+      "endSec": 20.285,
+      "startFrame": 593,
+      "endFrame": 609
+    },
+    {
+      "word": "on",
+      "startSec": 20.341,
+      "endSec": 20.47,
+      "startFrame": 610,
+      "endFrame": 614
+    },
+    {
+      "word": "your",
+      "startSec": 20.508,
+      "endSec": 20.591,
+      "startFrame": 615,
+      "endFrame": 618
+    },
+    {
+      "word": "company",
+      "startSec": 20.647,
+      "endSec": 20.926,
+      "startFrame": 619,
+      "endFrame": 628
+    },
+    {
+      "word": "PDF,",
+      "startSec": 20.982,
+      "endSec": 21.641,
+      "startFrame": 629,
+      "endFrame": 649
+    },
+    {
+      "word": "and",
+      "startSec": 21.762,
+      "endSec": 21.891,
+      "startFrame": 653,
+      "endFrame": 657
+    },
+    {
+      "word": "a",
+      "startSec": 21.938,
+      "endSec": 21.966,
+      "startFrame": 658,
+      "endFrame": 659
+    },
+    {
+      "word": "user",
+      "startSec": 22.031,
+      "endSec": 22.31,
+      "startFrame": 661,
+      "endFrame": 669
+    },
+    {
+      "word": "asks:",
+      "startSec": 22.366,
+      "endSec": 22.978,
+      "startFrame": 671,
+      "endFrame": 689
+    },
+    {
+      "word": "\"What",
+      "startSec": 23.006,
+      "endSec": 23.192,
+      "startFrame": 690,
+      "endFrame": 696
+    },
+    {
+      "word": "is",
+      "startSec": 23.229,
+      "endSec": 23.285,
+      "startFrame": 697,
+      "endFrame": 699
+    },
+    {
+      "word": "the",
+      "startSec": 23.322,
+      "endSec": 23.378,
+      "startFrame": 700,
+      "endFrame": 701
+    },
+    {
+      "word": "refund",
+      "startSec": 23.424,
+      "endSec": 23.758,
+      "startFrame": 703,
+      "endFrame": 713
+    },
+    {
+      "word": "policy?\"",
+      "startSec": 23.805,
+      "endSec": 24.353,
+      "startFrame": 714,
+      "endFrame": 731
+    },
+    {
+      "word": "LangChain",
+      "startSec": 24.91,
+      "endSec": 25.402,
+      "startFrame": 747,
+      "endFrame": 762
+    },
+    {
+      "word": "retrieves",
+      "startSec": 25.458,
+      "endSec": 25.83,
+      "startFrame": 764,
+      "endFrame": 775
+    },
+    {
+      "word": "the",
+      "startSec": 25.876,
+      "endSec": 25.932,
+      "startFrame": 776,
+      "endFrame": 778
+    },
+    {
+      "word": "relevant",
+      "startSec": 25.978,
+      "endSec": 26.275,
+      "startFrame": 779,
+      "endFrame": 788
+    },
+    {
+      "word": "section",
+      "startSec": 26.331,
+      "endSec": 26.638,
+      "startFrame": 790,
+      "endFrame": 799
+    },
+    {
+      "word": "from",
+      "startSec": 26.684,
+      "endSec": 26.814,
+      "startFrame": 801,
+      "endFrame": 804
+    },
+    {
+      "word": "the",
+      "startSec": 26.851,
+      "endSec": 26.907,
+      "startFrame": 806,
+      "endFrame": 807
+    },
+    {
+      "word": "PDF,",
+      "startSec": 26.944,
+      "endSec": 27.604,
+      "startFrame": 808,
+      "endFrame": 828
+    },
+    {
+      "word": "injects",
+      "startSec": 27.724,
+      "endSec": 28.124,
+      "startFrame": 832,
+      "endFrame": 844
+    },
+    {
+      "word": "it",
+      "startSec": 28.161,
+      "endSec": 28.207,
+      "startFrame": 845,
+      "endFrame": 846
+    },
+    {
+      "word": "into",
+      "startSec": 28.245,
+      "endSec": 28.366,
+      "startFrame": 847,
+      "endFrame": 851
+    },
+    {
+      "word": "the",
+      "startSec": 28.422,
+      "endSec": 28.477,
+      "startFrame": 853,
+      "endFrame": 854
+    },
+    {
+      "word": "prompt,",
+      "startSec": 28.523,
+      "endSec": 28.942,
+      "startFrame": 856,
+      "endFrame": 868
+    },
+    {
+      "word": "and",
+      "startSec": 29.034,
+      "endSec": 29.164,
+      "startFrame": 871,
+      "endFrame": 875
+    },
+    {
+      "word": "the",
+      "startSec": 29.21,
+      "endSec": 29.285,
+      "startFrame": 876,
+      "endFrame": 879
+    },
+    {
+      "word": "LLM",
+      "startSec": 29.378,
+      "endSec": 29.879,
+      "startFrame": 881,
+      "endFrame": 896
+    },
+    {
+      "word": "gives",
+      "startSec": 29.945,
+      "endSec": 30.158,
+      "startFrame": 898,
+      "endFrame": 905
+    },
+    {
+      "word": "a",
+      "startSec": 30.195,
+      "endSec": 30.223,
+      "startFrame": 906,
+      "endFrame": 907
+    },
+    {
+      "word": "grounded",
+      "startSec": 30.279,
+      "endSec": 30.762,
+      "startFrame": 908,
+      "endFrame": 923
+    },
+    {
+      "word": "answer.",
+      "startSec": 30.818,
+      "endSec": 31.374,
+      "startFrame": 925,
+      "endFrame": 941
+    },
+    {
+      "word": "It",
+      "startSec": 31.682,
+      "endSec": 31.783,
+      "startFrame": 950,
+      "endFrame": 953
+    },
+    {
+      "word": "can",
+      "startSec": 31.811,
+      "endSec": 31.895,
+      "startFrame": 954,
+      "endFrame": 957
+    },
+    {
+      "word": "even",
+      "startSec": 31.932,
+      "endSec": 32.071,
+      "startFrame": 958,
+      "endFrame": 962
+    },
+    {
+      "word": "call",
+      "startSec": 32.109,
+      "endSec": 32.303,
+      "startFrame": 963,
+      "endFrame": 969
+    },
+    {
+      "word": "an",
+      "startSec": 32.359,
+      "endSec": 32.415,
+      "startFrame": 971,
+      "endFrame": 972
+    },
+    {
+      "word": "API",
+      "startSec": 32.49,
+      "endSec": 33.102,
+      "startFrame": 975,
+      "endFrame": 993
+    },
+    {
+      "word": "to",
+      "startSec": 33.195,
+      "endSec": 33.27,
+      "startFrame": 996,
+      "endFrame": 998
+    },
+    {
+      "word": "check",
+      "startSec": 33.334,
+      "endSec": 33.539,
+      "startFrame": 1000,
+      "endFrame": 1006
+    },
+    {
+      "word": "order",
+      "startSec": 33.632,
+      "endSec": 33.892,
+      "startFrame": 1009,
+      "endFrame": 1017
+    },
+    {
+      "word": "status.",
+      "startSec": 33.947,
+      "endSec": 34.523,
+      "startFrame": 1018,
+      "endFrame": 1036
+    },
+    {
+      "word": "Skip",
+      "startSec": 34.746,
+      "endSec": 34.978,
+      "startFrame": 1042,
+      "endFrame": 1049
+    },
+    {
+      "word": "it",
+      "startSec": 35.016,
+      "endSec": 35.062,
+      "startFrame": 1050,
+      "endFrame": 1052
+    },
+    {
+      "word": "for",
+      "startSec": 35.099,
+      "endSec": 35.202,
+      "startFrame": 1053,
+      "endFrame": 1056
+    },
+    {
+      "word": "a",
+      "startSec": 35.248,
+      "endSec": 35.266,
+      "startFrame": 1057,
+      "endFrame": 1058
+    },
+    {
+      "word": "single",
+      "startSec": 35.331,
+      "endSec": 35.675,
+      "startFrame": 1060,
+      "endFrame": 1070
+    },
+    {
+      "word": "simple",
+      "startSec": 35.712,
+      "endSec": 35.991,
+      "startFrame": 1071,
+      "endFrame": 1080
+    },
+    {
+      "word": "prompt—but",
+      "startSec": 36.028,
+      "endSec": 36.753,
+      "startFrame": 1081,
+      "endFrame": 1103
+    },
+    {
+      "word": "for",
+      "startSec": 36.79,
+      "endSec": 36.874,
+      "startFrame": 1104,
+      "endFrame": 1106
+    },
+    {
+      "word": "multi-step",
+      "startSec": 36.92,
+      "endSec": 37.412,
+      "startFrame": 1108,
+      "endFrame": 1122
+    },
+    {
+      "word": "workflows,",
+      "startSec": 37.468,
+      "endSec": 38.025,
+      "startFrame": 1124,
+      "endFrame": 1141
+    },
+    {
+      "word": "it's",
+      "startSec": 38.062,
+      "endSec": 38.23,
+      "startFrame": 1142,
+      "endFrame": 1147
+    },
+    {
+      "word": "super",
+      "startSec": 38.285,
+      "endSec": 38.582,
+      "startFrame": 1149,
+      "endFrame": 1157
+    },
+    {
+      "word": "useful.",
+      "startSec": 38.638,
+      "endSec": 39.177,
+      "startFrame": 1159,
+      "endFrame": 1175
+    },
+    {
+      "word": "In",
+      "startSec": 39.483,
+      "endSec": 39.604,
+      "startFrame": 1184,
+      "endFrame": 1188
+    },
+    {
+      "word": "an",
+      "startSec": 39.641,
+      "endSec": 39.697,
+      "startFrame": 1189,
+      "endFrame": 1191
+    },
+    {
+      "word": "interview,",
+      "startSec": 39.734,
+      "endSec": 40.096,
+      "startFrame": 1192,
+      "endFrame": 1203
+    },
+    {
+      "word": "say:",
+      "startSec": 40.114,
+      "endSec": 40.44,
+      "startFrame": 1203,
+      "endFrame": 1213
+    },
+    {
+      "word": "\"LangChain",
+      "startSec": 40.495,
+      "endSec": 41.164,
+      "startFrame": 1215,
+      "endFrame": 1235
+    },
+    {
+      "word": "is",
+      "startSec": 41.22,
+      "endSec": 41.285,
+      "startFrame": 1237,
+      "endFrame": 1239
+    },
+    {
+      "word": "an",
+      "startSec": 41.322,
+      "endSec": 41.369,
+      "startFrame": 1240,
+      "endFrame": 1241
+    },
+    {
+      "word": "open-source",
+      "startSec": 41.424,
+      "endSec": 42,
+      "startFrame": 1243,
+      "endFrame": 1260
+    },
+    {
+      "word": "framework",
+      "startSec": 42.046,
+      "endSec": 42.502,
+      "startFrame": 1261,
+      "endFrame": 1275
+    },
+    {
+      "word": "for",
+      "startSec": 42.548,
+      "endSec": 42.622,
+      "startFrame": 1276,
+      "endFrame": 1279
+    },
+    {
+      "word": "building",
+      "startSec": 42.66,
+      "endSec": 42.948,
+      "startFrame": 1280,
+      "endFrame": 1288
+    },
+    {
+      "word": "LLM",
+      "startSec": 43.003,
+      "endSec": 43.412,
+      "startFrame": 1290,
+      "endFrame": 1302
+    },
+    {
+      "word": "apps",
+      "startSec": 43.468,
+      "endSec": 43.654,
+      "startFrame": 1304,
+      "endFrame": 1310
+    },
+    {
+      "word": "and",
+      "startSec": 43.682,
+      "endSec": 43.765,
+      "startFrame": 1310,
+      "endFrame": 1313
+    },
+    {
+      "word": "agents.",
+      "startSec": 43.83,
+      "endSec": 44.276,
+      "startFrame": 1315,
+      "endFrame": 1328
+    },
+    {
+      "word": "It",
+      "startSec": 44.498,
+      "endSec": 44.61,
+      "startFrame": 1335,
+      "endFrame": 1338
+    },
+    {
+      "word": "connects",
+      "startSec": 44.657,
+      "endSec": 44.935,
+      "startFrame": 1340,
+      "endFrame": 1348
+    },
+    {
+      "word": "models",
+      "startSec": 44.991,
+      "endSec": 45.334,
+      "startFrame": 1350,
+      "endFrame": 1360
+    },
+    {
+      "word": "to",
+      "startSec": 45.372,
+      "endSec": 45.437,
+      "startFrame": 1361,
+      "endFrame": 1363
+    },
+    {
+      "word": "external",
+      "startSec": 45.511,
+      "endSec": 45.874,
+      "startFrame": 1365,
+      "endFrame": 1376
+    },
+    {
+      "word": "data,",
+      "startSec": 45.929,
+      "endSec": 46.291,
+      "startFrame": 1378,
+      "endFrame": 1389
+    },
+    {
+      "word": "tools,",
+      "startSec": 46.384,
+      "endSec": 46.849,
+      "startFrame": 1392,
+      "endFrame": 1405
+    },
+    {
+      "word": "and",
+      "startSec": 46.877,
+      "endSec": 47.053,
+      "startFrame": 1406,
+      "endFrame": 1412
+    },
+    {
+      "word": "memory",
+      "startSec": 47.127,
+      "endSec": 47.536,
+      "startFrame": 1414,
+      "endFrame": 1426
+    },
+    {
+      "word": "to",
+      "startSec": 47.758,
+      "endSec": 47.842,
+      "startFrame": 1433,
+      "endFrame": 1435
+    },
+    {
+      "word": "orchestrate",
+      "startSec": 47.907,
+      "endSec": 48.344,
+      "startFrame": 1437,
+      "endFrame": 1450
+    },
+    {
+      "word": "multi-step",
+      "startSec": 48.381,
+      "endSec": 48.902,
+      "startFrame": 1451,
+      "endFrame": 1467
+    },
+    {
+      "word": "workflows.\"",
+      "startSec": 48.957,
+      "endSec": 49.682,
+      "startFrame": 1469,
+      "endFrame": 1490
+    },
+    {
+      "word": "Follow",
+      "startSec": 49.904,
+      "endSec": 50.238,
+      "startFrame": 1497,
+      "endFrame": 1507
+    },
+    {
+      "word": "mlexplainer",
+      "startSec": 50.378,
+      "endSec": 51.046,
+      "startFrame": 1511,
+      "endFrame": 1531
+    },
+    {
+      "word": "for",
+      "startSec": 51.084,
+      "endSec": 51.177,
+      "startFrame": 1533,
+      "endFrame": 1535
+    },
+    {
+      "word": "more",
+      "startSec": 51.214,
+      "endSec": 51.409,
+      "startFrame": 1536,
+      "endFrame": 1542
+    },
+    {
+      "word": "AI",
+      "startSec": 51.455,
+      "endSec": 51.91,
+      "startFrame": 1544,
+      "endFrame": 1557
+    },
+    {
+      "word": "engineering",
+      "startSec": 51.985,
+      "endSec": 52.45,
+      "startFrame": 1560,
+      "endFrame": 1574
+    },
+    {
+      "word": "concepts!",
+      "startSec": 52.505,
+      "endSec": 53.647,
+      "startFrame": 1575,
+      "endFrame": 1609
+    }
+  ]
+}

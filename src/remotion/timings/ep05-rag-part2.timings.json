@@ -1,0 +1,2211 @@
+{
+  "id": "ep05-rag-part2",
+  "fps": 30,
+  "durationSeconds": 95.055,
+  "durationInFrames": 2852,
+  "audioFile": "audio/ep05-rag-part2.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_turbo_v2_5+reels-1.3x-loudnorm",
+  "generatedAt": "2026-12-13T08:48:11.128Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_intro": {
+      "id": "s1_intro",
+      "text": "Second question in your AI Engineer interview: \"Explain the core idea of RAG in 30 seconds. Try it.\"",
+      "startSec": 0,
+      "endSec": 6.011,
+      "startFrame": 0,
+      "endFrame": 180
+    },
+    "s1_basic": {
+      "id": "s1_basic",
+      "text": "If you say, \"Sir, giving external data to an LLM for context is RAG\"—that's a basic definition.",
+      "startSec": 6.635,
+      "endSec": 12.065,
+      "startFrame": 199,
+      "endFrame": 362
+    },
+    "s1_comp": {
+      "id": "s1_comp",
+      "text": "Your competitor will explain it better and land the job.",
+      "startSec": 12.601,
+      "endSec": 14.78,
+      "startFrame": 378,
+      "endFrame": 443
+    },
+    "s1_followups": {
+      "id": "s1_followups",
+      "text": "Even worse, the interviewer will ask two follow-ups, and you'll get stuck again.",
+      "startSec": 15.119,
+      "endSec": 18.888,
+      "startFrame": 454,
+      "endFrame": 567
+    },
+    "s1_reveal": {
+      "id": "s1_reveal",
+      "text": "Here is how RAG actually works internally.",
+      "startSec": 19.424,
+      "endSec": 21.675,
+      "startFrame": 583,
+      "endFrame": 650
+    },
+    "s2_acronym": {
+      "id": "s2_acronym",
+      "text": "RAG means Retrieval Augmented Generation—a technique where an LLM retrieves relevant information from external data sources before generating an answer.",
+      "startSec": 22.068,
+      "endSec": 29.945,
+      "startFrame": 662,
+      "endFrame": 898
+    },
+    "s3_docs": {
+      "id": "s3_docs",
+      "text": "Imagine an e-commerce company has thousands of pages of return, refund, and delivery policies,",
+      "startSec": 30.57,
+      "endSec": 35.419,
+      "startFrame": 917,
+      "endFrame": 1063
+    },
+    "s3_chatbot": {
+      "id": "s3_chatbot",
+      "text": "and wants its AI chatbot to answer customer questions based on these documents.",
+      "startSec": 35.535,
+      "endSec": 39.197,
+      "startFrame": 1066,
+      "endFrame": 1176
+    },
+    "s4_chunking": {
+      "id": "s4_chunking",
+      "text": "First, these documents are split into smaller text segments called chunks.",
+      "startSec": 39.536,
+      "endSec": 43.269,
+      "startFrame": 1186,
+      "endFrame": 1298
+    },
+    "s5_embed": {
+      "id": "s5_embed",
+      "text": "Each chunk is passed through an embedding model to convert it into a vector of numbers that captures the text's semantic meaning.",
+      "startSec": 43.608,
+      "endSec": 49.61,
+      "startFrame": 1308,
+      "endFrame": 1488
+    },
+    "s5_space": {
+      "id": "s5_space",
+      "text": "These vectors represent the meaning of the text, placing similar ideas close together.",
+      "startSec": 50.075,
+      "endSec": 53.888,
+      "startFrame": 1502,
+      "endFrame": 1617
+    },
+    "s5_vectordb": {
+      "id": "s5_vectordb",
+      "text": "These embeddings are stored in a vector database with references to the original text. At this point, our data is ready.",
+      "startSec": 54.227,
+      "endSec": 60.345,
+      "startFrame": 1627,
+      "endFrame": 1810
+    },
+    "s6_ask": {
+      "id": "s6_ask",
+      "text": "Now, suppose a customer asks the chatbot: \"Can I return my phone after 10 days?\"",
+      "startSec": 61.077,
+      "endSec": 65.168,
+      "startFrame": 1832,
+      "endFrame": 1955
+    },
+    "s6_q_embed": {
+      "id": "s6_q_embed",
+      "text": "This question is converted into an embedding using the exact same model,",
+      "startSec": 65.56,
+      "endSec": 68.794,
+      "startFrame": 1967,
+      "endFrame": 2064
+    },
+    "s6_search": {
+      "id": "s6_search",
+      "text": "and the vector database runs a similarity search to find the closest matching chunks.",
+      "startSec": 68.883,
+      "endSec": 72.758,
+      "startFrame": 2066,
+      "endFrame": 2183
+    },
+    "s7_retrieve": {
+      "id": "s7_retrieve",
+      "text": "Suppose the company's return policy states that phones can be returned within 7 days of delivery—that relevant chunk gets retrieved.",
+      "startSec": 73.491,
+      "endSec": 79.716,
+      "startFrame": 2205,
+      "endFrame": 2391
+    },
+    "s7_augment": {
+      "id": "s7_augment",
+      "text": "Both the customer's original question and the retrieved policy are passed into the LLM prompt,",
+      "startSec": 80.181,
+      "endSec": 84.655,
+      "startFrame": 2405,
+      "endFrame": 2540
+    },
+    "s7_generate": {
+      "id": "s7_generate",
+      "text": "and the LLM generates an accurate answer grounded in that exact information.",
+      "startSec": 84.869,
+      "endSec": 88.468,
+      "startFrame": 2546,
+      "endFrame": 2654
+    },
+    "s8_outro": {
+      "id": "s8_outro",
+      "text": "Before you go—do you know the different types of RAG? Give your answer in the comments, and follow ML Explainer for more!",
+      "startSec": 88.932,
+      "endSec": 94.595,
+      "startFrame": 2668,
+      "endFrame": 2838
+    }
+  },
+  "cueOrder": [
+    "s1_intro",
+    "s1_basic",
+    "s1_comp",
+    "s1_followups",
+    "s1_reveal",
+    "s2_acronym",
+    "s3_docs",
+    "s3_chatbot",
+    "s4_chunking",
+    "s5_embed",
+    "s5_space",
+    "s5_vectordb",
+    "s6_ask",
+    "s6_q_embed",
+    "s6_search",
+    "s7_retrieve",
+    "s7_augment",
+    "s7_generate",
+    "s8_outro"
+  ],
+  "words": [
+    {
+      "word": "Second",
+      "startSec": 0,
+      "endSec": 0.357,
+      "startFrame": 0,
+      "endFrame": 11
+    },
+    {
+      "word": "question",
+      "startSec": 0.428,
+      "endSec": 0.732,
+      "startFrame": 13,
+      "endFrame": 22
+    },
+    {
+      "word": "in",
+      "startSec": 0.768,
+      "endSec": 0.813,
+      "startFrame": 23,
+      "endFrame": 24
+    },
+    {
+      "word": "your",
+      "startSec": 0.848,
+      "endSec": 0.955,
+      "startFrame": 25,
+      "endFrame": 29
+    },
+    {
+      "word": "AI",
+      "startSec": 1,
+      "endSec": 1.339,
+      "startFrame": 30,
+      "endFrame": 40
+    },
+    {
+      "word": "Engineer",
+      "startSec": 1.402,
+      "endSec": 1.706,
+      "startFrame": 42,
+      "endFrame": 51
+    },
+    {
+      "word": "interview:",
+      "startSec": 1.759,
+      "endSec": 2.251,
+      "startFrame": 53,
+      "endFrame": 68
+    },
+    {
+      "word": "\"Explain",
+      "startSec": 2.412,
+      "endSec": 3.001,
+      "startFrame": 72,
+      "endFrame": 90
+    },
+    {
+      "word": "the",
+      "startSec": 3.045,
+      "endSec": 3.099,
+      "startFrame": 91,
+      "endFrame": 93
+    },
+    {
+      "word": "core",
+      "startSec": 3.152,
+      "endSec": 3.394,
+      "startFrame": 95,
+      "endFrame": 102
+    },
+    {
+      "word": "idea",
+      "startSec": 3.429,
+      "endSec": 3.733,
+      "startFrame": 103,
+      "endFrame": 112
+    },
+    {
+      "word": "of",
+      "startSec": 3.805,
+      "endSec": 3.876,
+      "startFrame": 114,
+      "endFrame": 116
+    },
+    {
+      "word": "RAG",
+      "startSec": 3.948,
+      "endSec": 4.26,
+      "startFrame": 118,
+      "endFrame": 128
+    },
+    {
+      "word": "in",
+      "startSec": 4.305,
+      "endSec": 4.385,
+      "startFrame": 129,
+      "endFrame": 132
+    },
+    {
+      "word": "30",
+      "startSec": 4.475,
+      "endSec": 4.725,
+      "startFrame": 134,
+      "endFrame": 142
+    },
+    {
+      "word": "seconds.",
+      "startSec": 4.787,
+      "endSec": 5.252,
+      "startFrame": 144,
+      "endFrame": 158
+    },
+    {
+      "word": "Try",
+      "startSec": 5.412,
+      "endSec": 5.734,
+      "startFrame": 162,
+      "endFrame": 172
+    },
+    {
+      "word": "it.\"",
+      "startSec": 5.787,
+      "endSec": 6.011,
+      "startFrame": 174,
+      "endFrame": 180
+    },
+    {
+      "word": "If",
+      "startSec": 6.635,
+      "endSec": 6.761,
+      "startFrame": 199,
+      "endFrame": 203
+    },
+    {
+      "word": "you",
+      "startSec": 6.814,
+      "endSec": 6.885,
+      "startFrame": 204,
+      "endFrame": 207
+    },
+    {
+      "word": "say,",
+      "startSec": 6.975,
+      "endSec": 7.341,
+      "startFrame": 209,
+      "endFrame": 220
+    },
+    {
+      "word": "\"Sir,",
+      "startSec": 7.502,
+      "endSec": 7.85,
+      "startFrame": 225,
+      "endFrame": 236
+    },
+    {
+      "word": "giving",
+      "startSec": 7.886,
+      "endSec": 8.109,
+      "startFrame": 237,
+      "endFrame": 243
+    },
+    {
+      "word": "external",
+      "startSec": 8.172,
+      "endSec": 8.547,
+      "startFrame": 245,
+      "endFrame": 256
+    },
+    {
+      "word": "data",
+      "startSec": 8.6,
+      "endSec": 8.815,
+      "startFrame": 258,
+      "endFrame": 264
+    },
+    {
+      "word": "to",
+      "startSec": 8.868,
+      "endSec": 8.931,
+      "startFrame": 266,
+      "endFrame": 268
+    },
+    {
+      "word": "an",
+      "startSec": 8.993,
+      "endSec": 9.038,
+      "startFrame": 270,
+      "endFrame": 271
+    },
+    {
+      "word": "LLM",
+      "startSec": 9.092,
+      "endSec": 9.52,
+      "startFrame": 273,
+      "endFrame": 286
+    },
+    {
+      "word": "for",
+      "startSec": 9.574,
+      "endSec": 9.663,
+      "startFrame": 287,
+      "endFrame": 290
+    },
+    {
+      "word": "context",
+      "startSec": 9.708,
+      "endSec": 10.154,
+      "startFrame": 291,
+      "endFrame": 305
+    },
+    {
+      "word": "is",
+      "startSec": 10.198,
+      "endSec": 10.279,
+      "startFrame": 306,
+      "endFrame": 308
+    },
+    {
+      "word": "RAG\"—that's",
+      "startSec": 10.351,
+      "endSec": 11.199,
+      "startFrame": 311,
+      "endFrame": 336
+    },
+    {
+      "word": "a",
+      "startSec": 11.225,
+      "endSec": 11.244,
+      "startFrame": 337,
+      "endFrame": 338
+    },
+    {
+      "word": "basic",
+      "startSec": 11.297,
+      "endSec": 11.538,
+      "startFrame": 339,
+      "endFrame": 346
+    },
+    {
+      "word": "definition.",
+      "startSec": 11.574,
+      "endSec": 12.065,
+      "startFrame": 347,
+      "endFrame": 362
+    },
+    {
+      "word": "Your",
+      "startSec": 12.601,
+      "endSec": 12.735,
+      "startFrame": 378,
+      "endFrame": 382
+    },
+    {
+      "word": "competitor",
+      "startSec": 12.771,
+      "endSec": 13.146,
+      "startFrame": 383,
+      "endFrame": 394
+    },
+    {
+      "word": "will",
+      "startSec": 13.182,
+      "endSec": 13.307,
+      "startFrame": 395,
+      "endFrame": 399
+    },
+    {
+      "word": "explain",
+      "startSec": 13.342,
+      "endSec": 13.61,
+      "startFrame": 400,
+      "endFrame": 408
+    },
+    {
+      "word": "it",
+      "startSec": 13.646,
+      "endSec": 13.699,
+      "startFrame": 409,
+      "endFrame": 411
+    },
+    {
+      "word": "better",
+      "startSec": 13.744,
+      "endSec": 13.932,
+      "startFrame": 412,
+      "endFrame": 418
+    },
+    {
+      "word": "and",
+      "startSec": 13.976,
+      "endSec": 14.057,
+      "startFrame": 419,
+      "endFrame": 422
+    },
+    {
+      "word": "land",
+      "startSec": 14.119,
+      "endSec": 14.28,
+      "startFrame": 424,
+      "endFrame": 428
+    },
+    {
+      "word": "the",
+      "startSec": 14.315,
+      "endSec": 14.369,
+      "startFrame": 429,
+      "endFrame": 431
+    },
+    {
+      "word": "job.",
+      "startSec": 14.405,
+      "endSec": 14.78,
+      "startFrame": 432,
+      "endFrame": 443
+    },
+    {
+      "word": "Even",
+      "startSec": 15.119,
+      "endSec": 15.307,
+      "startFrame": 454,
+      "endFrame": 459
+    },
+    {
+      "word": "worse,",
+      "startSec": 15.361,
+      "endSec": 15.781,
+      "startFrame": 461,
+      "endFrame": 473
+    },
+    {
+      "word": "the",
+      "startSec": 15.896,
+      "endSec": 15.986,
+      "startFrame": 477,
+      "endFrame": 480
+    },
+    {
+      "word": "interviewer",
+      "startSec": 16.031,
+      "endSec": 16.397,
+      "startFrame": 481,
+      "endFrame": 492
+    },
+    {
+      "word": "will",
+      "startSec": 16.442,
+      "endSec": 16.558,
+      "startFrame": 493,
+      "endFrame": 497
+    },
+    {
+      "word": "ask",
+      "startSec": 16.602,
+      "endSec": 16.763,
+      "startFrame": 498,
+      "endFrame": 503
+    },
+    {
+      "word": "two",
+      "startSec": 16.852,
+      "endSec": 17.04,
+      "startFrame": 506,
+      "endFrame": 511
+    },
+    {
+      "word": "follow-ups,",
+      "startSec": 17.111,
+      "endSec": 17.709,
+      "startFrame": 513,
+      "endFrame": 531
+    },
+    {
+      "word": "and",
+      "startSec": 17.924,
+      "endSec": 18.022,
+      "startFrame": 538,
+      "endFrame": 541
+    },
+    {
+      "word": "you'll",
+      "startSec": 18.048,
+      "endSec": 18.156,
+      "startFrame": 541,
+      "endFrame": 545
+    },
+    {
+      "word": "get",
+      "startSec": 18.183,
+      "endSec": 18.272,
+      "startFrame": 545,
+      "endFrame": 548
+    },
+    {
+      "word": "stuck",
+      "startSec": 18.308,
+      "endSec": 18.486,
+      "startFrame": 549,
+      "endFrame": 555
+    },
+    {
+      "word": "again.",
+      "startSec": 18.531,
+      "endSec": 18.888,
+      "startFrame": 556,
+      "endFrame": 567
+    },
+    {
+      "word": "Here",
+      "startSec": 19.424,
+      "endSec": 19.621,
+      "startFrame": 583,
+      "endFrame": 589
+    },
+    {
+      "word": "is",
+      "startSec": 19.665,
+      "endSec": 19.737,
+      "startFrame": 590,
+      "endFrame": 592
+    },
+    {
+      "word": "how",
+      "startSec": 19.79,
+      "endSec": 19.906,
+      "startFrame": 594,
+      "endFrame": 597
+    },
+    {
+      "word": "RAG",
+      "startSec": 19.978,
+      "endSec": 20.255,
+      "startFrame": 599,
+      "endFrame": 608
+    },
+    {
+      "word": "actually",
+      "startSec": 20.326,
+      "endSec": 20.728,
+      "startFrame": 610,
+      "endFrame": 622
+    },
+    {
+      "word": "works",
+      "startSec": 20.782,
+      "endSec": 21.023,
+      "startFrame": 623,
+      "endFrame": 631
+    },
+    {
+      "word": "internally.",
+      "startSec": 21.085,
+      "endSec": 21.675,
+      "startFrame": 633,
+      "endFrame": 650
+    },
+    {
+      "word": "RAG",
+      "startSec": 22.068,
+      "endSec": 22.362,
+      "startFrame": 662,
+      "endFrame": 671
+    },
+    {
+      "word": "means",
+      "startSec": 22.407,
+      "endSec": 22.684,
+      "startFrame": 672,
+      "endFrame": 681
+    },
+    {
+      "word": "Retrieval",
+      "startSec": 22.8,
+      "endSec": 23.246,
+      "startFrame": 684,
+      "endFrame": 697
+    },
+    {
+      "word": "Augmented",
+      "startSec": 23.309,
+      "endSec": 23.684,
+      "startFrame": 699,
+      "endFrame": 711
+    },
+    {
+      "word": "Generation—a",
+      "startSec": 23.72,
+      "endSec": 24.648,
+      "startFrame": 712,
+      "endFrame": 739
+    },
+    {
+      "word": "technique",
+      "startSec": 24.702,
+      "endSec": 25.051,
+      "startFrame": 741,
+      "endFrame": 752
+    },
+    {
+      "word": "where",
+      "startSec": 25.068,
+      "endSec": 25.202,
+      "startFrame": 752,
+      "endFrame": 756
+    },
+    {
+      "word": "an",
+      "startSec": 25.238,
+      "endSec": 25.301,
+      "startFrame": 757,
+      "endFrame": 759
+    },
+    {
+      "word": "LLM",
+      "startSec": 25.372,
+      "endSec": 25.801,
+      "startFrame": 761,
+      "endFrame": 774
+    },
+    {
+      "word": "retrieves",
+      "startSec": 25.863,
+      "endSec": 26.256,
+      "startFrame": 776,
+      "endFrame": 788
+    },
+    {
+      "word": "relevant",
+      "startSec": 26.318,
+      "endSec": 26.632,
+      "startFrame": 790,
+      "endFrame": 799
+    },
+    {
+      "word": "information",
+      "startSec": 26.676,
+      "endSec": 27.158,
+      "startFrame": 800,
+      "endFrame": 815
+    },
+    {
+      "word": "from",
+      "startSec": 27.203,
+      "endSec": 27.319,
+      "startFrame": 816,
+      "endFrame": 820
+    },
+    {
+      "word": "external",
+      "startSec": 27.372,
+      "endSec": 27.756,
+      "startFrame": 821,
+      "endFrame": 833
+    },
+    {
+      "word": "data",
+      "startSec": 27.81,
+      "endSec": 27.998,
+      "startFrame": 834,
+      "endFrame": 840
+    },
+    {
+      "word": "sources",
+      "startSec": 28.052,
+      "endSec": 28.444,
+      "startFrame": 842,
+      "endFrame": 853
+    },
+    {
+      "word": "before",
+      "startSec": 28.632,
+      "endSec": 28.918,
+      "startFrame": 859,
+      "endFrame": 868
+    },
+    {
+      "word": "generating",
+      "startSec": 28.962,
+      "endSec": 29.373,
+      "startFrame": 869,
+      "endFrame": 881
+    },
+    {
+      "word": "an",
+      "startSec": 29.408,
+      "endSec": 29.453,
+      "startFrame": 882,
+      "endFrame": 884
+    },
+    {
+      "word": "answer.",
+      "startSec": 29.498,
+      "endSec": 29.945,
+      "startFrame": 885,
+      "endFrame": 898
+    },
+    {
+      "word": "Imagine",
+      "startSec": 30.57,
+      "endSec": 31.007,
+      "startFrame": 917,
+      "endFrame": 930
+    },
+    {
+      "word": "an",
+      "startSec": 31.043,
+      "endSec": 31.097,
+      "startFrame": 931,
+      "endFrame": 933
+    },
+    {
+      "word": "e-commerce",
+      "startSec": 31.159,
+      "endSec": 31.642,
+      "startFrame": 935,
+      "endFrame": 949
+    },
+    {
+      "word": "company",
+      "startSec": 31.668,
+      "endSec": 31.927,
+      "startFrame": 950,
+      "endFrame": 958
+    },
+    {
+      "word": "has",
+      "startSec": 31.981,
+      "endSec": 32.088,
+      "startFrame": 959,
+      "endFrame": 963
+    },
+    {
+      "word": "thousands",
+      "startSec": 32.159,
+      "endSec": 32.543,
+      "startFrame": 965,
+      "endFrame": 976
+    },
+    {
+      "word": "of",
+      "startSec": 32.562,
+      "endSec": 32.606,
+      "startFrame": 977,
+      "endFrame": 978
+    },
+    {
+      "word": "pages",
+      "startSec": 32.651,
+      "endSec": 32.936,
+      "startFrame": 980,
+      "endFrame": 988
+    },
+    {
+      "word": "of",
+      "startSec": 32.972,
+      "endSec": 33.017,
+      "startFrame": 989,
+      "endFrame": 991
+    },
+    {
+      "word": "return,",
+      "startSec": 33.07,
+      "endSec": 33.562,
+      "startFrame": 992,
+      "endFrame": 1007
+    },
+    {
+      "word": "refund,",
+      "startSec": 33.695,
+      "endSec": 34.213,
+      "startFrame": 1011,
+      "endFrame": 1026
+    },
+    {
+      "word": "and",
+      "startSec": 34.303,
+      "endSec": 34.428,
+      "startFrame": 1029,
+      "endFrame": 1033
+    },
+    {
+      "word": "delivery",
+      "startSec": 34.482,
+      "endSec": 34.838,
+      "startFrame": 1034,
+      "endFrame": 1045
+    },
+    {
+      "word": "policies,",
+      "startSec": 34.892,
+      "endSec": 35.419,
+      "startFrame": 1047,
+      "endFrame": 1063
+    },
+    {
+      "word": "and",
+      "startSec": 35.535,
+      "endSec": 35.652,
+      "startFrame": 1066,
+      "endFrame": 1070
+    },
+    {
+      "word": "wants",
+      "startSec": 35.705,
+      "endSec": 35.902,
+      "startFrame": 1071,
+      "endFrame": 1077
+    },
+    {
+      "word": "its",
+      "startSec": 35.937,
+      "endSec": 36.035,
+      "startFrame": 1078,
+      "endFrame": 1081
+    },
+    {
+      "word": "AI",
+      "startSec": 36.071,
+      "endSec": 36.357,
+      "startFrame": 1082,
+      "endFrame": 1091
+    },
+    {
+      "word": "chatbot",
+      "startSec": 36.411,
+      "endSec": 36.83,
+      "startFrame": 1092,
+      "endFrame": 1105
+    },
+    {
+      "word": "to",
+      "startSec": 36.884,
+      "endSec": 36.955,
+      "startFrame": 1107,
+      "endFrame": 1109
+    },
+    {
+      "word": "answer",
+      "startSec": 37.027,
+      "endSec": 37.268,
+      "startFrame": 1111,
+      "endFrame": 1118
+    },
+    {
+      "word": "customer",
+      "startSec": 37.33,
+      "endSec": 37.643,
+      "startFrame": 1120,
+      "endFrame": 1129
+    },
+    {
+      "word": "questions",
+      "startSec": 37.688,
+      "endSec": 38.027,
+      "startFrame": 1131,
+      "endFrame": 1141
+    },
+    {
+      "word": "based",
+      "startSec": 38.089,
+      "endSec": 38.312,
+      "startFrame": 1143,
+      "endFrame": 1149
+    },
+    {
+      "word": "on",
+      "startSec": 38.358,
+      "endSec": 38.428,
+      "startFrame": 1151,
+      "endFrame": 1153
+    },
+    {
+      "word": "these",
+      "startSec": 38.465,
+      "endSec": 38.616,
+      "startFrame": 1154,
+      "endFrame": 1158
+    },
+    {
+      "word": "documents.",
+      "startSec": 38.652,
+      "endSec": 39.197,
+      "startFrame": 1160,
+      "endFrame": 1176
+    },
+    {
+      "word": "First,",
+      "startSec": 39.536,
+      "endSec": 39.965,
+      "startFrame": 1186,
+      "endFrame": 1199
+    },
+    {
+      "word": "these",
+      "startSec": 40.098,
+      "endSec": 40.304,
+      "startFrame": 1203,
+      "endFrame": 1209
+    },
+    {
+      "word": "documents",
+      "startSec": 40.34,
+      "endSec": 40.715,
+      "startFrame": 1210,
+      "endFrame": 1221
+    },
+    {
+      "word": "are",
+      "startSec": 40.742,
+      "endSec": 40.822,
+      "startFrame": 1222,
+      "endFrame": 1225
+    },
+    {
+      "word": "split",
+      "startSec": 40.858,
+      "endSec": 41.081,
+      "startFrame": 1226,
+      "endFrame": 1232
+    },
+    {
+      "word": "into",
+      "startSec": 41.117,
+      "endSec": 41.233,
+      "startFrame": 1234,
+      "endFrame": 1237
+    },
+    {
+      "word": "smaller",
+      "startSec": 41.278,
+      "endSec": 41.572,
+      "startFrame": 1238,
+      "endFrame": 1247
+    },
+    {
+      "word": "text",
+      "startSec": 41.617,
+      "endSec": 41.858,
+      "startFrame": 1249,
+      "endFrame": 1256
+    },
+    {
+      "word": "segments",
+      "startSec": 41.929,
+      "endSec": 42.278,
+      "startFrame": 1258,
+      "endFrame": 1268
+    },
+    {
+      "word": "called",
+      "startSec": 42.322,
+      "endSec": 42.626,
+      "startFrame": 1270,
+      "endFrame": 1279
+    },
+    {
+      "word": "chunks.",
+      "startSec": 42.742,
+      "endSec": 43.269,
+      "startFrame": 1282,
+      "endFrame": 1298
+    },
+    {
+      "word": "Each",
+      "startSec": 43.608,
+      "endSec": 43.805,
+      "startFrame": 1308,
+      "endFrame": 1314
+    },
+    {
+      "word": "chunk",
+      "startSec": 43.876,
+      "endSec": 44.118,
+      "startFrame": 1316,
+      "endFrame": 1324
+    },
+    {
+      "word": "is",
+      "startSec": 44.171,
+      "endSec": 44.252,
+      "startFrame": 1325,
+      "endFrame": 1328
+    },
+    {
+      "word": "passed",
+      "startSec": 44.314,
+      "endSec": 44.6,
+      "startFrame": 1329,
+      "endFrame": 1338
+    },
+    {
+      "word": "through",
+      "startSec": 44.645,
+      "endSec": 44.877,
+      "startFrame": 1339,
+      "endFrame": 1346
+    },
+    {
+      "word": "an",
+      "startSec": 44.922,
+      "endSec": 45.002,
+      "startFrame": 1348,
+      "endFrame": 1350
+    },
+    {
+      "word": "embedding",
+      "startSec": 45.046,
+      "endSec": 45.412,
+      "startFrame": 1351,
+      "endFrame": 1362
+    },
+    {
+      "word": "model",
+      "startSec": 45.466,
+      "endSec": 45.725,
+      "startFrame": 1364,
+      "endFrame": 1372
+    },
+    {
+      "word": "to",
+      "startSec": 45.912,
+      "endSec": 45.993,
+      "startFrame": 1377,
+      "endFrame": 1380
+    },
+    {
+      "word": "convert",
+      "startSec": 46.046,
+      "endSec": 46.332,
+      "startFrame": 1381,
+      "endFrame": 1390
+    },
+    {
+      "word": "it",
+      "startSec": 46.359,
+      "endSec": 46.413,
+      "startFrame": 1391,
+      "endFrame": 1392
+    },
+    {
+      "word": "into",
+      "startSec": 46.448,
+      "endSec": 46.582,
+      "startFrame": 1393,
+      "endFrame": 1397
+    },
+    {
+      "word": "a",
+      "startSec": 46.654,
+      "endSec": 46.681,
+      "startFrame": 1400,
+      "endFrame": 1401
+    },
+    {
+      "word": "vector",
+      "startSec": 46.743,
+      "endSec": 47.002,
+      "startFrame": 1402,
+      "endFrame": 1410
+    },
+    {
+      "word": "of",
+      "startSec": 47.047,
+      "endSec": 47.092,
+      "startFrame": 1411,
+      "endFrame": 1413
+    },
+    {
+      "word": "numbers",
+      "startSec": 47.154,
+      "endSec": 47.493,
+      "startFrame": 1415,
+      "endFrame": 1425
+    },
+    {
+      "word": "that",
+      "startSec": 47.592,
+      "endSec": 47.725,
+      "startFrame": 1428,
+      "endFrame": 1432
+    },
+    {
+      "word": "captures",
+      "startSec": 47.762,
+      "endSec": 48.128,
+      "startFrame": 1433,
+      "endFrame": 1444
+    },
+    {
+      "word": "the",
+      "startSec": 48.181,
+      "endSec": 48.244,
+      "startFrame": 1445,
+      "endFrame": 1447
+    },
+    {
+      "word": "text's",
+      "startSec": 48.288,
+      "endSec": 48.592,
+      "startFrame": 1449,
+      "endFrame": 1458
+    },
+    {
+      "word": "semantic",
+      "startSec": 48.708,
+      "endSec": 49.155,
+      "startFrame": 1461,
+      "endFrame": 1475
+    },
+    {
+      "word": "meaning.",
+      "startSec": 49.208,
+      "endSec": 49.61,
+      "startFrame": 1476,
+      "endFrame": 1488
+    },
+    {
+      "word": "These",
+      "startSec": 50.075,
+      "endSec": 50.28,
+      "startFrame": 1502,
+      "endFrame": 1508
+    },
+    {
+      "word": "vectors",
+      "startSec": 50.315,
+      "endSec": 50.61,
+      "startFrame": 1509,
+      "endFrame": 1518
+    },
+    {
+      "word": "represent",
+      "startSec": 50.682,
+      "endSec": 51.038,
+      "startFrame": 1520,
+      "endFrame": 1531
+    },
+    {
+      "word": "the",
+      "startSec": 51.065,
+      "endSec": 51.119,
+      "startFrame": 1532,
+      "endFrame": 1534
+    },
+    {
+      "word": "meaning",
+      "startSec": 51.173,
+      "endSec": 51.387,
+      "startFrame": 1535,
+      "endFrame": 1542
+    },
+    {
+      "word": "of",
+      "startSec": 51.432,
+      "endSec": 51.468,
+      "startFrame": 1543,
+      "endFrame": 1544
+    },
+    {
+      "word": "the",
+      "startSec": 51.503,
+      "endSec": 51.557,
+      "startFrame": 1545,
+      "endFrame": 1547
+    },
+    {
+      "word": "text,",
+      "startSec": 51.602,
+      "endSec": 52.003,
+      "startFrame": 1548,
+      "endFrame": 1560
+    },
+    {
+      "word": "placing",
+      "startSec": 52.102,
+      "endSec": 52.388,
+      "startFrame": 1563,
+      "endFrame": 1572
+    },
+    {
+      "word": "similar",
+      "startSec": 52.441,
+      "endSec": 52.727,
+      "startFrame": 1573,
+      "endFrame": 1582
+    },
+    {
+      "word": "ideas",
+      "startSec": 52.789,
+      "endSec": 53.111,
+      "startFrame": 1584,
+      "endFrame": 1593
+    },
+    {
+      "word": "close",
+      "startSec": 53.165,
+      "endSec": 53.378,
+      "startFrame": 1595,
+      "endFrame": 1601
+    },
+    {
+      "word": "together.",
+      "startSec": 53.397,
+      "endSec": 53.888,
+      "startFrame": 1602,
+      "endFrame": 1617
+    },
+    {
+      "word": "These",
+      "startSec": 54.227,
+      "endSec": 54.432,
+      "startFrame": 1627,
+      "endFrame": 1633
+    },
+    {
+      "word": "embeddings",
+      "startSec": 54.468,
+      "endSec": 54.959,
+      "startFrame": 1634,
+      "endFrame": 1649
+    },
+    {
+      "word": "are",
+      "startSec": 55.004,
+      "endSec": 55.12,
+      "startFrame": 1650,
+      "endFrame": 1654
+    },
+    {
+      "word": "stored",
+      "startSec": 55.156,
+      "endSec": 55.442,
+      "startFrame": 1655,
+      "endFrame": 1663
+    },
+    {
+      "word": "in",
+      "startSec": 55.486,
+      "endSec": 55.531,
+      "startFrame": 1665,
+      "endFrame": 1666
+    },
+    {
+      "word": "a",
+      "startSec": 55.567,
+      "endSec": 55.585,
+      "startFrame": 1667,
+      "endFrame": 1668
+    },
+    {
+      "word": "vector",
+      "startSec": 55.629,
+      "endSec": 55.862,
+      "startFrame": 1669,
+      "endFrame": 1676
+    },
+    {
+      "word": "database",
+      "startSec": 55.906,
+      "endSec": 56.326,
+      "startFrame": 1677,
+      "endFrame": 1690
+    },
+    {
+      "word": "with",
+      "startSec": 56.344,
+      "endSec": 56.451,
+      "startFrame": 1690,
+      "endFrame": 1694
+    },
+    {
+      "word": "references",
+      "startSec": 56.495,
+      "endSec": 56.925,
+      "startFrame": 1695,
+      "endFrame": 1708
+    },
+    {
+      "word": "to",
+      "startSec": 56.969,
+      "endSec": 57.022,
+      "startFrame": 1709,
+      "endFrame": 1711
+    },
+    {
+      "word": "the",
+      "startSec": 57.076,
+      "endSec": 57.138,
+      "startFrame": 1712,
+      "endFrame": 1714
+    },
+    {
+      "word": "original",
+      "startSec": 57.192,
+      "endSec": 57.522,
+      "startFrame": 1716,
+      "endFrame": 1726
+    },
+    {
+      "word": "text.",
+      "startSec": 57.567,
+      "endSec": 58.058,
+      "startFrame": 1727,
+      "endFrame": 1742
+    },
+    {
+      "word": "At",
+      "startSec": 58.452,
+      "endSec": 58.568,
+      "startFrame": 1754,
+      "endFrame": 1757
+    },
+    {
+      "word": "this",
+      "startSec": 58.595,
+      "endSec": 58.692,
+      "startFrame": 1758,
+      "endFrame": 1761
+    },
+    {
+      "word": "point,",
+      "startSec": 58.746,
+      "endSec": 59.112,
+      "startFrame": 1762,
+      "endFrame": 1773
+    },
+    {
+      "word": "our",
+      "startSec": 59.246,
+      "endSec": 59.38,
+      "startFrame": 1777,
+      "endFrame": 1781
+    },
+    {
+      "word": "data",
+      "startSec": 59.434,
+      "endSec": 59.711,
+      "startFrame": 1783,
+      "endFrame": 1791
+    },
+    {
+      "word": "is",
+      "startSec": 59.809,
+      "endSec": 59.934,
+      "startFrame": 1794,
+      "endFrame": 1798
+    },
+    {
+      "word": "ready.",
+      "startSec": 59.978,
+      "endSec": 60.345,
+      "startFrame": 1799,
+      "endFrame": 1810
+    },
+    {
+      "word": "Now,",
+      "startSec": 61.077,
+      "endSec": 61.211,
+      "startFrame": 1832,
+      "endFrame": 1836
+    },
+    {
+      "word": "suppose",
+      "startSec": 61.229,
+      "endSec": 61.524,
+      "startFrame": 1837,
+      "endFrame": 1846
+    },
+    {
+      "word": "a",
+      "startSec": 61.542,
+      "endSec": 61.568,
+      "startFrame": 1846,
+      "endFrame": 1847
+    },
+    {
+      "word": "customer",
+      "startSec": 61.622,
+      "endSec": 61.943,
+      "startFrame": 1849,
+      "endFrame": 1858
+    },
+    {
+      "word": "asks",
+      "startSec": 62.006,
+      "endSec": 62.372,
+      "startFrame": 1860,
+      "endFrame": 1871
+    },
+    {
+      "word": "the",
+      "startSec": 62.417,
+      "endSec": 62.488,
+      "startFrame": 1873,
+      "endFrame": 1875
+    },
+    {
+      "word": "chatbot:",
+      "startSec": 62.524,
+      "endSec": 63.105,
+      "startFrame": 1876,
+      "endFrame": 1893
+    },
+    {
+      "word": "\"Can",
+      "startSec": 63.202,
+      "endSec": 63.382,
+      "startFrame": 1896,
+      "endFrame": 1901
+    },
+    {
+      "word": "I",
+      "startSec": 63.426,
+      "endSec": 63.444,
+      "startFrame": 1903,
+      "endFrame": 1904
+    },
+    {
+      "word": "return",
+      "startSec": 63.533,
+      "endSec": 63.774,
+      "startFrame": 1906,
+      "endFrame": 1913
+    },
+    {
+      "word": "my",
+      "startSec": 63.818,
+      "endSec": 63.908,
+      "startFrame": 1915,
+      "endFrame": 1917
+    },
+    {
+      "word": "phone",
+      "startSec": 63.962,
+      "endSec": 64.221,
+      "startFrame": 1919,
+      "endFrame": 1927
+    },
+    {
+      "word": "after",
+      "startSec": 64.248,
+      "endSec": 64.408,
+      "startFrame": 1927,
+      "endFrame": 1932
+    },
+    {
+      "word": "10",
+      "startSec": 64.453,
+      "endSec": 64.605,
+      "startFrame": 1934,
+      "endFrame": 1938
+    },
+    {
+      "word": "days?\"",
+      "startSec": 64.649,
+      "endSec": 65.168,
+      "startFrame": 1939,
+      "endFrame": 1955
+    },
+    {
+      "word": "This",
+      "startSec": 65.56,
+      "endSec": 65.712,
+      "startFrame": 1967,
+      "endFrame": 1971
+    },
+    {
+      "word": "question",
+      "startSec": 65.765,
+      "endSec": 66.052,
+      "startFrame": 1973,
+      "endFrame": 1982
+    },
+    {
+      "word": "is",
+      "startSec": 66.087,
+      "endSec": 66.141,
+      "startFrame": 1983,
+      "endFrame": 1984
+    },
+    {
+      "word": "converted",
+      "startSec": 66.176,
+      "endSec": 66.534,
+      "startFrame": 1985,
+      "endFrame": 1996
+    },
+    {
+      "word": "into",
+      "startSec": 66.57,
+      "endSec": 66.704,
+      "startFrame": 1997,
+      "endFrame": 2001
+    },
+    {
+      "word": "an",
+      "startSec": 66.775,
+      "endSec": 66.811,
+      "startFrame": 2003,
+      "endFrame": 2004
+    },
+    {
+      "word": "embedding",
+      "startSec": 66.847,
+      "endSec": 67.213,
+      "startFrame": 2005,
+      "endFrame": 2016
+    },
+    {
+      "word": "using",
+      "startSec": 67.4,
+      "endSec": 67.668,
+      "startFrame": 2022,
+      "endFrame": 2030
+    },
+    {
+      "word": "the",
+      "startSec": 67.713,
+      "endSec": 67.775,
+      "startFrame": 2031,
+      "endFrame": 2033
+    },
+    {
+      "word": "exact",
+      "startSec": 67.829,
+      "endSec": 68.132,
+      "startFrame": 2035,
+      "endFrame": 2044
+    },
+    {
+      "word": "same",
+      "startSec": 68.186,
+      "endSec": 68.401,
+      "startFrame": 2046,
+      "endFrame": 2052
+    },
+    {
+      "word": "model,",
+      "startSec": 68.436,
+      "endSec": 68.794,
+      "startFrame": 2053,
+      "endFrame": 2064
+    },
+    {
+      "word": "and",
+      "startSec": 68.883,
+      "endSec": 68.981,
+      "startFrame": 2066,
+      "endFrame": 2069
+    },
+    {
+      "word": "the",
+      "startSec": 69.017,
+      "endSec": 69.07,
+      "startFrame": 2071,
+      "endFrame": 2072
+    },
+    {
+      "word": "vector",
+      "startSec": 69.106,
+      "endSec": 69.329,
+      "startFrame": 2073,
+      "endFrame": 2080
+    },
+    {
+      "word": "database",
+      "startSec": 69.374,
+      "endSec": 69.758,
+      "startFrame": 2081,
+      "endFrame": 2093
+    },
+    {
+      "word": "runs",
+      "startSec": 69.794,
+      "endSec": 69.999,
+      "startFrame": 2094,
+      "endFrame": 2100
+    },
+    {
+      "word": "a",
+      "startSec": 70.035,
+      "endSec": 70.062,
+      "startFrame": 2101,
+      "endFrame": 2102
+    },
+    {
+      "word": "similarity",
+      "startSec": 70.115,
+      "endSec": 70.588,
+      "startFrame": 2103,
+      "endFrame": 2118
+    },
+    {
+      "word": "search",
+      "startSec": 70.642,
+      "endSec": 70.875,
+      "startFrame": 2119,
+      "endFrame": 2126
+    },
+    {
+      "word": "to",
+      "startSec": 71.035,
+      "endSec": 71.115,
+      "startFrame": 2131,
+      "endFrame": 2133
+    },
+    {
+      "word": "find",
+      "startSec": 71.16,
+      "endSec": 71.33,
+      "startFrame": 2135,
+      "endFrame": 2140
+    },
+    {
+      "word": "the",
+      "startSec": 71.365,
+      "endSec": 71.419,
+      "startFrame": 2141,
+      "endFrame": 2143
+    },
+    {
+      "word": "closest",
+      "startSec": 71.464,
+      "endSec": 71.83,
+      "startFrame": 2144,
+      "endFrame": 2155
+    },
+    {
+      "word": "matching",
+      "startSec": 71.892,
+      "endSec": 72.196,
+      "startFrame": 2157,
+      "endFrame": 2166
+    },
+    {
+      "word": "chunks.",
+      "startSec": 72.258,
+      "endSec": 72.758,
+      "startFrame": 2168,
+      "endFrame": 2183
+    },
+    {
+      "word": "Suppose",
+      "startSec": 73.491,
+      "endSec": 73.777,
+      "startFrame": 2205,
+      "endFrame": 2213
+    },
+    {
+      "word": "the",
+      "startSec": 73.795,
+      "endSec": 73.848,
+      "startFrame": 2214,
+      "endFrame": 2215
+    },
+    {
+      "word": "company's",
+      "startSec": 73.884,
+      "endSec": 74.197,
+      "startFrame": 2217,
+      "endFrame": 2226
+    },
+    {
+      "word": "return",
+      "startSec": 74.232,
+      "endSec": 74.482,
+      "startFrame": 2227,
+      "endFrame": 2234
+    },
+    {
+      "word": "policy",
+      "startSec": 74.536,
+      "endSec": 74.911,
+      "startFrame": 2236,
+      "endFrame": 2247
+    },
+    {
+      "word": "states",
+      "startSec": 74.965,
+      "endSec": 75.188,
+      "startFrame": 2249,
+      "endFrame": 2256
+    },
+    {
+      "word": "that",
+      "startSec": 75.224,
+      "endSec": 75.322,
+      "startFrame": 2257,
+      "endFrame": 2260
+    },
+    {
+      "word": "phones",
+      "startSec": 75.358,
+      "endSec": 75.625,
+      "startFrame": 2261,
+      "endFrame": 2269
+    },
+    {
+      "word": "can",
+      "startSec": 75.67,
+      "endSec": 75.751,
+      "startFrame": 2270,
+      "endFrame": 2273
+    },
+    {
+      "word": "be",
+      "startSec": 75.786,
+      "endSec": 75.848,
+      "startFrame": 2274,
+      "endFrame": 2275
+    },
+    {
+      "word": "returned",
+      "startSec": 75.893,
+      "endSec": 76.224,
+      "startFrame": 2277,
+      "endFrame": 2287
+    },
+    {
+      "word": "within",
+      "startSec": 76.251,
+      "endSec": 76.447,
+      "startFrame": 2288,
+      "endFrame": 2293
+    },
+    {
+      "word": "7",
+      "startSec": 76.581,
+      "endSec": 76.795,
+      "startFrame": 2297,
+      "endFrame": 2304
+    },
+    {
+      "word": "days",
+      "startSec": 76.858,
+      "endSec": 77.117,
+      "startFrame": 2306,
+      "endFrame": 2314
+    },
+    {
+      "word": "of",
+      "startSec": 77.162,
+      "endSec": 77.206,
+      "startFrame": 2315,
+      "endFrame": 2316
+    },
+    {
+      "word": "delivery—that",
+      "startSec": 77.251,
+      "endSec": 78.162,
+      "startFrame": 2318,
+      "endFrame": 2345
+    },
+    {
+      "word": "relevant",
+      "startSec": 78.225,
+      "endSec": 78.528,
+      "startFrame": 2347,
+      "endFrame": 2356
+    },
+    {
+      "word": "chunk",
+      "startSec": 78.564,
+      "endSec": 78.788,
+      "startFrame": 2357,
+      "endFrame": 2364
+    },
+    {
+      "word": "gets",
+      "startSec": 78.975,
+      "endSec": 79.135,
+      "startFrame": 2369,
+      "endFrame": 2374
+    },
+    {
+      "word": "retrieved.",
+      "startSec": 79.18,
+      "endSec": 79.716,
+      "startFrame": 2375,
+      "endFrame": 2391
+    },
+    {
+      "word": "Both",
+      "startSec": 80.181,
+      "endSec": 80.368,
+      "startFrame": 2405,
+      "endFrame": 2411
+    },
+    {
+      "word": "the",
+      "startSec": 80.404,
+      "endSec": 80.458,
+      "startFrame": 2412,
+      "endFrame": 2414
+    },
+    {
+      "word": "customer's",
+      "startSec": 80.493,
+      "endSec": 80.859,
+      "startFrame": 2415,
+      "endFrame": 2426
+    },
+    {
+      "word": "original",
+      "startSec": 80.904,
+      "endSec": 81.198,
+      "startFrame": 2427,
+      "endFrame": 2436
+    },
+    {
+      "word": "question",
+      "startSec": 81.243,
+      "endSec": 81.592,
+      "startFrame": 2437,
+      "endFrame": 2448
+    },
+    {
+      "word": "and",
+      "startSec": 81.663,
+      "endSec": 81.878,
+      "startFrame": 2450,
+      "endFrame": 2456
+    },
+    {
+      "word": "the",
+      "startSec": 81.922,
+      "endSec": 81.975,
+      "startFrame": 2458,
+      "endFrame": 2459
+    },
+    {
+      "word": "retrieved",
+      "startSec": 82.02,
+      "endSec": 82.386,
+      "startFrame": 2461,
+      "endFrame": 2472
+    },
+    {
+      "word": "policy",
+      "startSec": 82.44,
+      "endSec": 82.851,
+      "startFrame": 2473,
+      "endFrame": 2486
+    },
+    {
+      "word": "are",
+      "startSec": 83.012,
+      "endSec": 83.145,
+      "startFrame": 2490,
+      "endFrame": 2494
+    },
+    {
+      "word": "passed",
+      "startSec": 83.172,
+      "endSec": 83.432,
+      "startFrame": 2495,
+      "endFrame": 2503
+    },
+    {
+      "word": "into",
+      "startSec": 83.467,
+      "endSec": 83.574,
+      "startFrame": 2504,
+      "endFrame": 2507
+    },
+    {
+      "word": "the",
+      "startSec": 83.619,
+      "endSec": 83.682,
+      "startFrame": 2509,
+      "endFrame": 2510
+    },
+    {
+      "word": "LLM",
+      "startSec": 83.735,
+      "endSec": 84.164,
+      "startFrame": 2512,
+      "endFrame": 2525
+    },
+    {
+      "word": "prompt,",
+      "startSec": 84.226,
+      "endSec": 84.655,
+      "startFrame": 2527,
+      "endFrame": 2540
+    },
+    {
+      "word": "and",
+      "startSec": 84.869,
+      "endSec": 84.976,
+      "startFrame": 2546,
+      "endFrame": 2549
+    },
+    {
+      "word": "the",
+      "startSec": 85.003,
+      "endSec": 85.065,
+      "startFrame": 2550,
+      "endFrame": 2552
+    },
+    {
+      "word": "LLM",
+      "startSec": 85.11,
+      "endSec": 85.548,
+      "startFrame": 2553,
+      "endFrame": 2566
+    },
+    {
+      "word": "generates",
+      "startSec": 85.611,
+      "endSec": 86.003,
+      "startFrame": 2568,
+      "endFrame": 2580
+    },
+    {
+      "word": "an",
+      "startSec": 86.03,
+      "endSec": 86.084,
+      "startFrame": 2581,
+      "endFrame": 2583
+    },
+    {
+      "word": "accurate",
+      "startSec": 86.138,
+      "endSec": 86.485,
+      "startFrame": 2584,
+      "endFrame": 2595
+    },
+    {
+      "word": "answer",
+      "startSec": 86.522,
+      "endSec": 86.78,
+      "startFrame": 2596,
+      "endFrame": 2603
+    },
+    {
+      "word": "grounded",
+      "startSec": 86.834,
+      "endSec": 87.227,
+      "startFrame": 2605,
+      "endFrame": 2617
+    },
+    {
+      "word": "in",
+      "startSec": 87.272,
+      "endSec": 87.325,
+      "startFrame": 2618,
+      "endFrame": 2620
+    },
+    {
+      "word": "that",
+      "startSec": 87.361,
+      "endSec": 87.459,
+      "startFrame": 2621,
+      "endFrame": 2624
+    },
+    {
+      "word": "exact",
+      "startSec": 87.504,
+      "endSec": 87.789,
+      "startFrame": 2625,
+      "endFrame": 2634
+    },
+    {
+      "word": "information.",
+      "startSec": 87.825,
+      "endSec": 88.468,
+      "startFrame": 2635,
+      "endFrame": 2654
+    },
+    {
+      "word": "Before",
+      "startSec": 88.932,
+      "endSec": 89.228,
+      "startFrame": 2668,
+      "endFrame": 2677
+    },
+    {
+      "word": "you",
+      "startSec": 89.272,
+      "endSec": 89.335,
+      "startFrame": 2678,
+      "endFrame": 2680
+    },
+    {
+      "word": "go—do",
+      "startSec": 89.388,
+      "endSec": 89.968,
+      "startFrame": 2682,
+      "endFrame": 2699
+    },
+    {
+      "word": "you",
+      "startSec": 90.022,
+      "endSec": 90.094,
+      "startFrame": 2701,
+      "endFrame": 2703
+    },
+    {
+      "word": "know",
+      "startSec": 90.129,
+      "endSec": 90.237,
+      "startFrame": 2704,
+      "endFrame": 2707
+    },
+    {
+      "word": "the",
+      "startSec": 90.29,
+      "endSec": 90.344,
+      "startFrame": 2709,
+      "endFrame": 2710
+    },
+    {
+      "word": "different",
+      "startSec": 90.379,
+      "endSec": 90.612,
+      "startFrame": 2711,
+      "endFrame": 2718
+    },
+    {
+      "word": "types",
+      "startSec": 90.638,
+      "endSec": 90.853,
+      "startFrame": 2719,
+      "endFrame": 2726
+    },
+    {
+      "word": "of",
+      "startSec": 90.888,
+      "endSec": 90.933,
+      "startFrame": 2727,
+      "endFrame": 2728
+    },
+    {
+      "word": "RAG?",
+      "startSec": 90.987,
+      "endSec": 91.415,
+      "startFrame": 2730,
+      "endFrame": 2742
+    },
+    {
+      "word": "Give",
+      "startSec": 91.88,
+      "endSec": 92.041,
+      "startFrame": 2756,
+      "endFrame": 2761
+    },
+    {
+      "word": "your",
+      "startSec": 92.068,
+      "endSec": 92.157,
+      "startFrame": 2762,
+      "endFrame": 2765
+    },
+    {
+      "word": "answer",
+      "startSec": 92.202,
+      "endSec": 92.407,
+      "startFrame": 2766,
+      "endFrame": 2772
+    },
+    {
+      "word": "in",
+      "startSec": 92.452,
+      "endSec": 92.496,
+      "startFrame": 2774,
+      "endFrame": 2775
+    },
+    {
+      "word": "the",
+      "startSec": 92.523,
+      "endSec": 92.576,
+      "startFrame": 2776,
+      "endFrame": 2777
+    },
+    {
+      "word": "comments,",
+      "startSec": 92.612,
+      "endSec": 92.942,
+      "startFrame": 2778,
+      "endFrame": 2788
+    },
+    {
+      "word": "and",
+      "startSec": 92.961,
+      "endSec": 93.041,
+      "startFrame": 2789,
+      "endFrame": 2791
+    },
+    {
+      "word": "follow",
+      "startSec": 93.085,
+      "endSec": 93.3,
+      "startFrame": 2793,
+      "endFrame": 2799
+    },
+    {
+      "word": "ML",
+      "startSec": 93.335,
+      "endSec": 93.514,
+      "startFrame": 2800,
+      "endFrame": 2805
+    },
+    {
+      "word": "Explainer",
+      "startSec": 93.55,
+      "endSec": 93.907,
+      "startFrame": 2807,
+      "endFrame": 2817
+    },
+    {
+      "word": "for",
+      "startSec": 93.952,
+      "endSec": 94.032,
+      "startFrame": 2819,
+      "endFrame": 2821
+    },
+    {
+      "word": "more!",
+      "startSec": 94.077,
+      "endSec": 94.595,
+      "startFrame": 2822,
+      "endFrame": 2838
+    }
+  ]
+}

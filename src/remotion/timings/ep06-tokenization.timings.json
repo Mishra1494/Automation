@@ -1,0 +1,1565 @@
+{
+  "id": "ep06-tokenization",
+  "fps": 30,
+  "durationSeconds": 73.429,
+  "durationInFrames": 2203,
+  "audioFile": "audio/ep06-tokenization.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_multilingual_v2+reels-1.25x-loudnorm",
+  "generatedAt": "2026-12-14T17:49:28.202Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_google": {
+      "id": "s1_google",
+      "text": "Google has asked this question for a 50 Lakh package job:",
+      "startSec": 0,
+      "endSec": 3.316,
+      "startFrame": 0,
+      "endFrame": 99
+    },
+    "s1_question": {
+      "id": "s1_question",
+      "text": "\"What is Tokenization, and how does AI actually read your text?\"",
+      "startSec": 3.798,
+      "endSec": 7.495,
+      "startFrame": 114,
+      "endFrame": 225
+    },
+    "s1_simple": {
+      "id": "s1_simple",
+      "text": "Let's understand it in the simplest way possible.",
+      "startSec": 8.146,
+      "endSec": 10.106,
+      "startFrame": 244,
+      "endFrame": 303
+    },
+    "s2_send": {
+      "id": "s2_send",
+      "text": "When you message ChatGPT, AI cannot read raw words.",
+      "startSec": 10.273,
+      "endSec": 13.932,
+      "startFrame": 308,
+      "endFrame": 418
+    },
+    "s2_numbers": {
+      "id": "s2_numbers",
+      "text": "Computers only understand numbers.",
+      "startSec": 14.238,
+      "endSec": 16.644,
+      "startFrame": 427,
+      "endFrame": 499
+    },
+    "s2_pieces": {
+      "id": "s2_pieces",
+      "text": "That's why text must first be broken down into smaller pieces before an LLM can process it.",
+      "startSec": 16.904,
+      "endSec": 21.038,
+      "startFrame": 507,
+      "endFrame": 631
+    },
+    "s3_def": {
+      "id": "s3_def",
+      "text": "Breaking text into smaller chunks is called tokenization,",
+      "startSec": 21.344,
+      "endSec": 24.418,
+      "startFrame": 640,
+      "endFrame": 733
+    },
+    "s3_tokens": {
+      "id": "s3_tokens",
+      "text": "and those chunks are called tokens!",
+      "startSec": 24.539,
+      "endSec": 26.796,
+      "startFrame": 736,
+      "endFrame": 804
+    },
+    "s4_myth": {
+      "id": "s4_myth",
+      "text": "Does 1 word always equal 1 token? No!",
+      "startSec": 27.056,
+      "endSec": 30.251,
+      "startFrame": 812,
+      "endFrame": 908
+    },
+    "s4_example": {
+      "id": "s4_example",
+      "text": "Look at \"Tokenization is easy.\"",
+      "startSec": 30.344,
+      "endSec": 31.905,
+      "startFrame": 910,
+      "endFrame": 957
+    },
+    "s4_common": {
+      "id": "s4_common",
+      "text": "Common words like \"is\" and \"easy\" become single tokens.",
+      "startSec": 32.118,
+      "endSec": 35.546,
+      "startFrame": 964,
+      "endFrame": 1066
+    },
+    "s4_split": {
+      "id": "s4_split",
+      "text": "But long words like \"Tokenization\" are split into \"Token\" and \"ization\",",
+      "startSec": 35.657,
+      "endSec": 39.744,
+      "startFrame": 1070,
+      "endFrame": 1192
+    },
+    "s4_punct": {
+      "id": "s4_punct",
+      "text": "and punctuation like full stops count as tokens too! That's 3 words turning into 5 tokens.",
+      "startSec": 39.855,
+      "endSec": 45.122,
+      "startFrame": 1196,
+      "endFrame": 1354
+    },
+    "s5_ids": {
+      "id": "s5_ids",
+      "text": "Next, every single token is mapped to a unique number, or Token ID.",
+      "startSec": 45.419,
+      "endSec": 50.044,
+      "startFrame": 1363,
+      "endFrame": 1501
+    },
+    "s5_reads": {
+      "id": "s5_reads",
+      "text": "This numerical array is what the AI model actually reads and processes.",
+      "startSec": 50.342,
+      "endSec": 54.41,
+      "startFrame": 1510,
+      "endFrame": 1632
+    },
+    "s6_predict": {
+      "id": "s6_predict",
+      "text": "Why does this matter? AI models predict the next token, not the next word.",
+      "startSec": 54.707,
+      "endSec": 58.766,
+      "startFrame": 1641,
+      "endFrame": 1763
+    },
+    "s6_cards": {
+      "id": "s6_cards",
+      "text": "It's also why context limits and API billing are calculated in tokens, not words!",
+      "startSec": 59.026,
+      "endSec": 64.515,
+      "startFrame": 1771,
+      "endFrame": 1935
+    },
+    "s7_outro": {
+      "id": "s7_outro",
+      "text": "Now challenge: Do you know how a tokenizer handles emojis? Drop your answer in the comments, and follow ML Explainer for more!",
+      "startSec": 64.998,
+      "endSec": 72.967,
+      "startFrame": 1950,
+      "endFrame": 2189
+    }
+  },
+  "cueOrder": [
+    "s1_google",
+    "s1_question",
+    "s1_simple",
+    "s2_send",
+    "s2_numbers",
+    "s2_pieces",
+    "s3_def",
+    "s3_tokens",
+    "s4_myth",
+    "s4_example",
+    "s4_common",
+    "s4_split",
+    "s4_punct",
+    "s5_ids",
+    "s5_reads",
+    "s6_predict",
+    "s6_cards",
+    "s7_outro"
+  ],
+  "words": [
+    {
+      "word": "Google",
+      "startSec": 0,
+      "endSec": 0.298,
+      "startFrame": 0,
+      "endFrame": 9
+    },
+    {
+      "word": "has",
+      "startSec": 0.316,
+      "endSec": 0.455,
+      "startFrame": 9,
+      "endFrame": 14
+    },
+    {
+      "word": "asked",
+      "startSec": 0.52,
+      "endSec": 0.864,
+      "startFrame": 16,
+      "endFrame": 26
+    },
+    {
+      "word": "this",
+      "startSec": 0.91,
+      "endSec": 1.068,
+      "startFrame": 27,
+      "endFrame": 32
+    },
+    {
+      "word": "question",
+      "startSec": 1.114,
+      "endSec": 1.477,
+      "startFrame": 33,
+      "endFrame": 44
+    },
+    {
+      "word": "for",
+      "startSec": 1.533,
+      "endSec": 1.654,
+      "startFrame": 46,
+      "endFrame": 50
+    },
+    {
+      "word": "a",
+      "startSec": 1.69,
+      "endSec": 1.709,
+      "startFrame": 51,
+      "endFrame": 52
+    },
+    {
+      "word": "50",
+      "startSec": 1.783,
+      "endSec": 2.025,
+      "startFrame": 53,
+      "endFrame": 61
+    },
+    {
+      "word": "Lakh",
+      "startSec": 2.099,
+      "endSec": 2.313,
+      "startFrame": 63,
+      "endFrame": 69
+    },
+    {
+      "word": "package",
+      "startSec": 2.359,
+      "endSec": 2.73,
+      "startFrame": 71,
+      "endFrame": 82
+    },
+    {
+      "word": "job:",
+      "startSec": 2.777,
+      "endSec": 3.316,
+      "startFrame": 83,
+      "endFrame": 99
+    },
+    {
+      "word": "\"What",
+      "startSec": 3.798,
+      "endSec": 4.003,
+      "startFrame": 114,
+      "endFrame": 120
+    },
+    {
+      "word": "is",
+      "startSec": 4.04,
+      "endSec": 4.106,
+      "startFrame": 121,
+      "endFrame": 123
+    },
+    {
+      "word": "Tokenization,",
+      "startSec": 4.152,
+      "endSec": 4.988,
+      "startFrame": 125,
+      "endFrame": 150
+    },
+    {
+      "word": "and",
+      "startSec": 5.043,
+      "endSec": 5.21,
+      "startFrame": 151,
+      "endFrame": 156
+    },
+    {
+      "word": "how",
+      "startSec": 5.266,
+      "endSec": 5.387,
+      "startFrame": 158,
+      "endFrame": 162
+    },
+    {
+      "word": "does",
+      "startSec": 5.434,
+      "endSec": 5.554,
+      "startFrame": 163,
+      "endFrame": 167
+    },
+    {
+      "word": "AI",
+      "startSec": 5.601,
+      "endSec": 5.954,
+      "startFrame": 168,
+      "endFrame": 179
+    },
+    {
+      "word": "actually",
+      "startSec": 6.018,
+      "endSec": 6.39,
+      "startFrame": 181,
+      "endFrame": 192
+    },
+    {
+      "word": "read",
+      "startSec": 6.465,
+      "endSec": 6.743,
+      "startFrame": 194,
+      "endFrame": 202
+    },
+    {
+      "word": "your",
+      "startSec": 6.79,
+      "endSec": 6.901,
+      "startFrame": 204,
+      "endFrame": 207
+    },
+    {
+      "word": "text?\"",
+      "startSec": 6.947,
+      "endSec": 7.495,
+      "startFrame": 208,
+      "endFrame": 225
+    },
+    {
+      "word": "Let's",
+      "startSec": 8.146,
+      "endSec": 8.331,
+      "startFrame": 244,
+      "endFrame": 250
+    },
+    {
+      "word": "understand",
+      "startSec": 8.369,
+      "endSec": 8.768,
+      "startFrame": 251,
+      "endFrame": 263
+    },
+    {
+      "word": "it",
+      "startSec": 8.814,
+      "endSec": 8.879,
+      "startFrame": 264,
+      "endFrame": 266
+    },
+    {
+      "word": "in",
+      "startSec": 8.917,
+      "endSec": 8.972,
+      "startFrame": 268,
+      "endFrame": 269
+    },
+    {
+      "word": "the",
+      "startSec": 9.01,
+      "endSec": 9.065,
+      "startFrame": 270,
+      "endFrame": 272
+    },
+    {
+      "word": "simplest",
+      "startSec": 9.102,
+      "endSec": 9.399,
+      "startFrame": 273,
+      "endFrame": 282
+    },
+    {
+      "word": "way",
+      "startSec": 9.446,
+      "endSec": 9.548,
+      "startFrame": 283,
+      "endFrame": 286
+    },
+    {
+      "word": "possible.",
+      "startSec": 9.594,
+      "endSec": 10.106,
+      "startFrame": 288,
+      "endFrame": 303
+    },
+    {
+      "word": "When",
+      "startSec": 10.273,
+      "endSec": 10.421,
+      "startFrame": 308,
+      "endFrame": 313
+    },
+    {
+      "word": "you",
+      "startSec": 10.449,
+      "endSec": 10.514,
+      "startFrame": 313,
+      "endFrame": 315
+    },
+    {
+      "word": "message",
+      "startSec": 10.588,
+      "endSec": 10.876,
+      "startFrame": 318,
+      "endFrame": 326
+    },
+    {
+      "word": "ChatGPT,",
+      "startSec": 10.922,
+      "endSec": 11.944,
+      "startFrame": 328,
+      "endFrame": 358
+    },
+    {
+      "word": "AI",
+      "startSec": 12.084,
+      "endSec": 12.399,
+      "startFrame": 363,
+      "endFrame": 372
+    },
+    {
+      "word": "cannot",
+      "startSec": 12.455,
+      "endSec": 12.725,
+      "startFrame": 374,
+      "endFrame": 382
+    },
+    {
+      "word": "read",
+      "startSec": 12.79,
+      "endSec": 13.022,
+      "startFrame": 384,
+      "endFrame": 391
+    },
+    {
+      "word": "raw",
+      "startSec": 13.096,
+      "endSec": 13.291,
+      "startFrame": 393,
+      "endFrame": 399
+    },
+    {
+      "word": "words.",
+      "startSec": 13.347,
+      "endSec": 13.932,
+      "startFrame": 400,
+      "endFrame": 418
+    },
+    {
+      "word": "Computers",
+      "startSec": 14.238,
+      "endSec": 14.722,
+      "startFrame": 427,
+      "endFrame": 442
+    },
+    {
+      "word": "only",
+      "startSec": 14.786,
+      "endSec": 15.111,
+      "startFrame": 444,
+      "endFrame": 453
+    },
+    {
+      "word": "understand",
+      "startSec": 15.186,
+      "endSec": 15.799,
+      "startFrame": 456,
+      "endFrame": 474
+    },
+    {
+      "word": "numbers.",
+      "startSec": 15.994,
+      "endSec": 16.644,
+      "startFrame": 480,
+      "endFrame": 499
+    },
+    {
+      "word": "That's",
+      "startSec": 16.904,
+      "endSec": 17.081,
+      "startFrame": 507,
+      "endFrame": 512
+    },
+    {
+      "word": "why",
+      "startSec": 17.109,
+      "endSec": 17.22,
+      "startFrame": 513,
+      "endFrame": 517
+    },
+    {
+      "word": "text",
+      "startSec": 17.285,
+      "endSec": 17.517,
+      "startFrame": 519,
+      "endFrame": 526
+    },
+    {
+      "word": "must",
+      "startSec": 17.564,
+      "endSec": 17.712,
+      "startFrame": 527,
+      "endFrame": 531
+    },
+    {
+      "word": "first",
+      "startSec": 17.758,
+      "endSec": 17.945,
+      "startFrame": 533,
+      "endFrame": 538
+    },
+    {
+      "word": "be",
+      "startSec": 17.991,
+      "endSec": 18.056,
+      "startFrame": 540,
+      "endFrame": 542
+    },
+    {
+      "word": "broken",
+      "startSec": 18.093,
+      "endSec": 18.344,
+      "startFrame": 543,
+      "endFrame": 550
+    },
+    {
+      "word": "down",
+      "startSec": 18.381,
+      "endSec": 18.576,
+      "startFrame": 551,
+      "endFrame": 557
+    },
+    {
+      "word": "into",
+      "startSec": 18.622,
+      "endSec": 18.753,
+      "startFrame": 559,
+      "endFrame": 563
+    },
+    {
+      "word": "smaller",
+      "startSec": 18.799,
+      "endSec": 19.087,
+      "startFrame": 564,
+      "endFrame": 573
+    },
+    {
+      "word": "pieces",
+      "startSec": 19.134,
+      "endSec": 19.43,
+      "startFrame": 574,
+      "endFrame": 583
+    },
+    {
+      "word": "before",
+      "startSec": 19.477,
+      "endSec": 19.718,
+      "startFrame": 584,
+      "endFrame": 592
+    },
+    {
+      "word": "an",
+      "startSec": 19.755,
+      "endSec": 19.811,
+      "startFrame": 593,
+      "endFrame": 594
+    },
+    {
+      "word": "LLM",
+      "startSec": 19.867,
+      "endSec": 20.257,
+      "startFrame": 596,
+      "endFrame": 608
+    },
+    {
+      "word": "can",
+      "startSec": 20.303,
+      "endSec": 20.397,
+      "startFrame": 609,
+      "endFrame": 612
+    },
+    {
+      "word": "process",
+      "startSec": 20.452,
+      "endSec": 20.814,
+      "startFrame": 614,
+      "endFrame": 624
+    },
+    {
+      "word": "it.",
+      "startSec": 20.851,
+      "endSec": 21.038,
+      "startFrame": 626,
+      "endFrame": 631
+    },
+    {
+      "word": "Breaking",
+      "startSec": 21.344,
+      "endSec": 21.641,
+      "startFrame": 640,
+      "endFrame": 649
+    },
+    {
+      "word": "text",
+      "startSec": 21.697,
+      "endSec": 21.938,
+      "startFrame": 651,
+      "endFrame": 658
+    },
+    {
+      "word": "into",
+      "startSec": 21.985,
+      "endSec": 22.134,
+      "startFrame": 660,
+      "endFrame": 664
+    },
+    {
+      "word": "smaller",
+      "startSec": 22.198,
+      "endSec": 22.533,
+      "startFrame": 666,
+      "endFrame": 676
+    },
+    {
+      "word": "chunks",
+      "startSec": 22.588,
+      "endSec": 22.876,
+      "startFrame": 678,
+      "endFrame": 686
+    },
+    {
+      "word": "is",
+      "startSec": 22.914,
+      "endSec": 22.978,
+      "startFrame": 687,
+      "endFrame": 689
+    },
+    {
+      "word": "called",
+      "startSec": 23.025,
+      "endSec": 23.322,
+      "startFrame": 691,
+      "endFrame": 700
+    },
+    {
+      "word": "tokenization,",
+      "startSec": 23.462,
+      "endSec": 24.418,
+      "startFrame": 704,
+      "endFrame": 733
+    },
+    {
+      "word": "and",
+      "startSec": 24.539,
+      "endSec": 24.669,
+      "startFrame": 736,
+      "endFrame": 740
+    },
+    {
+      "word": "those",
+      "startSec": 24.715,
+      "endSec": 24.966,
+      "startFrame": 741,
+      "endFrame": 749
+    },
+    {
+      "word": "chunks",
+      "startSec": 25.003,
+      "endSec": 25.273,
+      "startFrame": 750,
+      "endFrame": 758
+    },
+    {
+      "word": "are",
+      "startSec": 25.301,
+      "endSec": 25.384,
+      "startFrame": 759,
+      "endFrame": 762
+    },
+    {
+      "word": "called",
+      "startSec": 25.422,
+      "endSec": 25.765,
+      "startFrame": 763,
+      "endFrame": 773
+    },
+    {
+      "word": "tokens!",
+      "startSec": 26.025,
+      "endSec": 26.796,
+      "startFrame": 781,
+      "endFrame": 804
+    },
+    {
+      "word": "Does",
+      "startSec": 27.056,
+      "endSec": 27.232,
+      "startFrame": 812,
+      "endFrame": 817
+    },
+    {
+      "word": "1",
+      "startSec": 27.279,
+      "endSec": 27.446,
+      "startFrame": 818,
+      "endFrame": 823
+    },
+    {
+      "word": "word",
+      "startSec": 27.511,
+      "endSec": 27.799,
+      "startFrame": 825,
+      "endFrame": 834
+    },
+    {
+      "word": "always",
+      "startSec": 27.846,
+      "endSec": 28.282,
+      "startFrame": 835,
+      "endFrame": 848
+    },
+    {
+      "word": "equal",
+      "startSec": 28.338,
+      "endSec": 28.57,
+      "startFrame": 850,
+      "endFrame": 857
+    },
+    {
+      "word": "1",
+      "startSec": 28.635,
+      "endSec": 28.774,
+      "startFrame": 859,
+      "endFrame": 863
+    },
+    {
+      "word": "token?",
+      "startSec": 28.867,
+      "endSec": 29.369,
+      "startFrame": 866,
+      "endFrame": 881
+    },
+    {
+      "word": "No!",
+      "startSec": 29.675,
+      "endSec": 30.251,
+      "startFrame": 890,
+      "endFrame": 908
+    },
+    {
+      "word": "Look",
+      "startSec": 30.344,
+      "endSec": 30.483,
+      "startFrame": 910,
+      "endFrame": 914
+    },
+    {
+      "word": "at",
+      "startSec": 30.511,
+      "endSec": 30.558,
+      "startFrame": 915,
+      "endFrame": 917
+    },
+    {
+      "word": "\"Tokenization",
+      "startSec": 30.577,
+      "endSec": 31.218,
+      "startFrame": 917,
+      "endFrame": 937
+    },
+    {
+      "word": "is",
+      "startSec": 31.264,
+      "endSec": 31.319,
+      "startFrame": 938,
+      "endFrame": 940
+    },
+    {
+      "word": "easy.\"",
+      "startSec": 31.394,
+      "endSec": 31.905,
+      "startFrame": 942,
+      "endFrame": 957
+    },
+    {
+      "word": "Common",
+      "startSec": 32.118,
+      "endSec": 32.387,
+      "startFrame": 964,
+      "endFrame": 972
+    },
+    {
+      "word": "words",
+      "startSec": 32.434,
+      "endSec": 32.768,
+      "startFrame": 973,
+      "endFrame": 983
+    },
+    {
+      "word": "like",
+      "startSec": 32.815,
+      "endSec": 32.991,
+      "startFrame": 984,
+      "endFrame": 990
+    },
+    {
+      "word": "\"is\"",
+      "startSec": 33.019,
+      "endSec": 33.326,
+      "startFrame": 991,
+      "endFrame": 1000
+    },
+    {
+      "word": "and",
+      "startSec": 33.344,
+      "endSec": 33.502,
+      "startFrame": 1000,
+      "endFrame": 1005
+    },
+    {
+      "word": "\"easy\"",
+      "startSec": 33.558,
+      "endSec": 34.106,
+      "startFrame": 1007,
+      "endFrame": 1023
+    },
+    {
+      "word": "become",
+      "startSec": 34.162,
+      "endSec": 34.506,
+      "startFrame": 1025,
+      "endFrame": 1035
+    },
+    {
+      "word": "single",
+      "startSec": 34.552,
+      "endSec": 34.83,
+      "startFrame": 1037,
+      "endFrame": 1045
+    },
+    {
+      "word": "tokens.",
+      "startSec": 34.849,
+      "endSec": 35.546,
+      "startFrame": 1045,
+      "endFrame": 1066
+    },
+    {
+      "word": "But",
+      "startSec": 35.657,
+      "endSec": 35.778,
+      "startFrame": 1070,
+      "endFrame": 1073
+    },
+    {
+      "word": "long",
+      "startSec": 35.824,
+      "endSec": 36.01,
+      "startFrame": 1075,
+      "endFrame": 1080
+    },
+    {
+      "word": "words",
+      "startSec": 36.066,
+      "endSec": 36.335,
+      "startFrame": 1082,
+      "endFrame": 1090
+    },
+    {
+      "word": "like",
+      "startSec": 36.372,
+      "endSec": 36.521,
+      "startFrame": 1091,
+      "endFrame": 1096
+    },
+    {
+      "word": "\"Tokenization\"",
+      "startSec": 36.539,
+      "endSec": 37.301,
+      "startFrame": 1096,
+      "endFrame": 1119
+    },
+    {
+      "word": "are",
+      "startSec": 37.319,
+      "endSec": 37.468,
+      "startFrame": 1120,
+      "endFrame": 1124
+    },
+    {
+      "word": "split",
+      "startSec": 37.486,
+      "endSec": 37.719,
+      "startFrame": 1125,
+      "endFrame": 1132
+    },
+    {
+      "word": "into",
+      "startSec": 37.756,
+      "endSec": 37.96,
+      "startFrame": 1133,
+      "endFrame": 1139
+    },
+    {
+      "word": "\"Token\"",
+      "startSec": 38.118,
+      "endSec": 38.713,
+      "startFrame": 1144,
+      "endFrame": 1161
+    },
+    {
+      "word": "and",
+      "startSec": 38.731,
+      "endSec": 38.908,
+      "startFrame": 1162,
+      "endFrame": 1167
+    },
+    {
+      "word": "\"ization\",",
+      "startSec": 38.954,
+      "endSec": 39.744,
+      "startFrame": 1169,
+      "endFrame": 1192
+    },
+    {
+      "word": "and",
+      "startSec": 39.855,
+      "endSec": 39.976,
+      "startFrame": 1196,
+      "endFrame": 1199
+    },
+    {
+      "word": "punctuation",
+      "startSec": 40.022,
+      "endSec": 40.524,
+      "startFrame": 1201,
+      "endFrame": 1216
+    },
+    {
+      "word": "like",
+      "startSec": 40.57,
+      "endSec": 40.71,
+      "startFrame": 1217,
+      "endFrame": 1221
+    },
+    {
+      "word": "full",
+      "startSec": 40.738,
+      "endSec": 40.905,
+      "startFrame": 1222,
+      "endFrame": 1227
+    },
+    {
+      "word": "stops",
+      "startSec": 40.942,
+      "endSec": 41.23,
+      "startFrame": 1228,
+      "endFrame": 1237
+    },
+    {
+      "word": "count",
+      "startSec": 41.276,
+      "endSec": 41.453,
+      "startFrame": 1238,
+      "endFrame": 1244
+    },
+    {
+      "word": "as",
+      "startSec": 41.49,
+      "endSec": 41.555,
+      "startFrame": 1245,
+      "endFrame": 1247
+    },
+    {
+      "word": "tokens",
+      "startSec": 41.602,
+      "endSec": 41.918,
+      "startFrame": 1248,
+      "endFrame": 1258
+    },
+    {
+      "word": "too!",
+      "startSec": 41.964,
+      "endSec": 42.391,
+      "startFrame": 1259,
+      "endFrame": 1272
+    },
+    {
+      "word": "That's",
+      "startSec": 42.726,
+      "endSec": 42.958,
+      "startFrame": 1282,
+      "endFrame": 1289
+    },
+    {
+      "word": "3",
+      "startSec": 43.032,
+      "endSec": 43.19,
+      "startFrame": 1291,
+      "endFrame": 1296
+    },
+    {
+      "word": "words",
+      "startSec": 43.246,
+      "endSec": 43.635,
+      "startFrame": 1297,
+      "endFrame": 1309
+    },
+    {
+      "word": "turning",
+      "startSec": 43.691,
+      "endSec": 43.933,
+      "startFrame": 1311,
+      "endFrame": 1318
+    },
+    {
+      "word": "into",
+      "startSec": 43.979,
+      "endSec": 44.128,
+      "startFrame": 1319,
+      "endFrame": 1324
+    },
+    {
+      "word": "5",
+      "startSec": 44.211,
+      "endSec": 44.462,
+      "startFrame": 1326,
+      "endFrame": 1334
+    },
+    {
+      "word": "tokens.",
+      "startSec": 44.527,
+      "endSec": 45.122,
+      "startFrame": 1336,
+      "endFrame": 1354
+    },
+    {
+      "word": "Next,",
+      "startSec": 45.419,
+      "endSec": 45.883,
+      "startFrame": 1363,
+      "endFrame": 1376
+    },
+    {
+      "word": "every",
+      "startSec": 46.014,
+      "endSec": 46.246,
+      "startFrame": 1380,
+      "endFrame": 1387
+    },
+    {
+      "word": "single",
+      "startSec": 46.292,
+      "endSec": 46.534,
+      "startFrame": 1389,
+      "endFrame": 1396
+    },
+    {
+      "word": "token",
+      "startSec": 46.562,
+      "endSec": 46.812,
+      "startFrame": 1397,
+      "endFrame": 1404
+    },
+    {
+      "word": "is",
+      "startSec": 46.849,
+      "endSec": 46.914,
+      "startFrame": 1405,
+      "endFrame": 1407
+    },
+    {
+      "word": "mapped",
+      "startSec": 46.97,
+      "endSec": 47.183,
+      "startFrame": 1409,
+      "endFrame": 1415
+    },
+    {
+      "word": "to",
+      "startSec": 47.239,
+      "endSec": 47.35,
+      "startFrame": 1417,
+      "endFrame": 1421
+    },
+    {
+      "word": "a",
+      "startSec": 47.444,
+      "endSec": 47.453,
+      "startFrame": 1423,
+      "endFrame": 1424
+    },
+    {
+      "word": "unique",
+      "startSec": 47.546,
+      "endSec": 47.834,
+      "startFrame": 1426,
+      "endFrame": 1435
+    },
+    {
+      "word": "number,",
+      "startSec": 47.88,
+      "endSec": 48.317,
+      "startFrame": 1436,
+      "endFrame": 1450
+    },
+    {
+      "word": "or",
+      "startSec": 48.446,
+      "endSec": 48.67,
+      "startFrame": 1453,
+      "endFrame": 1460
+    },
+    {
+      "word": "Token",
+      "startSec": 48.93,
+      "endSec": 49.282,
+      "startFrame": 1468,
+      "endFrame": 1478
+    },
+    {
+      "word": "ID.",
+      "startSec": 49.375,
+      "endSec": 50.044,
+      "startFrame": 1481,
+      "endFrame": 1501
+    },
+    {
+      "word": "This",
+      "startSec": 50.342,
+      "endSec": 50.499,
+      "startFrame": 1510,
+      "endFrame": 1515
+    },
+    {
+      "word": "numerical",
+      "startSec": 50.555,
+      "endSec": 50.982,
+      "startFrame": 1517,
+      "endFrame": 1529
+    },
+    {
+      "word": "array",
+      "startSec": 51.029,
+      "endSec": 51.345,
+      "startFrame": 1531,
+      "endFrame": 1540
+    },
+    {
+      "word": "is",
+      "startSec": 51.484,
+      "endSec": 51.605,
+      "startFrame": 1545,
+      "endFrame": 1548
+    },
+    {
+      "word": "what",
+      "startSec": 51.633,
+      "endSec": 51.762,
+      "startFrame": 1549,
+      "endFrame": 1553
+    },
+    {
+      "word": "the",
+      "startSec": 51.8,
+      "endSec": 51.874,
+      "startFrame": 1554,
+      "endFrame": 1556
+    },
+    {
+      "word": "AI",
+      "startSec": 51.93,
+      "endSec": 52.274,
+      "startFrame": 1558,
+      "endFrame": 1568
+    },
+    {
+      "word": "model",
+      "startSec": 52.329,
+      "endSec": 52.58,
+      "startFrame": 1570,
+      "endFrame": 1577
+    },
+    {
+      "word": "actually",
+      "startSec": 52.645,
+      "endSec": 53.035,
+      "startFrame": 1579,
+      "endFrame": 1591
+    },
+    {
+      "word": "reads",
+      "startSec": 53.1,
+      "endSec": 53.425,
+      "startFrame": 1593,
+      "endFrame": 1603
+    },
+    {
+      "word": "and",
+      "startSec": 53.462,
+      "endSec": 53.62,
+      "startFrame": 1604,
+      "endFrame": 1609
+    },
+    {
+      "word": "processes.",
+      "startSec": 53.713,
+      "endSec": 54.41,
+      "startFrame": 1611,
+      "endFrame": 1632
+    },
+    {
+      "word": "Why",
+      "startSec": 54.707,
+      "endSec": 54.874,
+      "startFrame": 1641,
+      "endFrame": 1646
+    },
+    {
+      "word": "does",
+      "startSec": 54.911,
+      "endSec": 55.004,
+      "startFrame": 1647,
+      "endFrame": 1650
+    },
+    {
+      "word": "this",
+      "startSec": 55.032,
+      "endSec": 55.143,
+      "startFrame": 1651,
+      "endFrame": 1654
+    },
+    {
+      "word": "matter?",
+      "startSec": 55.208,
+      "endSec": 55.598,
+      "startFrame": 1656,
+      "endFrame": 1668
+    },
+    {
+      "word": "AI",
+      "startSec": 55.896,
+      "endSec": 56.202,
+      "startFrame": 1677,
+      "endFrame": 1686
+    },
+    {
+      "word": "models",
+      "startSec": 56.258,
+      "endSec": 56.565,
+      "startFrame": 1688,
+      "endFrame": 1697
+    },
+    {
+      "word": "predict",
+      "startSec": 56.621,
+      "endSec": 56.862,
+      "startFrame": 1699,
+      "endFrame": 1706
+    },
+    {
+      "word": "the",
+      "startSec": 56.881,
+      "endSec": 56.936,
+      "startFrame": 1706,
+      "endFrame": 1708
+    },
+    {
+      "word": "next",
+      "startSec": 56.992,
+      "endSec": 57.178,
+      "startFrame": 1710,
+      "endFrame": 1715
+    },
+    {
+      "word": "token,",
+      "startSec": 57.215,
+      "endSec": 57.605,
+      "startFrame": 1716,
+      "endFrame": 1728
+    },
+    {
+      "word": "not",
+      "startSec": 57.735,
+      "endSec": 57.874,
+      "startFrame": 1732,
+      "endFrame": 1736
+    },
+    {
+      "word": "the",
+      "startSec": 57.902,
+      "endSec": 57.958,
+      "startFrame": 1737,
+      "endFrame": 1739
+    },
+    {
+      "word": "next",
+      "startSec": 58.005,
+      "endSec": 58.218,
+      "startFrame": 1740,
+      "endFrame": 1747
+    },
+    {
+      "word": "word.",
+      "startSec": 58.274,
+      "endSec": 58.766,
+      "startFrame": 1748,
+      "endFrame": 1763
+    },
+    {
+      "word": "It's",
+      "startSec": 59.026,
+      "endSec": 59.184,
+      "startFrame": 1771,
+      "endFrame": 1776
+    },
+    {
+      "word": "also",
+      "startSec": 59.221,
+      "endSec": 59.472,
+      "startFrame": 1777,
+      "endFrame": 1784
+    },
+    {
+      "word": "why",
+      "startSec": 59.528,
+      "endSec": 59.704,
+      "startFrame": 1786,
+      "endFrame": 1791
+    },
+    {
+      "word": "context",
+      "startSec": 59.797,
+      "endSec": 60.317,
+      "startFrame": 1794,
+      "endFrame": 1810
+    },
+    {
+      "word": "limits",
+      "startSec": 60.391,
+      "endSec": 60.698,
+      "startFrame": 1812,
+      "endFrame": 1821
+    },
+    {
+      "word": "and",
+      "startSec": 60.735,
+      "endSec": 60.846,
+      "startFrame": 1822,
+      "endFrame": 1825
+    },
+    {
+      "word": "API",
+      "startSec": 60.921,
+      "endSec": 61.366,
+      "startFrame": 1828,
+      "endFrame": 1841
+    },
+    {
+      "word": "billing",
+      "startSec": 61.469,
+      "endSec": 61.775,
+      "startFrame": 1844,
+      "endFrame": 1853
+    },
+    {
+      "word": "are",
+      "startSec": 61.914,
+      "endSec": 62.073,
+      "startFrame": 1857,
+      "endFrame": 1862
+    },
+    {
+      "word": "calculated",
+      "startSec": 62.101,
+      "endSec": 62.611,
+      "startFrame": 1863,
+      "endFrame": 1878
+    },
+    {
+      "word": "in",
+      "startSec": 62.649,
+      "endSec": 62.704,
+      "startFrame": 1879,
+      "endFrame": 1881
+    },
+    {
+      "word": "tokens,",
+      "startSec": 62.769,
+      "endSec": 63.345,
+      "startFrame": 1883,
+      "endFrame": 1900
+    },
+    {
+      "word": "not",
+      "startSec": 63.605,
+      "endSec": 63.754,
+      "startFrame": 1908,
+      "endFrame": 1913
+    },
+    {
+      "word": "words!",
+      "startSec": 63.8,
+      "endSec": 64.515,
+      "startFrame": 1914,
+      "endFrame": 1935
+    },
+    {
+      "word": "Now",
+      "startSec": 64.998,
+      "endSec": 65.156,
+      "startFrame": 1950,
+      "endFrame": 1955
+    },
+    {
+      "word": "challenge:",
+      "startSec": 65.221,
+      "endSec": 65.871,
+      "startFrame": 1957,
+      "endFrame": 1976
+    },
+    {
+      "word": "Do",
+      "startSec": 66.224,
+      "endSec": 66.326,
+      "startFrame": 1987,
+      "endFrame": 1990
+    },
+    {
+      "word": "you",
+      "startSec": 66.391,
+      "endSec": 66.466,
+      "startFrame": 1992,
+      "endFrame": 1994
+    },
+    {
+      "word": "know",
+      "startSec": 66.512,
+      "endSec": 66.651,
+      "startFrame": 1995,
+      "endFrame": 2000
+    },
+    {
+      "word": "how",
+      "startSec": 66.707,
+      "endSec": 66.81,
+      "startFrame": 2001,
+      "endFrame": 2004
+    },
+    {
+      "word": "a",
+      "startSec": 66.865,
+      "endSec": 66.884,
+      "startFrame": 2006,
+      "endFrame": 2007
+    },
+    {
+      "word": "tokenizer",
+      "startSec": 66.939,
+      "endSec": 67.469,
+      "startFrame": 2008,
+      "endFrame": 2024
+    },
+    {
+      "word": "handles",
+      "startSec": 67.525,
+      "endSec": 67.896,
+      "startFrame": 2026,
+      "endFrame": 2037
+    },
+    {
+      "word": "emojis?",
+      "startSec": 67.97,
+      "endSec": 68.686,
+      "startFrame": 2039,
+      "endFrame": 2061
+    },
+    {
+      "word": "Drop",
+      "startSec": 68.853,
+      "endSec": 69.085,
+      "startFrame": 2066,
+      "endFrame": 2073
+    },
+    {
+      "word": "your",
+      "startSec": 69.141,
+      "endSec": 69.252,
+      "startFrame": 2074,
+      "endFrame": 2078
+    },
+    {
+      "word": "answer",
+      "startSec": 69.308,
+      "endSec": 69.596,
+      "startFrame": 2079,
+      "endFrame": 2088
+    },
+    {
+      "word": "in",
+      "startSec": 69.651,
+      "endSec": 69.707,
+      "startFrame": 2090,
+      "endFrame": 2091
+    },
+    {
+      "word": "the",
+      "startSec": 69.745,
+      "endSec": 69.8,
+      "startFrame": 2092,
+      "endFrame": 2094
+    },
+    {
+      "word": "comments,",
+      "startSec": 69.856,
+      "endSec": 70.422,
+      "startFrame": 2096,
+      "endFrame": 2113
+    },
+    {
+      "word": "and",
+      "startSec": 70.515,
+      "endSec": 70.654,
+      "startFrame": 2115,
+      "endFrame": 2120
+    },
+    {
+      "word": "follow",
+      "startSec": 70.72,
+      "endSec": 71.026,
+      "startFrame": 2122,
+      "endFrame": 2131
+    },
+    {
+      "word": "ML",
+      "startSec": 71.101,
+      "endSec": 71.435,
+      "startFrame": 2133,
+      "endFrame": 2143
+    },
+    {
+      "word": "Explainer",
+      "startSec": 71.49,
+      "endSec": 71.974,
+      "startFrame": 2145,
+      "endFrame": 2159
+    },
+    {
+      "word": "for",
+      "startSec": 72.03,
+      "endSec": 72.122,
+      "startFrame": 2161,
+      "endFrame": 2164
+    },
+    {
+      "word": "more!",
+      "startSec": 72.178,
+      "endSec": 72.967,
+      "startFrame": 2165,
+      "endFrame": 2189
+    }
+  ]
+}

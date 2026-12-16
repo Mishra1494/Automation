@@ -1,0 +1,1655 @@
+{
+  "id": "ep08-overfitting-ml",
+  "fps": 30,
+  "durationSeconds": 77.838,
+  "durationInFrames": 2336,
+  "audioFile": "audio/ep08-overfitting-ml.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_multilingual_v2+reels-1.25x-loudnorm",
+  "generatedAt": "2026-12-16T18:28:58.304Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s1_ask": {
+      "id": "s1_ask",
+      "text": "An interviewer asked: Your machine learning model has 99% training accuracy, but only 65% test accuracy. What's the problem?",
+      "startSec": 0,
+      "endSec": 8.619,
+      "startFrame": 0,
+      "endFrame": 259
+    },
+    "s1_cand": {
+      "id": "s1_cand",
+      "text": "The candidate replied: Sir, the model is almost perfect on the training data!",
+      "startSec": 8.842,
+      "endSec": 12.65,
+      "startFrame": 265,
+      "endFrame": 380
+    },
+    "s1_gap": {
+      "id": "s1_gap",
+      "text": "The interviewer said: Exactly—and that IS the problem.",
+      "startSec": 12.873,
+      "endSec": 16.226,
+      "startFrame": 386,
+      "endFrame": 487
+    },
+    "s1_overfit": {
+      "id": "s1_overfit",
+      "text": "This is called Overfitting.",
+      "startSec": 16.346,
+      "endSec": 17.916,
+      "startFrame": 490,
+      "endFrame": 537
+    },
+    "s2_under_a": {
+      "id": "s2_under_a",
+      "text": "Imagine you have a set of data points and you're trying to fit a prediction line through them.",
+      "startSec": 18.27,
+      "endSec": 22.078,
+      "startFrame": 548,
+      "endFrame": 662
+    },
+    "s2_under_b": {
+      "id": "s2_under_b",
+      "text": "If the model is too simple, it fails to capture even the important pattern in the data. This is called Underfitting.",
+      "startSec": 22.245,
+      "endSec": 28.682,
+      "startFrame": 667,
+      "endFrame": 860
+    },
+    "s3_over": {
+      "id": "s3_over",
+      "text": "Now, if the model becomes so complex that it zig-zags around every single training point, it starts learning the noise too. That is Overfitting.",
+      "startSec": 29.034,
+      "endSec": 36.594,
+      "startFrame": 871,
+      "endFrame": 1098
+    },
+    "s4_bal": {
+      "id": "s4_bal",
+      "text": "But a balanced model learns the overall pattern of the data without chasing unnecessary noise—giving you much better predictions on unseen data.",
+      "startSec": 36.762,
+      "endSec": 44.861,
+      "startFrame": 1103,
+      "endFrame": 1346
+    },
+    "s5_under": {
+      "id": "s5_under",
+      "text": "In underfitting, both training and test performance are poor.",
+      "startSec": 45.121,
+      "endSec": 47.954,
+      "startFrame": 1354,
+      "endFrame": 1439
+    },
+    "s5_over": {
+      "id": "s5_over",
+      "text": "In overfitting, training performance is excellent, but test performance is significantly worse.",
+      "startSec": 48.149,
+      "endSec": 52.374,
+      "startFrame": 1444,
+      "endFrame": 1571
+    },
+    "s5_bal": {
+      "id": "s5_bal",
+      "text": "In a balanced model, both training and test performance are reasonably good.",
+      "startSec": 52.57,
+      "endSec": 56.099,
+      "startFrame": 1577,
+      "endFrame": 1683
+    },
+    "s5_goal": {
+      "id": "s5_goal",
+      "text": "So remember: the goal of machine learning is not to memorize the training data—it's to generalize to new data.",
+      "startSec": 56.238,
+      "endSec": 62.451,
+      "startFrame": 1687,
+      "endFrame": 1874
+    },
+    "s6_ask": {
+      "id": "s6_ask",
+      "text": "Now here's the interviewer's final question: If your model is overfitting, would you reduce model complexity, use regularization, or add more training data?",
+      "startSec": 63.009,
+      "endSec": 71.34,
+      "startFrame": 1890,
+      "endFrame": 2140
+    },
+    "s6_cta": {
+      "id": "s6_cta",
+      "text": "Comment below which one you'd try first—and why! Follow mlexplainer for more.",
+      "startSec": 71.693,
+      "endSec": 77.386,
+      "startFrame": 2151,
+      "endFrame": 2322
+    }
+  },
+  "cueOrder": [
+    "s1_ask",
+    "s1_cand",
+    "s1_gap",
+    "s1_overfit",
+    "s2_under_a",
+    "s2_under_b",
+    "s3_over",
+    "s4_bal",
+    "s5_under",
+    "s5_over",
+    "s5_bal",
+    "s5_goal",
+    "s6_ask",
+    "s6_cta"
+  ],
+  "words": [
+    {
+      "word": "An",
+      "startSec": 0,
+      "endSec": 0.111,
+      "startFrame": 0,
+      "endFrame": 3
+    },
+    {
+      "word": "interviewer",
+      "startSec": 0.177,
+      "endSec": 0.641,
+      "startFrame": 5,
+      "endFrame": 19
+    },
+    {
+      "word": "asked:",
+      "startSec": 0.706,
+      "endSec": 1.282,
+      "startFrame": 21,
+      "endFrame": 38
+    },
+    {
+      "word": "Your",
+      "startSec": 1.765,
+      "endSec": 1.922,
+      "startFrame": 53,
+      "endFrame": 58
+    },
+    {
+      "word": "machine",
+      "startSec": 1.96,
+      "endSec": 2.322,
+      "startFrame": 59,
+      "endFrame": 70
+    },
+    {
+      "word": "learning",
+      "startSec": 2.378,
+      "endSec": 2.638,
+      "startFrame": 71,
+      "endFrame": 79
+    },
+    {
+      "word": "model",
+      "startSec": 2.684,
+      "endSec": 2.935,
+      "startFrame": 81,
+      "endFrame": 88
+    },
+    {
+      "word": "has",
+      "startSec": 2.99,
+      "endSec": 3.139,
+      "startFrame": 90,
+      "endFrame": 94
+    },
+    {
+      "word": "99%",
+      "startSec": 3.232,
+      "endSec": 4.003,
+      "startFrame": 97,
+      "endFrame": 120
+    },
+    {
+      "word": "training",
+      "startSec": 4.068,
+      "endSec": 4.384,
+      "startFrame": 122,
+      "endFrame": 132
+    },
+    {
+      "word": "accuracy,",
+      "startSec": 4.44,
+      "endSec": 5.062,
+      "startFrame": 133,
+      "endFrame": 152
+    },
+    {
+      "word": "but",
+      "startSec": 5.202,
+      "endSec": 5.322,
+      "startFrame": 156,
+      "endFrame": 160
+    },
+    {
+      "word": "only",
+      "startSec": 5.359,
+      "endSec": 5.573,
+      "startFrame": 161,
+      "endFrame": 167
+    },
+    {
+      "word": "65%",
+      "startSec": 5.629,
+      "endSec": 6.455,
+      "startFrame": 169,
+      "endFrame": 194
+    },
+    {
+      "word": "test",
+      "startSec": 6.558,
+      "endSec": 6.799,
+      "startFrame": 197,
+      "endFrame": 204
+    },
+    {
+      "word": "accuracy.",
+      "startSec": 6.854,
+      "endSec": 7.505,
+      "startFrame": 206,
+      "endFrame": 225
+    },
+    {
+      "word": "What's",
+      "startSec": 7.728,
+      "endSec": 7.932,
+      "startFrame": 232,
+      "endFrame": 238
+    },
+    {
+      "word": "the",
+      "startSec": 7.969,
+      "endSec": 8.025,
+      "startFrame": 239,
+      "endFrame": 241
+    },
+    {
+      "word": "problem?",
+      "startSec": 8.071,
+      "endSec": 8.619,
+      "startFrame": 242,
+      "endFrame": 259
+    },
+    {
+      "word": "The",
+      "startSec": 8.842,
+      "endSec": 8.926,
+      "startFrame": 265,
+      "endFrame": 268
+    },
+    {
+      "word": "candidate",
+      "startSec": 8.963,
+      "endSec": 9.334,
+      "startFrame": 269,
+      "endFrame": 280
+    },
+    {
+      "word": "replied:",
+      "startSec": 9.362,
+      "endSec": 9.919,
+      "startFrame": 281,
+      "endFrame": 298
+    },
+    {
+      "word": "Sir,",
+      "startSec": 10.142,
+      "endSec": 10.486,
+      "startFrame": 304,
+      "endFrame": 315
+    },
+    {
+      "word": "the",
+      "startSec": 10.626,
+      "endSec": 10.7,
+      "startFrame": 319,
+      "endFrame": 321
+    },
+    {
+      "word": "model",
+      "startSec": 10.755,
+      "endSec": 10.969,
+      "startFrame": 323,
+      "endFrame": 329
+    },
+    {
+      "word": "is",
+      "startSec": 11.015,
+      "endSec": 11.071,
+      "startFrame": 330,
+      "endFrame": 332
+    },
+    {
+      "word": "almost",
+      "startSec": 11.118,
+      "endSec": 11.396,
+      "startFrame": 334,
+      "endFrame": 342
+    },
+    {
+      "word": "perfect",
+      "startSec": 11.442,
+      "endSec": 11.74,
+      "startFrame": 343,
+      "endFrame": 352
+    },
+    {
+      "word": "on",
+      "startSec": 11.777,
+      "endSec": 11.851,
+      "startFrame": 353,
+      "endFrame": 356
+    },
+    {
+      "word": "the",
+      "startSec": 11.879,
+      "endSec": 11.935,
+      "startFrame": 356,
+      "endFrame": 358
+    },
+    {
+      "word": "training",
+      "startSec": 11.963,
+      "endSec": 12.232,
+      "startFrame": 359,
+      "endFrame": 367
+    },
+    {
+      "word": "data!",
+      "startSec": 12.278,
+      "endSec": 12.65,
+      "startFrame": 368,
+      "endFrame": 380
+    },
+    {
+      "word": "The",
+      "startSec": 12.873,
+      "endSec": 12.975,
+      "startFrame": 386,
+      "endFrame": 389
+    },
+    {
+      "word": "interviewer",
+      "startSec": 13.031,
+      "endSec": 13.394,
+      "startFrame": 391,
+      "endFrame": 402
+    },
+    {
+      "word": "said:",
+      "startSec": 13.44,
+      "endSec": 13.755,
+      "startFrame": 403,
+      "endFrame": 413
+    },
+    {
+      "word": "Exactly—and",
+      "startSec": 13.95,
+      "endSec": 14.777,
+      "startFrame": 419,
+      "endFrame": 443
+    },
+    {
+      "word": "that",
+      "startSec": 14.833,
+      "endSec": 15,
+      "startFrame": 445,
+      "endFrame": 450
+    },
+    {
+      "word": "IS",
+      "startSec": 15.074,
+      "endSec": 15.437,
+      "startFrame": 452,
+      "endFrame": 463
+    },
+    {
+      "word": "the",
+      "startSec": 15.603,
+      "endSec": 15.697,
+      "startFrame": 468,
+      "endFrame": 471
+    },
+    {
+      "word": "problem.",
+      "startSec": 15.743,
+      "endSec": 16.226,
+      "startFrame": 472,
+      "endFrame": 487
+    },
+    {
+      "word": "This",
+      "startSec": 16.346,
+      "endSec": 16.486,
+      "startFrame": 490,
+      "endFrame": 495
+    },
+    {
+      "word": "is",
+      "startSec": 16.532,
+      "endSec": 16.579,
+      "startFrame": 496,
+      "endFrame": 497
+    },
+    {
+      "word": "called",
+      "startSec": 16.626,
+      "endSec": 16.932,
+      "startFrame": 499,
+      "endFrame": 508
+    },
+    {
+      "word": "Overfitting.",
+      "startSec": 17.154,
+      "endSec": 17.916,
+      "startFrame": 515,
+      "endFrame": 537
+    },
+    {
+      "word": "Imagine",
+      "startSec": 18.27,
+      "endSec": 18.622,
+      "startFrame": 548,
+      "endFrame": 559
+    },
+    {
+      "word": "you",
+      "startSec": 18.65,
+      "endSec": 18.706,
+      "startFrame": 560,
+      "endFrame": 561
+    },
+    {
+      "word": "have",
+      "startSec": 18.762,
+      "endSec": 18.873,
+      "startFrame": 563,
+      "endFrame": 566
+    },
+    {
+      "word": "a",
+      "startSec": 18.891,
+      "endSec": 18.91,
+      "startFrame": 567,
+      "endFrame": 568
+    },
+    {
+      "word": "set",
+      "startSec": 18.957,
+      "endSec": 19.105,
+      "startFrame": 569,
+      "endFrame": 573
+    },
+    {
+      "word": "of",
+      "startSec": 19.133,
+      "endSec": 19.17,
+      "startFrame": 574,
+      "endFrame": 575
+    },
+    {
+      "word": "data",
+      "startSec": 19.245,
+      "endSec": 19.486,
+      "startFrame": 577,
+      "endFrame": 585
+    },
+    {
+      "word": "points",
+      "startSec": 19.542,
+      "endSec": 19.83,
+      "startFrame": 586,
+      "endFrame": 595
+    },
+    {
+      "word": "and",
+      "startSec": 19.858,
+      "endSec": 19.922,
+      "startFrame": 596,
+      "endFrame": 598
+    },
+    {
+      "word": "you're",
+      "startSec": 19.96,
+      "endSec": 20.108,
+      "startFrame": 599,
+      "endFrame": 603
+    },
+    {
+      "word": "trying",
+      "startSec": 20.127,
+      "endSec": 20.359,
+      "startFrame": 604,
+      "endFrame": 611
+    },
+    {
+      "word": "to",
+      "startSec": 20.387,
+      "endSec": 20.424,
+      "startFrame": 612,
+      "endFrame": 613
+    },
+    {
+      "word": "fit",
+      "startSec": 20.48,
+      "endSec": 20.628,
+      "startFrame": 614,
+      "endFrame": 619
+    },
+    {
+      "word": "a",
+      "startSec": 20.656,
+      "endSec": 20.675,
+      "startFrame": 620,
+      "endFrame": 621
+    },
+    {
+      "word": "prediction",
+      "startSec": 20.722,
+      "endSec": 21.139,
+      "startFrame": 622,
+      "endFrame": 634
+    },
+    {
+      "word": "line",
+      "startSec": 21.204,
+      "endSec": 21.483,
+      "startFrame": 636,
+      "endFrame": 644
+    },
+    {
+      "word": "through",
+      "startSec": 21.52,
+      "endSec": 21.734,
+      "startFrame": 646,
+      "endFrame": 652
+    },
+    {
+      "word": "them.",
+      "startSec": 21.771,
+      "endSec": 22.078,
+      "startFrame": 653,
+      "endFrame": 662
+    },
+    {
+      "word": "If",
+      "startSec": 22.245,
+      "endSec": 22.356,
+      "startFrame": 667,
+      "endFrame": 671
+    },
+    {
+      "word": "the",
+      "startSec": 22.393,
+      "endSec": 22.449,
+      "startFrame": 672,
+      "endFrame": 673
+    },
+    {
+      "word": "model",
+      "startSec": 22.495,
+      "endSec": 22.737,
+      "startFrame": 675,
+      "endFrame": 682
+    },
+    {
+      "word": "is",
+      "startSec": 22.793,
+      "endSec": 22.858,
+      "startFrame": 684,
+      "endFrame": 686
+    },
+    {
+      "word": "too",
+      "startSec": 22.894,
+      "endSec": 23.025,
+      "startFrame": 687,
+      "endFrame": 691
+    },
+    {
+      "word": "simple,",
+      "startSec": 23.081,
+      "endSec": 23.48,
+      "startFrame": 692,
+      "endFrame": 704
+    },
+    {
+      "word": "it",
+      "startSec": 23.573,
+      "endSec": 23.684,
+      "startFrame": 707,
+      "endFrame": 711
+    },
+    {
+      "word": "fails",
+      "startSec": 23.74,
+      "endSec": 24.176,
+      "startFrame": 712,
+      "endFrame": 725
+    },
+    {
+      "word": "to",
+      "startSec": 24.232,
+      "endSec": 24.278,
+      "startFrame": 727,
+      "endFrame": 728
+    },
+    {
+      "word": "capture",
+      "startSec": 24.334,
+      "endSec": 24.65,
+      "startFrame": 730,
+      "endFrame": 740
+    },
+    {
+      "word": "even",
+      "startSec": 24.687,
+      "endSec": 24.864,
+      "startFrame": 741,
+      "endFrame": 746
+    },
+    {
+      "word": "the",
+      "startSec": 24.901,
+      "endSec": 24.966,
+      "startFrame": 747,
+      "endFrame": 749
+    },
+    {
+      "word": "important",
+      "startSec": 25.031,
+      "endSec": 25.421,
+      "startFrame": 751,
+      "endFrame": 763
+    },
+    {
+      "word": "pattern",
+      "startSec": 25.467,
+      "endSec": 25.839,
+      "startFrame": 764,
+      "endFrame": 775
+    },
+    {
+      "word": "in",
+      "startSec": 25.895,
+      "endSec": 25.988,
+      "startFrame": 777,
+      "endFrame": 780
+    },
+    {
+      "word": "the",
+      "startSec": 26.025,
+      "endSec": 26.081,
+      "startFrame": 781,
+      "endFrame": 782
+    },
+    {
+      "word": "data.",
+      "startSec": 26.127,
+      "endSec": 26.536,
+      "startFrame": 784,
+      "endFrame": 796
+    },
+    {
+      "word": "This",
+      "startSec": 26.842,
+      "endSec": 27.01,
+      "startFrame": 805,
+      "endFrame": 810
+    },
+    {
+      "word": "is",
+      "startSec": 27.056,
+      "endSec": 27.121,
+      "startFrame": 812,
+      "endFrame": 814
+    },
+    {
+      "word": "called",
+      "startSec": 27.177,
+      "endSec": 27.53,
+      "startFrame": 815,
+      "endFrame": 826
+    },
+    {
+      "word": "Underfitting.",
+      "startSec": 27.79,
+      "endSec": 28.682,
+      "startFrame": 834,
+      "endFrame": 860
+    },
+    {
+      "word": "Now,",
+      "startSec": 29.034,
+      "endSec": 29.369,
+      "startFrame": 871,
+      "endFrame": 881
+    },
+    {
+      "word": "if",
+      "startSec": 29.406,
+      "endSec": 29.526,
+      "startFrame": 882,
+      "endFrame": 886
+    },
+    {
+      "word": "the",
+      "startSec": 29.563,
+      "endSec": 29.619,
+      "startFrame": 887,
+      "endFrame": 889
+    },
+    {
+      "word": "model",
+      "startSec": 29.675,
+      "endSec": 29.907,
+      "startFrame": 890,
+      "endFrame": 897
+    },
+    {
+      "word": "becomes",
+      "startSec": 29.954,
+      "endSec": 30.223,
+      "startFrame": 899,
+      "endFrame": 907
+    },
+    {
+      "word": "so",
+      "startSec": 30.26,
+      "endSec": 30.39,
+      "startFrame": 908,
+      "endFrame": 912
+    },
+    {
+      "word": "complex",
+      "startSec": 30.455,
+      "endSec": 30.892,
+      "startFrame": 914,
+      "endFrame": 927
+    },
+    {
+      "word": "that",
+      "startSec": 30.938,
+      "endSec": 31.04,
+      "startFrame": 928,
+      "endFrame": 931
+    },
+    {
+      "word": "it",
+      "startSec": 31.068,
+      "endSec": 31.124,
+      "startFrame": 932,
+      "endFrame": 934
+    },
+    {
+      "word": "zig-zags",
+      "startSec": 31.17,
+      "endSec": 31.69,
+      "startFrame": 935,
+      "endFrame": 951
+    },
+    {
+      "word": "around",
+      "startSec": 31.718,
+      "endSec": 31.95,
+      "startFrame": 952,
+      "endFrame": 959
+    },
+    {
+      "word": "every",
+      "startSec": 32.006,
+      "endSec": 32.202,
+      "startFrame": 960,
+      "endFrame": 966
+    },
+    {
+      "word": "single",
+      "startSec": 32.238,
+      "endSec": 32.49,
+      "startFrame": 967,
+      "endFrame": 975
+    },
+    {
+      "word": "training",
+      "startSec": 32.517,
+      "endSec": 32.796,
+      "startFrame": 976,
+      "endFrame": 984
+    },
+    {
+      "word": "point,",
+      "startSec": 32.861,
+      "endSec": 33.242,
+      "startFrame": 986,
+      "endFrame": 997
+    },
+    {
+      "word": "it",
+      "startSec": 33.381,
+      "endSec": 33.483,
+      "startFrame": 1001,
+      "endFrame": 1004
+    },
+    {
+      "word": "starts",
+      "startSec": 33.52,
+      "endSec": 33.771,
+      "startFrame": 1006,
+      "endFrame": 1013
+    },
+    {
+      "word": "learning",
+      "startSec": 33.818,
+      "endSec": 34.05,
+      "startFrame": 1015,
+      "endFrame": 1021
+    },
+    {
+      "word": "the",
+      "startSec": 34.087,
+      "endSec": 34.142,
+      "startFrame": 1023,
+      "endFrame": 1024
+    },
+    {
+      "word": "noise",
+      "startSec": 34.189,
+      "endSec": 34.468,
+      "startFrame": 1026,
+      "endFrame": 1034
+    },
+    {
+      "word": "too.",
+      "startSec": 34.505,
+      "endSec": 34.932,
+      "startFrame": 1035,
+      "endFrame": 1048
+    },
+    {
+      "word": "That",
+      "startSec": 35.099,
+      "endSec": 35.415,
+      "startFrame": 1053,
+      "endFrame": 1062
+    },
+    {
+      "word": "is",
+      "startSec": 35.48,
+      "endSec": 35.703,
+      "startFrame": 1064,
+      "endFrame": 1071
+    },
+    {
+      "word": "Overfitting.",
+      "startSec": 35.805,
+      "endSec": 36.594,
+      "startFrame": 1074,
+      "endFrame": 1098
+    },
+    {
+      "word": "But",
+      "startSec": 36.762,
+      "endSec": 36.882,
+      "startFrame": 1103,
+      "endFrame": 1106
+    },
+    {
+      "word": "a",
+      "startSec": 36.901,
+      "endSec": 36.92,
+      "startFrame": 1107,
+      "endFrame": 1108
+    },
+    {
+      "word": "balanced",
+      "startSec": 36.975,
+      "endSec": 37.347,
+      "startFrame": 1109,
+      "endFrame": 1120
+    },
+    {
+      "word": "model",
+      "startSec": 37.402,
+      "endSec": 37.69,
+      "startFrame": 1122,
+      "endFrame": 1131
+    },
+    {
+      "word": "learns",
+      "startSec": 37.746,
+      "endSec": 37.988,
+      "startFrame": 1132,
+      "endFrame": 1140
+    },
+    {
+      "word": "the",
+      "startSec": 38.034,
+      "endSec": 38.099,
+      "startFrame": 1141,
+      "endFrame": 1143
+    },
+    {
+      "word": "overall",
+      "startSec": 38.154,
+      "endSec": 38.554,
+      "startFrame": 1145,
+      "endFrame": 1157
+    },
+    {
+      "word": "pattern",
+      "startSec": 38.619,
+      "endSec": 38.944,
+      "startFrame": 1159,
+      "endFrame": 1168
+    },
+    {
+      "word": "of",
+      "startSec": 38.982,
+      "endSec": 39.037,
+      "startFrame": 1169,
+      "endFrame": 1171
+    },
+    {
+      "word": "the",
+      "startSec": 39.083,
+      "endSec": 39.139,
+      "startFrame": 1172,
+      "endFrame": 1174
+    },
+    {
+      "word": "data",
+      "startSec": 39.186,
+      "endSec": 39.483,
+      "startFrame": 1176,
+      "endFrame": 1184
+    },
+    {
+      "word": "without",
+      "startSec": 39.706,
+      "endSec": 40.022,
+      "startFrame": 1191,
+      "endFrame": 1201
+    },
+    {
+      "word": "chasing",
+      "startSec": 40.068,
+      "endSec": 40.421,
+      "startFrame": 1202,
+      "endFrame": 1213
+    },
+    {
+      "word": "unnecessary",
+      "startSec": 40.514,
+      "endSec": 41.248,
+      "startFrame": 1215,
+      "endFrame": 1237
+    },
+    {
+      "word": "noise—giving",
+      "startSec": 41.313,
+      "endSec": 42.371,
+      "startFrame": 1239,
+      "endFrame": 1271
+    },
+    {
+      "word": "you",
+      "startSec": 42.409,
+      "endSec": 42.474,
+      "startFrame": 1272,
+      "endFrame": 1274
+    },
+    {
+      "word": "much",
+      "startSec": 42.53,
+      "endSec": 42.697,
+      "startFrame": 1276,
+      "endFrame": 1281
+    },
+    {
+      "word": "better",
+      "startSec": 42.743,
+      "endSec": 42.91,
+      "startFrame": 1282,
+      "endFrame": 1287
+    },
+    {
+      "word": "predictions",
+      "startSec": 42.947,
+      "endSec": 43.514,
+      "startFrame": 1288,
+      "endFrame": 1305
+    },
+    {
+      "word": "on",
+      "startSec": 43.634,
+      "endSec": 43.811,
+      "startFrame": 1309,
+      "endFrame": 1314
+    },
+    {
+      "word": "unseen",
+      "startSec": 43.904,
+      "endSec": 44.35,
+      "startFrame": 1317,
+      "endFrame": 1331
+    },
+    {
+      "word": "data.",
+      "startSec": 44.424,
+      "endSec": 44.861,
+      "startFrame": 1333,
+      "endFrame": 1346
+    },
+    {
+      "word": "In",
+      "startSec": 45.121,
+      "endSec": 45.278,
+      "startFrame": 1354,
+      "endFrame": 1358
+    },
+    {
+      "word": "underfitting,",
+      "startSec": 45.344,
+      "endSec": 45.892,
+      "startFrame": 1360,
+      "endFrame": 1377
+    },
+    {
+      "word": "both",
+      "startSec": 45.919,
+      "endSec": 46.133,
+      "startFrame": 1378,
+      "endFrame": 1384
+    },
+    {
+      "word": "training",
+      "startSec": 46.198,
+      "endSec": 46.542,
+      "startFrame": 1386,
+      "endFrame": 1396
+    },
+    {
+      "word": "and",
+      "startSec": 46.588,
+      "endSec": 46.672,
+      "startFrame": 1398,
+      "endFrame": 1400
+    },
+    {
+      "word": "test",
+      "startSec": 46.727,
+      "endSec": 46.922,
+      "startFrame": 1402,
+      "endFrame": 1408
+    },
+    {
+      "word": "performance",
+      "startSec": 46.969,
+      "endSec": 47.369,
+      "startFrame": 1409,
+      "endFrame": 1421
+    },
+    {
+      "word": "are",
+      "startSec": 47.387,
+      "endSec": 47.49,
+      "startFrame": 1422,
+      "endFrame": 1425
+    },
+    {
+      "word": "poor.",
+      "startSec": 47.526,
+      "endSec": 47.954,
+      "startFrame": 1426,
+      "endFrame": 1439
+    },
+    {
+      "word": "In",
+      "startSec": 48.149,
+      "endSec": 48.26,
+      "startFrame": 1444,
+      "endFrame": 1448
+    },
+    {
+      "word": "overfitting,",
+      "startSec": 48.316,
+      "endSec": 48.78,
+      "startFrame": 1449,
+      "endFrame": 1463
+    },
+    {
+      "word": "training",
+      "startSec": 48.799,
+      "endSec": 49.068,
+      "startFrame": 1464,
+      "endFrame": 1472
+    },
+    {
+      "word": "performance",
+      "startSec": 49.106,
+      "endSec": 49.505,
+      "startFrame": 1473,
+      "endFrame": 1485
+    },
+    {
+      "word": "is",
+      "startSec": 49.523,
+      "endSec": 49.579,
+      "startFrame": 1486,
+      "endFrame": 1487
+    },
+    {
+      "word": "excellent,",
+      "startSec": 49.644,
+      "endSec": 50.201,
+      "startFrame": 1489,
+      "endFrame": 1506
+    },
+    {
+      "word": "but",
+      "startSec": 50.396,
+      "endSec": 50.517,
+      "startFrame": 1512,
+      "endFrame": 1516
+    },
+    {
+      "word": "test",
+      "startSec": 50.545,
+      "endSec": 50.712,
+      "startFrame": 1516,
+      "endFrame": 1521
+    },
+    {
+      "word": "performance",
+      "startSec": 50.749,
+      "endSec": 51.167,
+      "startFrame": 1522,
+      "endFrame": 1535
+    },
+    {
+      "word": "is",
+      "startSec": 51.195,
+      "endSec": 51.25,
+      "startFrame": 1536,
+      "endFrame": 1538
+    },
+    {
+      "word": "significantly",
+      "startSec": 51.288,
+      "endSec": 51.901,
+      "startFrame": 1539,
+      "endFrame": 1557
+    },
+    {
+      "word": "worse.",
+      "startSec": 51.947,
+      "endSec": 52.374,
+      "startFrame": 1558,
+      "endFrame": 1571
+    },
+    {
+      "word": "In",
+      "startSec": 52.57,
+      "endSec": 52.681,
+      "startFrame": 1577,
+      "endFrame": 1580
+    },
+    {
+      "word": "a",
+      "startSec": 52.718,
+      "endSec": 52.737,
+      "startFrame": 1582,
+      "endFrame": 1583
+    },
+    {
+      "word": "balanced",
+      "startSec": 52.792,
+      "endSec": 53.154,
+      "startFrame": 1584,
+      "endFrame": 1595
+    },
+    {
+      "word": "model,",
+      "startSec": 53.22,
+      "endSec": 53.545,
+      "startFrame": 1597,
+      "endFrame": 1606
+    },
+    {
+      "word": "both",
+      "startSec": 53.563,
+      "endSec": 53.74,
+      "startFrame": 1607,
+      "endFrame": 1612
+    },
+    {
+      "word": "training",
+      "startSec": 53.786,
+      "endSec": 54.121,
+      "startFrame": 1614,
+      "endFrame": 1624
+    },
+    {
+      "word": "and",
+      "startSec": 54.167,
+      "endSec": 54.26,
+      "startFrame": 1625,
+      "endFrame": 1628
+    },
+    {
+      "word": "test",
+      "startSec": 54.325,
+      "endSec": 54.566,
+      "startFrame": 1630,
+      "endFrame": 1637
+    },
+    {
+      "word": "performance",
+      "startSec": 54.622,
+      "endSec": 55.05,
+      "startFrame": 1639,
+      "endFrame": 1652
+    },
+    {
+      "word": "are",
+      "startSec": 55.068,
+      "endSec": 55.151,
+      "startFrame": 1652,
+      "endFrame": 1655
+    },
+    {
+      "word": "reasonably",
+      "startSec": 55.189,
+      "endSec": 55.644,
+      "startFrame": 1656,
+      "endFrame": 1669
+    },
+    {
+      "word": "good.",
+      "startSec": 55.69,
+      "endSec": 56.099,
+      "startFrame": 1671,
+      "endFrame": 1683
+    },
+    {
+      "word": "So",
+      "startSec": 56.238,
+      "endSec": 56.368,
+      "startFrame": 1687,
+      "endFrame": 1691
+    },
+    {
+      "word": "remember:",
+      "startSec": 56.434,
+      "endSec": 56.954,
+      "startFrame": 1693,
+      "endFrame": 1709
+    },
+    {
+      "word": "the",
+      "startSec": 57.046,
+      "endSec": 57.13,
+      "startFrame": 1711,
+      "endFrame": 1714
+    },
+    {
+      "word": "goal",
+      "startSec": 57.195,
+      "endSec": 57.427,
+      "startFrame": 1716,
+      "endFrame": 1723
+    },
+    {
+      "word": "of",
+      "startSec": 57.482,
+      "endSec": 57.52,
+      "startFrame": 1724,
+      "endFrame": 1726
+    },
+    {
+      "word": "machine",
+      "startSec": 57.566,
+      "endSec": 57.854,
+      "startFrame": 1727,
+      "endFrame": 1736
+    },
+    {
+      "word": "learning",
+      "startSec": 57.891,
+      "endSec": 58.151,
+      "startFrame": 1737,
+      "endFrame": 1745
+    },
+    {
+      "word": "is",
+      "startSec": 58.207,
+      "endSec": 58.328,
+      "startFrame": 1746,
+      "endFrame": 1750
+    },
+    {
+      "word": "not",
+      "startSec": 58.384,
+      "endSec": 58.505,
+      "startFrame": 1752,
+      "endFrame": 1755
+    },
+    {
+      "word": "to",
+      "startSec": 58.542,
+      "endSec": 58.578,
+      "startFrame": 1756,
+      "endFrame": 1757
+    },
+    {
+      "word": "memorize",
+      "startSec": 58.644,
+      "endSec": 59.164,
+      "startFrame": 1759,
+      "endFrame": 1775
+    },
+    {
+      "word": "the",
+      "startSec": 59.201,
+      "endSec": 59.257,
+      "startFrame": 1776,
+      "endFrame": 1778
+    },
+    {
+      "word": "training",
+      "startSec": 59.294,
+      "endSec": 59.591,
+      "startFrame": 1779,
+      "endFrame": 1788
+    },
+    {
+      "word": "data—it's",
+      "startSec": 59.638,
+      "endSec": 60.418,
+      "startFrame": 1789,
+      "endFrame": 1813
+    },
+    {
+      "word": "to",
+      "startSec": 60.455,
+      "endSec": 60.52,
+      "startFrame": 1814,
+      "endFrame": 1816
+    },
+    {
+      "word": "generalize",
+      "startSec": 60.613,
+      "endSec": 61.439,
+      "startFrame": 1818,
+      "endFrame": 1843
+    },
+    {
+      "word": "to",
+      "startSec": 61.542,
+      "endSec": 61.653,
+      "startFrame": 1846,
+      "endFrame": 1850
+    },
+    {
+      "word": "new",
+      "startSec": 61.746,
+      "endSec": 61.903,
+      "startFrame": 1852,
+      "endFrame": 1857
+    },
+    {
+      "word": "data.",
+      "startSec": 61.959,
+      "endSec": 62.451,
+      "startFrame": 1859,
+      "endFrame": 1874
+    },
+    {
+      "word": "Now",
+      "startSec": 63.009,
+      "endSec": 63.148,
+      "startFrame": 1890,
+      "endFrame": 1894
+    },
+    {
+      "word": "here's",
+      "startSec": 63.204,
+      "endSec": 63.39,
+      "startFrame": 1896,
+      "endFrame": 1902
+    },
+    {
+      "word": "the",
+      "startSec": 63.418,
+      "endSec": 63.474,
+      "startFrame": 1903,
+      "endFrame": 1904
+    },
+    {
+      "word": "interviewer's",
+      "startSec": 63.529,
+      "endSec": 63.947,
+      "startFrame": 1906,
+      "endFrame": 1918
+    },
+    {
+      "word": "final",
+      "startSec": 63.984,
+      "endSec": 64.244,
+      "startFrame": 1920,
+      "endFrame": 1927
+    },
+    {
+      "word": "question:",
+      "startSec": 64.3,
+      "endSec": 64.959,
+      "startFrame": 1929,
+      "endFrame": 1949
+    },
+    {
+      "word": "If",
+      "startSec": 65.312,
+      "endSec": 65.424,
+      "startFrame": 1959,
+      "endFrame": 1963
+    },
+    {
+      "word": "your",
+      "startSec": 65.47,
+      "endSec": 65.582,
+      "startFrame": 1964,
+      "endFrame": 1967
+    },
+    {
+      "word": "model",
+      "startSec": 65.646,
+      "endSec": 65.916,
+      "startFrame": 1969,
+      "endFrame": 1977
+    },
+    {
+      "word": "is",
+      "startSec": 65.972,
+      "endSec": 66.046,
+      "startFrame": 1979,
+      "endFrame": 1981
+    },
+    {
+      "word": "overfitting,",
+      "startSec": 66.093,
+      "endSec": 66.547,
+      "startFrame": 1983,
+      "endFrame": 1996
+    },
+    {
+      "word": "would",
+      "startSec": 66.566,
+      "endSec": 66.687,
+      "startFrame": 1997,
+      "endFrame": 2001
+    },
+    {
+      "word": "you",
+      "startSec": 66.714,
+      "endSec": 66.77,
+      "startFrame": 2001,
+      "endFrame": 2003
+    },
+    {
+      "word": "reduce",
+      "startSec": 66.835,
+      "endSec": 67.179,
+      "startFrame": 2005,
+      "endFrame": 2015
+    },
+    {
+      "word": "model",
+      "startSec": 67.244,
+      "endSec": 67.495,
+      "startFrame": 2017,
+      "endFrame": 2025
+    },
+    {
+      "word": "complexity,",
+      "startSec": 67.532,
+      "endSec": 68.247,
+      "startFrame": 2026,
+      "endFrame": 2047
+    },
+    {
+      "word": "use",
+      "startSec": 68.386,
+      "endSec": 68.582,
+      "startFrame": 2052,
+      "endFrame": 2057
+    },
+    {
+      "word": "regularization,",
+      "startSec": 68.638,
+      "endSec": 69.501,
+      "startFrame": 2059,
+      "endFrame": 2085
+    },
+    {
+      "word": "or",
+      "startSec": 69.566,
+      "endSec": 69.826,
+      "startFrame": 2087,
+      "endFrame": 2095
+    },
+    {
+      "word": "add",
+      "startSec": 69.919,
+      "endSec": 70.151,
+      "startFrame": 2098,
+      "endFrame": 2105
+    },
+    {
+      "word": "more",
+      "startSec": 70.216,
+      "endSec": 70.402,
+      "startFrame": 2106,
+      "endFrame": 2112
+    },
+    {
+      "word": "training",
+      "startSec": 70.439,
+      "endSec": 70.792,
+      "startFrame": 2113,
+      "endFrame": 2124
+    },
+    {
+      "word": "data?",
+      "startSec": 70.866,
+      "endSec": 71.34,
+      "startFrame": 2126,
+      "endFrame": 2140
+    },
+    {
+      "word": "Comment",
+      "startSec": 71.693,
+      "endSec": 72.027,
+      "startFrame": 2151,
+      "endFrame": 2161
+    },
+    {
+      "word": "below",
+      "startSec": 72.074,
+      "endSec": 72.418,
+      "startFrame": 2162,
+      "endFrame": 2173
+    },
+    {
+      "word": "which",
+      "startSec": 72.52,
+      "endSec": 72.696,
+      "startFrame": 2176,
+      "endFrame": 2181
+    },
+    {
+      "word": "one",
+      "startSec": 72.752,
+      "endSec": 72.91,
+      "startFrame": 2183,
+      "endFrame": 2187
+    },
+    {
+      "word": "you'd",
+      "startSec": 72.947,
+      "endSec": 73.142,
+      "startFrame": 2188,
+      "endFrame": 2194
+    },
+    {
+      "word": "try",
+      "startSec": 73.17,
+      "endSec": 73.439,
+      "startFrame": 2195,
+      "endFrame": 2203
+    },
+    {
+      "word": "first—and",
+      "startSec": 73.532,
+      "endSec": 74.285,
+      "startFrame": 2206,
+      "endFrame": 2229
+    },
+    {
+      "word": "why!",
+      "startSec": 74.34,
+      "endSec": 74.87,
+      "startFrame": 2230,
+      "endFrame": 2246
+    },
+    {
+      "word": "Follow",
+      "startSec": 75.222,
+      "endSec": 75.501,
+      "startFrame": 2257,
+      "endFrame": 2265
+    },
+    {
+      "word": "mlexplainer",
+      "startSec": 75.594,
+      "endSec": 76.3,
+      "startFrame": 2268,
+      "endFrame": 2289
+    },
+    {
+      "word": "for",
+      "startSec": 76.346,
+      "endSec": 76.439,
+      "startFrame": 2290,
+      "endFrame": 2293
+    },
+    {
+      "word": "more.",
+      "startSec": 76.495,
+      "endSec": 77.386,
+      "startFrame": 2295,
+      "endFrame": 2322
+    }
+  ]
+}

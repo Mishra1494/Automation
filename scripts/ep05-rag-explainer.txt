@@ -1,0 +1,16 @@
+[[cue:s1_hook]] If an interviewer asks what RAG is and how it works internally, explain it like this.
+[[cue:s2_acronym]] RAG means Retrieval Augmented Generation.
+[[cue:s2_flow]] It's a technique where an LLM retrieves relevant information from external data sources before generating an answer.
+[[cue:s3_docs]] Imagine an e-commerce company has thousands of pages of return, refund, and delivery policies,
+[[cue:s3_chatbot]] and wants its AI chatbot to answer customer questions based on these documents.
+[[cue:s4_chunking]] First, these documents are split into smaller text segments called chunks.
+[[cue:s5_embed]] Each chunk is passed through an embedding model to convert it into a vector of numbers that captures the text's semantic meaning.
+[[cue:s5_space]] These vectors represent the meaning of the text, placing similar ideas close together.
+[[cue:s5_vectordb]] These embeddings are stored in a vector database with references to the original text. At this point, our data is ready.
+[[cue:s6_ask]] Now, suppose a customer asks the chatbot: "Can I return my phone after 10 days?"
+[[cue:s6_q_embed]] This question is converted into an embedding using the exact same model,
+[[cue:s6_search]] and the vector database runs a similarity search to find the closest matching chunks.
+[[cue:s7_retrieve]] Suppose the company's return policy states that phones can be returned within 7 days of delivery—that relevant chunk gets retrieved.
+[[cue:s7_augment]] Both the customer's original question and the retrieved policy are passed into the LLM prompt,
+[[cue:s7_generate]] and the LLM generates an accurate answer grounded in that exact information.
+[[cue:s8_outro]] Before you go—do you know the different types of RAG? Drop your answer in the comments, and follow ML Explainer for more!

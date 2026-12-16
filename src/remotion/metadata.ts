@@ -21,6 +21,12 @@ import ep02AiWithoutMlTimings from './timings/ep02-ai-without-ml.timings.json';
 import gradientDescent3dTimings from './timings/gradient-descent-3d.timings.json';
 import ep03PythonTimings from './timings/ep03-python-multiline-comments.timings.json';
 import ep04NnTimings from './timings/ep04-neural-network-learning.timings.json';
+import ep05RagTimings from './timings/ep05-rag-explainer.timings.json';
+import ep05RagPart2Timings from './timings/ep05-rag-part2.timings.json';
+import ep06TokenizationTimings from './timings/ep06-tokenization.timings.json';
+import ep07LangChainTimings from './timings/ep07-langchain.timings.json';
+import ep08OverfittingMlTimings from './timings/ep08-overfitting-ml.timings.json';
+import knnExplainer20sTimings from './timings/knn-explainer-20s.timings.json';
 
 export interface CompositionMetadataEntry {
   id: string;
@@ -246,7 +252,354 @@ export const EP04_NN_SCRIPT = `[[cue:s1_hook]] An interviewer asked: How does a 
 [[cue:s7_loop]] The network makes another prediction—and this time it predicts 55 lakhs. During training, this loop repeats over and over: Forward Pass, Loss Calculation, Backpropagation, and Weight Update—gradually adjusting parameters to make better predictions.
 [[cue:s8_cta]] So remember: Neural Networks don't do magic—they learn from their prediction errors. Now here's the interviewer's final question: What happens to Gradient Descent if the learning rate is set too high? Drop your answer in the comments, and follow mlexplainer for more!`;
 
+export const KNN_EXPLAINER_20S_PROMPT =
+  'Create a 9:16 3D KNN explainer with ElevenLabs male voiceover, opening "What is KNN? Let\'s visualize it in 3D!" hook, 24 mulberry32-seeded spheres, glowing white->red cube, sequential gold nearest-3 cylinder lines, 2D vote chips, and low-volume synthwave music.';
+
+export const KNN_EXPLAINER_20S_SCRIPT = `[[cue:s0_title]] What is KNN? Let's visualize it in 3D!
+[[cue:s1_hook]] A new white point drops in—should it be red or blue?
+[[cue:s2_setup]] KNN classifies by looking at its closest neighbours.
+[[cue:s3_find]] First, we measure distances and find the 3 nearest points.
+[[cue:s4_found]] Notice the other dots fade away—2 are red, 1 is blue.
+[[cue:s5_vote]] Red wins the majority vote!
+[[cue:s6_result]] So KNN predicts red—and works the exact same way for any new point.`;
+
+const KNN_EXPLAINER_20S_TIMINGS: TimingsManifest = {
+  id: 'knn-explainer-20s',
+  fps: VIDEO_FPS,
+  durationSeconds: 20,
+  durationInFrames: 600,
+  audioFile: 'audio/synthwave-beat.wav',
+  generatedAt: '2026-12-13T00:00:00.000Z',
+  mode: 'estimated',
+  cues: {},
+  cueOrder: [],
+};
+
+export const ML_ALGORITHMS_3D_V2_SILENT_PROMPT =
+  'Create a silent 40-second (1200 frames @ 30fps) 9:16 phone-readable 3D explainer video introducing KNN, K-Means (2 clusters), and Decision Trees with 64px+ captions, 32px+ top tabs, 36px+ legends, large 0.25-radius 3D clouds filling ~70% width, gold star centres, white->red cube, and opaque cut planes.';
+
+export const ML_ALGORITHMS_3D_V2_SILENT_SCRIPT =
+  'Silent phone-readable 40s (1200 frames @ 30fps) 3D explainer covering KNN, K-Means (2 clusters), and Decision Trees.';
+
+const ML_ALGORITHMS_3D_V2_SILENT_TIMINGS: TimingsManifest = {
+  id: 'ml-algorithms-3d-v2-silent',
+  fps: VIDEO_FPS,
+  durationSeconds: 40,
+  durationInFrames: 1200,
+  audioFile: null,
+  generatedAt: '2026-12-13T00:00:00.000Z',
+  mode: 'estimated',
+  cues: {},
+  cueOrder: [],
+};
+
+export const ML_ALGORITHMS_3D_INTRO_SILENT_PROMPT =
+  'Create a silent 30-second (900 frames @ 30fps) 9:16 3D explainer video introducing 3 ML algorithms (KNN, K-Means, Decision Tree) with @remotion/three, seeded mulberry32 3D point clouds, 3D stars and cut planes, top 3-segment progress tabs, and single-line captions.';
+
+export const ML_ALGORITHMS_3D_INTRO_SILENT_SCRIPT =
+  'Silent visuals-only 30s (900 frames @ 30fps) 3D introduction to KNN, K-Means, and Decision Trees.';
+
+const ML_ALGORITHMS_3D_INTRO_SILENT_TIMINGS: TimingsManifest = {
+  id: 'ml-algorithms-3d-intro-silent',
+  fps: VIDEO_FPS,
+  durationSeconds: 30,
+  durationInFrames: 900,
+  audioFile: null,
+  generatedAt: '2026-12-13T00:00:00.000Z',
+  mode: 'estimated',
+  cues: {},
+  cueOrder: [],
+};
+
+export const ML_DECISION_TREE_3D_SILENT_PROMPT =
+  'Create a silent, visuals-only 10-second 9:16 3D ML Decision Tree video showing dark-blue 3D nodes and branches, a glowing yellow sample orb traversing splits to a leaf node with a fading trail, orbiting follow camera, and "leaf prediction" card.';
+
+export const ML_DECISION_TREE_3D_SILENT_SCRIPT =
+  'Silent visuals-only 10s (300 frames @ 30fps) 3D ML decision tree traversal animation.';
+
+const ML_DECISION_TREE_3D_SILENT_TIMINGS: TimingsManifest = {
+  id: 'ml-decision-tree-3d-silent',
+  fps: VIDEO_FPS,
+  durationSeconds: 10,
+  durationInFrames: 300,
+  audioFile: null,
+  generatedAt: '2026-12-13T00:00:00.000Z',
+  mode: 'estimated',
+  cues: {},
+  cueOrder: [],
+};
+
+export const ML_GRADIENT_DESCENT_3D_SILENT_PROMPT =
+  'Create a silent, visuals-only 10-second 9:16 3D video visualizing gradient descent on a paraboloid loss bowl with a faint grid floor, electric-blue glow ring, rolling sphere with fading trail, camera orbit, minimum pulse, and floating "minimum loss" card.';
+
+export const ML_GRADIENT_DESCENT_3D_SILENT_SCRIPT =
+  'Silent visuals-only 10s (300 frames @ 30fps) 3D gradient descent animation.';
+
+const ML_GRADIENT_DESCENT_3D_SILENT_TIMINGS: TimingsManifest = {
+  id: 'ml-gradient-descent-3d-silent',
+  fps: VIDEO_FPS,
+  durationSeconds: 10,
+  durationInFrames: 300,
+  audioFile: null,
+  generatedAt: '2026-12-13T00:00:00.000Z',
+  mode: 'estimated',
+  cues: {},
+  cueOrder: [],
+};
+
+export const EP05_RAG_PROMPT =
+  'Create a high-retention 9:16 dark-mode minimalist 3D wireframe and UI-card tech-explainer reel (EP 05 / RAG) matching VisualRefrence with ElevenLabs Adam 1.25x male voiceover, 3D Fibonacci dot ball & clusters, segmented progress bar, perspective grid, chunking, embeddings, similarity search, grounded LLM prompt, and TYPES OF RAG mystery outro CTA.';
+
+export const EP05_RAG_SCRIPT = `[[cue:s1_hook]] If an interviewer asks what RAG is and how it works internally, explain it like this.
+[[cue:s2_acronym]] RAG means Retrieval Augmented Generation.
+[[cue:s2_flow]] It's a technique where an LLM retrieves relevant information from external data sources before generating an answer.
+[[cue:s3_docs]] Imagine an e-commerce company has thousands of pages of return, refund, and delivery policies,
+[[cue:s3_chatbot]] and wants its AI chatbot to answer customer questions based on these documents.
+[[cue:s4_chunking]] First, these documents are split into smaller text segments called chunks.
+[[cue:s5_embed]] Each chunk is passed through an embedding model to convert it into a vector of numbers that captures the text's semantic meaning.
+[[cue:s5_space]] These vectors represent the meaning of the text, placing similar ideas close together.
+[[cue:s5_vectordb]] These embeddings are stored in a vector database with references to the original text. At this point, our data is ready.
+[[cue:s6_ask]] Now, suppose a customer asks the chatbot: "Can I return my phone after 10 days?"
+[[cue:s6_q_embed]] This question is converted into an embedding using the exact same model,
+[[cue:s6_search]] and the vector database runs a similarity search to find the closest matching chunks.
+[[cue:s7_retrieve]] Suppose the company's return policy states that phones can be returned within 7 days of delivery—that relevant chunk gets retrieved.
+[[cue:s7_augment]] Both the customer's original question and the retrieved policy are passed into the LLM prompt,
+[[cue:s7_generate]] and the LLM generates an accurate answer grounded in that exact information.
+[[cue:s8_outro]] Before you go—do you know the different types of RAG? Drop your answer in the comments, and follow ML Explainer for more!`;
+
+export const EP05_RAG_PART2_PROMPT =
+  'Create a vertical 9:16 1.0x English tech-explainer reel (EP 05 / RAG Part 2) combining the animated AI Engineer Interview Round 2 hook (7d42f4ab) with the matte-black 3D wireframe RAG internals breakdown (af047fa6), ElevenLabs Adam 1.0x male voiceover, 3D dot clusters, and Interview Scorecard Outro.';
+
+export const EP05_RAG_PART2_SCRIPT = `[[cue:s1_intro]] Second question in your AI Engineer interview: "Explain the core idea of RAG in 30 seconds. Try it."
+[[cue:s1_basic]] If you say, "Sir, giving external data to an LLM for context is RAG"—that's a basic definition.
+[[cue:s1_comp]] Your competitor will explain it better and land the job.
+[[cue:s1_followups]] Even worse, the interviewer will ask two follow-ups, and you'll get stuck again.
+[[cue:s1_reveal]] Here is how RAG actually works internally.
+[[cue:s2_acronym]] RAG means Retrieval Augmented Generation—a technique where an LLM retrieves relevant information from external data sources before generating an answer.
+[[cue:s3_docs]] Imagine an e-commerce company has thousands of pages of return, refund, and delivery policies,
+[[cue:s3_chatbot]] and wants its AI chatbot to answer customer questions based on these documents.
+[[cue:s4_chunking]] First, these documents are split into smaller text segments called chunks.
+[[cue:s5_embed]] Each chunk is passed through an embedding model to convert it into a vector of numbers that captures the text's semantic meaning.
+[[cue:s5_space]] These vectors represent the meaning of the text, placing similar ideas close together.
+[[cue:s5_vectordb]] These embeddings are stored in a vector database with references to the original text. At this point, our data is ready.
+[[cue:s6_ask]] Now, suppose a customer asks the chatbot: "Can I return my phone after 10 days?"
+[[cue:s6_q_embed]] This question is converted into an embedding using the exact same model,
+[[cue:s6_search]] and the vector database runs a similarity search to find the closest matching chunks.
+[[cue:s7_retrieve]] Suppose the company's return policy states that phones can be returned within 7 days of delivery—that relevant chunk gets retrieved.
+[[cue:s7_augment]] Both the customer's original question and the retrieved policy are passed into the LLM prompt,
+[[cue:s7_generate]] and the LLM generates an accurate answer grounded in that exact information.
+[[cue:s8_outro]] Before you go—do you know the different types of RAG? Give your answer in the comments, and follow ML Explainer for more!`;
+
+export const EP06_TOKENIZATION_PROMPT =
+  'Create a 9:16 1.25x English ML EXPLAINER EP 06 / TOKENIZATION Reel combining a dark minimal Google 50 Lakh interview hook (OOP reference style) with step-by-step tokenization UI diagrams (Raw Words vs Numbers, Tokenizer chunks, Tokenization is easy splitting, Unique Token IDs, Next-Token Prediction / Context Limit / API Cost, and Emoji Challenge CTA) plus ElevenLabs Adam 1.25x voiceover.';
+
+export const EP06_TOKENIZATION_SCRIPT = `[[cue:s1_google]] Google has asked this question for a 50 Lakh package job:
+[[cue:s1_question]] "What is Tokenization, and how does AI actually read your text?"
+[[cue:s1_simple]] Let's understand it in the simplest way possible.
+[[cue:s2_send]] When you message ChatGPT, AI cannot read raw words.
+[[cue:s2_numbers]] Computers only understand numbers.
+[[cue:s2_pieces]] That's why text must first be broken down into smaller pieces before an LLM can process it.
+[[cue:s3_def]] Breaking text into smaller chunks is called tokenization,
+[[cue:s3_tokens]] and those chunks are called tokens!
+[[cue:s4_myth]] Does 1 word always equal 1 token? No!
+[[cue:s4_example]] Look at "Tokenization is easy."
+[[cue:s4_common]] Common words like "is" and "easy" become single tokens.
+[[cue:s4_split]] But long words like "Tokenization" are split into "Token" and "ization",
+[[cue:s4_punct]] and punctuation like full stops count as tokens too! That's 3 words turning into 5 tokens.
+[[cue:s5_ids]] Next, every single token is mapped to a unique number, or Token ID.
+[[cue:s5_reads]] This numerical array is what the AI model actually reads and processes.
+[[cue:s6_predict]] Why does this matter? AI models predict the next token, not the next word.
+[[cue:s6_cards]] It's also why context limits and API billing are calculated in tokens, not words!
+[[cue:s7_outro]] Now challenge: Do you know how a tokenizer handles emojis? Drop your answer in the comments, and follow ML Explainer for more!`;
+
+export const EP07_LANGCHAIN_PROMPT =
+  'Create a 9:16 1.25x English MLEXPLAINER EP 07 / LANGCHAIN Reel replicating VisualRefrence/instappa-post-Dgu0dt_S4oO.mp4 with obsidian grid theme, karaoke captions lifted 165px, @mlexplainer watermark, LangChain != AI Model hook, Standalone LLM vs LangChain bridge + model swap, Company PDF Chatbot + Order Status API workflow, When to Use comparison, Interview 2-line answer quote card, CTA end screen, and ElevenLabs Adam 1.25x voiceover.';
+
+export const EP07_LANGCHAIN_SCRIPT = `[[cue:s1_hook]] What is LangChain? Simple:
+[[cue:s1_not_ai]] LangChain is NOT an AI model.
+[[cue:s2_raw]] A standalone LLM only generates text—it doesn't have your private data, APIs, or memory.
+[[cue:s2_lc]] LangChain is an open-source framework that connects LLMs to data, tools, and memory,
+[[cue:s2_swap]] and lets you swap models easily.
+[[cue:s3_intro]] Take a quick example. Suppose you're building a chatbot on your company PDF,
+[[cue:s3_ask]] and a user asks: "What is the refund policy?"
+[[cue:s3_rag]] LangChain retrieves the relevant section from the PDF, injects it into the prompt, and the LLM gives a grounded answer.
+[[cue:s3_api]] It can even call an API to check order status.
+[[cue:s4_when]] Skip it for a single simple prompt—but for multi-step workflows, it's super useful.
+[[cue:s5_int_a]] In an interview, say: "LangChain is an open-source framework for building LLM apps and agents.
+[[cue:s5_int_b]] It connects models to external data, tools, and memory to orchestrate multi-step workflows."
+[[cue:s5_cta]] Follow mlexplainer for more AI engineering concepts!`;
+
+export const EP08_OVERFITTING_ML_PROMPT =
+  'Create a 9:16 1.25x English MLEXPLAINER EP 08 / ML Reel replicating VisualRefrence/87540a23-eb53-44e7-a7e5-6a552494bd09.mp4 with obsidian grid background, MLEXPLAINER + lime EP 08 / ML header, 99% Train vs 65% Test Interview Trap, Underfitting / Overfitting / Balanced scatter-plot animations, Train vs Test 3-row table + Generalize takeaway, 3-option Challenge CTA, lifted karaoke captions, and ElevenLabs Adam 1.25x voiceover.';
+
+export const EP08_OVERFITTING_ML_SCRIPT = `[[cue:s1_ask]] An interviewer asked: Your machine learning model has 99% training accuracy, but only 65% test accuracy. What's the problem?
+[[cue:s1_cand]] The candidate replied: Sir, the model is almost perfect on the training data!
+[[cue:s1_gap]] The interviewer said: Exactly—and that IS the problem.
+[[cue:s1_overfit]] This is called Overfitting.
+[[cue:s2_under_a]] Imagine you have a set of data points and you're trying to fit a prediction line through them.
+[[cue:s2_under_b]] If the model is too simple, it fails to capture even the important pattern in the data. This is called Underfitting.
+[[cue:s3_over]] Now, if the model becomes so complex that it zig-zags around every single training point, it starts learning the noise too. That is Overfitting.
+[[cue:s4_bal]] But a balanced model learns the overall pattern of the data without chasing unnecessary noise—giving you much better predictions on unseen data.
+[[cue:s5_under]] In underfitting, both training and test performance are poor.
+[[cue:s5_over]] In overfitting, training performance is excellent, but test performance is significantly worse.
+[[cue:s5_bal]] In a balanced model, both training and test performance are reasonably good.
+[[cue:s5_goal]] So remember: the goal of machine learning is not to memorize the training data—it's to generalize to new data.
+[[cue:s6_ask]] Now here's the interviewer's final question: If your model is overfitting, would you reduce model complexity, use regularization, or add more training data?
+[[cue:s6_cta]] Comment below which one you'd try first—and why! Follow mlexplainer for more.`;
+
 export const COMPOSITION_METADATA: CompositionMetadataEntry[] = [
+  {
+    id: 'ep08-overfitting-ml',
+    title: 'Overfitting vs Underfitting (EP 08)',
+    description:
+      '6-scene 77.8s (1.25x) 9:16 MLEXPLAINER EP 08 / ML Reel replicating the obsidian scatter-plot reference with 99% vs 65% Interview Trap, animated Underfitting/Overfitting/Balanced curves, 3-row Train vs Test comparison + Generalize takeaway, 3-option Fix Overfitting CTA, lifted karaoke captions, and ElevenLabs Adam 1.25x voiceover.',
+    prompt: EP08_OVERFITTING_ML_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: EP08_OVERFITTING_ML_SCRIPT,
+    timings: ep08OverfittingMlTimings as TimingsManifest,
+    defaultProps: {
+      timings: ep08OverfittingMlTimings as TimingsManifest,
+    },
+  },
+  {
+    id: 'ep07-langchain',
+    title: 'What is LangChain? (EP 07)',
+    description:
+      '5-scene 54s (1.25x) 9:16 MLEXPLAINER EP 07 / LANGCHAIN Reel replicating the dark obsidian grid reference with LangChain != AI Model hook, Standalone LLM vs LangChain bridge & model swap, Company PDF Chatbot + Order Status API workflow, When to Use comparison, highlighted Interview Answer quote, CTA end screen, lifted karaoke captions, and ElevenLabs Adam 1.25x voiceover.',
+    prompt: EP07_LANGCHAIN_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: EP07_LANGCHAIN_SCRIPT,
+    timings: ep07LangChainTimings as TimingsManifest,
+    defaultProps: {
+      timings: ep07LangChainTimings as TimingsManifest,
+    },
+  },
+  {
+    id: 'ep06-tokenization',
+    title: 'What is Tokenization? (EP 06)',
+    description:
+      '7-scene 73s (1.25x) 9:16 ML EXPLAINER EP 06 / TOKENIZATION Reel combining a Google ₹50 Lakh interview hook with dark-mode tokenization diagrams, live word-vs-token splitting, Token IDs, API billing cards, @mlexplainer corner-star branding, and ElevenLabs Adam 1.25x voiceover.',
+    prompt: EP06_TOKENIZATION_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: EP06_TOKENIZATION_SCRIPT,
+    timings: ep06TokenizationTimings as TimingsManifest,
+    defaultProps: {
+      timings: ep06TokenizationTimings as TimingsManifest,
+    },
+  },
+  {
+    id: 'knn-explainer-20s',
+    title: 'KNN Explainer 3D (ElevenLabs)',
+    description:
+      '21.7s (650 frames @ 30fps) 9:16 phone-readable 3D @remotion/three KNN explainer with opening "What is KNN? Let\'s visualize it in 3D!" hook, ElevenLabs Adam 1.25x voiceover, synthwave beat bed, seeded 24-point cloud, sequential gold 3-nearest cylinders, and 2D vote chips.',
+    prompt: KNN_EXPLAINER_20S_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: KNN_EXPLAINER_20S_SCRIPT,
+    timings: knnExplainer20sTimings as TimingsManifest,
+    defaultProps: {
+      timings: knnExplainer20sTimings as TimingsManifest,
+    },
+  },
+  {
+    id: 'ml-algorithms-3d-v2-silent',
+    title: '3 ML Algorithms 3D V2 (Silent)',
+    description:
+      'Silent 40s (1200 frames @ 30fps) 9:16 phone-first 3D @remotion/three explainer with 66px+ captions, 32px top progress tabs, 36px legends, 70%-width 3D clouds (0.25-radius spheres), KNN neighbor lines + count bar, 2-cluster K-Means with gold stars & faint lines, and sequential Decision Tree cut planes.',
+    prompt: ML_ALGORITHMS_3D_V2_SILENT_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: ML_ALGORITHMS_3D_V2_SILENT_SCRIPT,
+    timings: ML_ALGORITHMS_3D_V2_SILENT_TIMINGS,
+    defaultProps: {},
+  },
+  {
+    id: 'ml-algorithms-3d-intro-silent',
+    title: '3 ML Algorithms 3D Intro (Silent)',
+    description:
+      'Silent 30s (900 frames @ 30fps) 9:16 3D @remotion/three explainer introducing KNN, K-Means, and Decision Trees with seeded 3D clouds, nearest-neighbour lines, moving gold star centres, cut planes + 2D tree inset, and top 3-segment progress tabs.',
+    prompt: ML_ALGORITHMS_3D_INTRO_SILENT_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: ML_ALGORITHMS_3D_INTRO_SILENT_SCRIPT,
+    timings: ML_ALGORITHMS_3D_INTRO_SILENT_TIMINGS,
+    defaultProps: {},
+  },
+  {
+    id: 'ep05-rag-part2',
+    title: 'RAG Interview Hook + Internals (EP 05 Part 2)',
+    description:
+      '8-scene 95s (1.30x) 9:16 ML EXPLAINER EP 05 / RAG Part 2 Reel combining the animated AI Engineer Interview call hook (4/10 vs 9/10 Offer Letter + 2 sealed follow-ups) with the matte-black 3D wireframe RAG breakdown, 3D dot clusters, raised captions, TYPES OF RAG scorecard outro, and ElevenLabs Adam 1.30x male voiceover.',
+    prompt: EP05_RAG_PART2_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: EP05_RAG_PART2_SCRIPT,
+    timings: ep05RagPart2Timings as TimingsManifest,
+    defaultProps: {
+      timings: ep05RagPart2Timings as TimingsManifest,
+    },
+  },
+  {
+    id: 'ep05-rag-explainer',
+    title: 'What is RAG? Internals Explained (EP 05)',
+    description:
+      '8-scene 84s (1.25x) 9:16 ML EXPLAINER EP 05 / RAG Reel with 3D Fibonacci dot ball & clusters, matte-black wireframe cards, perspective grid, chunking, embeddings waveform, top-K similarity search, grounded prompt, TYPES OF RAG mystery outro, and ElevenLabs Adam 1.25x voiceover + SFX.',
+    prompt: EP05_RAG_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: EP05_RAG_SCRIPT,
+    timings: ep05RagTimings as TimingsManifest,
+    defaultProps: {
+      timings: ep05RagTimings as TimingsManifest,
+    },
+  },
+  {
+    id: 'ml-decision-tree-3d-silent',
+    title: 'Decision Tree 3D (Silent)',
+    description:
+      'Silent 10s (300 frames @ 30fps) 9:16 3D @remotion/three visual showing a 3-level dark-blue decision tree, glowing yellow sample orb traversing splits to a leaf, orbiting follow camera, pulse, and "leaf prediction" card.',
+    prompt: ML_DECISION_TREE_3D_SILENT_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: ML_DECISION_TREE_3D_SILENT_SCRIPT,
+    timings: ML_DECISION_TREE_3D_SILENT_TIMINGS,
+    defaultProps: {},
+  },
+  {
+    id: 'ml-gradient-descent-3d-silent',
+    title: 'Gradient Descent 3D (Silent)',
+    description:
+      'Silent 10s (300 frames @ 30fps) 9:16 3D @remotion/three visual showing a paraboloid loss bowl, glowing sphere descending to the minimum with fading trail, orbiting camera, pulse, and "minimum loss" card.',
+    prompt: ML_GRADIENT_DESCENT_3D_SILENT_PROMPT,
+    kind: 'custom-tsx',
+    fps: VIDEO_FPS,
+    width: VIDEO_WIDTH,
+    height: VIDEO_HEIGHT,
+    narrationScript: ML_GRADIENT_DESCENT_3D_SILENT_SCRIPT,
+    timings: ML_GRADIENT_DESCENT_3D_SILENT_TIMINGS,
+    defaultProps: {},
+  },
   {
     id: 'ep04-neural-network-learning',
     title: 'How a Neural Network Learns (EP 04)',

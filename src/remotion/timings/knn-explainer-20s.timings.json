@@ -1,0 +1,542 @@
+{
+  "id": "knn-explainer-20s",
+  "fps": 30,
+  "durationSeconds": 21.656,
+  "durationInFrames": 650,
+  "audioFile": "audio/knn-explainer-20s.mp3",
+  "voiceId": "pNInz6obpgDQGcFmaJgB",
+  "modelId": "eleven_multilingual_v2+reels-1.25x-loudnorm",
+  "generatedAt": "2026-12-15T18:19:19.037Z",
+  "mode": "elevenlabs",
+  "cues": {
+    "s0_title": {
+      "id": "s0_title",
+      "text": "What is KNN? Let's visualize it in 3D!",
+      "startSec": 0,
+      "endSec": 2.823,
+      "startFrame": 0,
+      "endFrame": 85
+    },
+    "s1_hook": {
+      "id": "s1_hook",
+      "text": "A new white point drops in—should it be red or blue?",
+      "startSec": 3.334,
+      "endSec": 5.982,
+      "startFrame": 100,
+      "endFrame": 179
+    },
+    "s2_setup": {
+      "id": "s2_setup",
+      "text": "KNN classifies by looking at its closest neighbours.",
+      "startSec": 6.427,
+      "endSec": 9.149,
+      "startFrame": 193,
+      "endFrame": 274
+    },
+    "s3_find": {
+      "id": "s3_find",
+      "text": "First, we measure distances and find the 3 nearest points.",
+      "startSec": 9.251,
+      "endSec": 11.861,
+      "startFrame": 278,
+      "endFrame": 356
+    },
+    "s4_found": {
+      "id": "s4_found",
+      "text": "Notice the other dots fade away—2 are red, 1 is blue.",
+      "startSec": 12.056,
+      "endSec": 15.427,
+      "startFrame": 362,
+      "endFrame": 463
+    },
+    "s5_vote": {
+      "id": "s5_vote",
+      "text": "Red wins the majority vote!",
+      "startSec": 15.576,
+      "endSec": 16.894,
+      "startFrame": 467,
+      "endFrame": 507
+    },
+    "s6_result": {
+      "id": "s6_result",
+      "text": "So KNN predicts red—and works the exact same way for any new point.",
+      "startSec": 17.09,
+      "endSec": 21.214,
+      "startFrame": 513,
+      "endFrame": 636
+    }
+  },
+  "cueOrder": [
+    "s0_title",
+    "s1_hook",
+    "s2_setup",
+    "s3_find",
+    "s4_found",
+    "s5_vote",
+    "s6_result"
+  ],
+  "words": [
+    {
+      "word": "What",
+      "startSec": 0,
+      "endSec": 0.149,
+      "startFrame": 0,
+      "endFrame": 4
+    },
+    {
+      "word": "is",
+      "startSec": 0.195,
+      "endSec": 0.26,
+      "startFrame": 6,
+      "endFrame": 8
+    },
+    {
+      "word": "KNN?",
+      "startSec": 0.325,
+      "endSec": 0.929,
+      "startFrame": 10,
+      "endFrame": 28
+    },
+    {
+      "word": "Let's",
+      "startSec": 1.44,
+      "endSec": 1.598,
+      "startFrame": 43,
+      "endFrame": 48
+    },
+    {
+      "word": "visualize",
+      "startSec": 1.634,
+      "endSec": 2.062,
+      "startFrame": 49,
+      "endFrame": 62
+    },
+    {
+      "word": "it",
+      "startSec": 2.09,
+      "endSec": 2.127,
+      "startFrame": 63,
+      "endFrame": 64
+    },
+    {
+      "word": "in",
+      "startSec": 2.164,
+      "endSec": 2.202,
+      "startFrame": 65,
+      "endFrame": 66
+    },
+    {
+      "word": "3D!",
+      "startSec": 2.266,
+      "endSec": 2.823,
+      "startFrame": 68,
+      "endFrame": 85
+    },
+    {
+      "word": "A",
+      "startSec": 3.334,
+      "endSec": 3.39,
+      "startFrame": 100,
+      "endFrame": 102
+    },
+    {
+      "word": "new",
+      "startSec": 3.455,
+      "endSec": 3.566,
+      "startFrame": 104,
+      "endFrame": 107
+    },
+    {
+      "word": "white",
+      "startSec": 3.613,
+      "endSec": 3.798,
+      "startFrame": 108,
+      "endFrame": 114
+    },
+    {
+      "word": "point",
+      "startSec": 3.836,
+      "endSec": 4.059,
+      "startFrame": 115,
+      "endFrame": 122
+    },
+    {
+      "word": "drops",
+      "startSec": 4.078,
+      "endSec": 4.346,
+      "startFrame": 122,
+      "endFrame": 130
+    },
+    {
+      "word": "in—should",
+      "startSec": 4.384,
+      "endSec": 4.978,
+      "startFrame": 132,
+      "endFrame": 149
+    },
+    {
+      "word": "it",
+      "startSec": 5.006,
+      "endSec": 5.043,
+      "startFrame": 150,
+      "endFrame": 151
+    },
+    {
+      "word": "be",
+      "startSec": 5.081,
+      "endSec": 5.155,
+      "startFrame": 152,
+      "endFrame": 155
+    },
+    {
+      "word": "red",
+      "startSec": 5.202,
+      "endSec": 5.396,
+      "startFrame": 156,
+      "endFrame": 162
+    },
+    {
+      "word": "or",
+      "startSec": 5.442,
+      "endSec": 5.498,
+      "startFrame": 163,
+      "endFrame": 165
+    },
+    {
+      "word": "blue?",
+      "startSec": 5.545,
+      "endSec": 5.982,
+      "startFrame": 166,
+      "endFrame": 179
+    },
+    {
+      "word": "KNN",
+      "startSec": 6.427,
+      "endSec": 6.947,
+      "startFrame": 193,
+      "endFrame": 208
+    },
+    {
+      "word": "classifies",
+      "startSec": 7.003,
+      "endSec": 7.551,
+      "startFrame": 210,
+      "endFrame": 227
+    },
+    {
+      "word": "by",
+      "startSec": 7.607,
+      "endSec": 7.718,
+      "startFrame": 228,
+      "endFrame": 232
+    },
+    {
+      "word": "looking",
+      "startSec": 7.783,
+      "endSec": 7.997,
+      "startFrame": 233,
+      "endFrame": 240
+    },
+    {
+      "word": "at",
+      "startSec": 8.034,
+      "endSec": 8.09,
+      "startFrame": 241,
+      "endFrame": 243
+    },
+    {
+      "word": "its",
+      "startSec": 8.127,
+      "endSec": 8.22,
+      "startFrame": 244,
+      "endFrame": 247
+    },
+    {
+      "word": "closest",
+      "startSec": 8.257,
+      "endSec": 8.601,
+      "startFrame": 248,
+      "endFrame": 258
+    },
+    {
+      "word": "neighbours.",
+      "startSec": 8.675,
+      "endSec": 9.149,
+      "startFrame": 260,
+      "endFrame": 274
+    },
+    {
+      "word": "First,",
+      "startSec": 9.251,
+      "endSec": 9.492,
+      "startFrame": 278,
+      "endFrame": 285
+    },
+    {
+      "word": "we",
+      "startSec": 9.511,
+      "endSec": 9.594,
+      "startFrame": 285,
+      "endFrame": 288
+    },
+    {
+      "word": "measure",
+      "startSec": 9.65,
+      "endSec": 9.882,
+      "startFrame": 290,
+      "endFrame": 296
+    },
+    {
+      "word": "distances",
+      "startSec": 9.901,
+      "endSec": 10.366,
+      "startFrame": 297,
+      "endFrame": 311
+    },
+    {
+      "word": "and",
+      "startSec": 10.402,
+      "endSec": 10.486,
+      "startFrame": 312,
+      "endFrame": 315
+    },
+    {
+      "word": "find",
+      "startSec": 10.551,
+      "endSec": 10.802,
+      "startFrame": 317,
+      "endFrame": 324
+    },
+    {
+      "word": "the",
+      "startSec": 10.839,
+      "endSec": 10.894,
+      "startFrame": 325,
+      "endFrame": 327
+    },
+    {
+      "word": "3",
+      "startSec": 10.942,
+      "endSec": 11.071,
+      "startFrame": 328,
+      "endFrame": 332
+    },
+    {
+      "word": "nearest",
+      "startSec": 11.118,
+      "endSec": 11.35,
+      "startFrame": 334,
+      "endFrame": 341
+    },
+    {
+      "word": "points.",
+      "startSec": 11.387,
+      "endSec": 11.861,
+      "startFrame": 342,
+      "endFrame": 356
+    },
+    {
+      "word": "Notice",
+      "startSec": 12.056,
+      "endSec": 12.298,
+      "startFrame": 362,
+      "endFrame": 369
+    },
+    {
+      "word": "the",
+      "startSec": 12.316,
+      "endSec": 12.362,
+      "startFrame": 369,
+      "endFrame": 371
+    },
+    {
+      "word": "other",
+      "startSec": 12.418,
+      "endSec": 12.538,
+      "startFrame": 373,
+      "endFrame": 376
+    },
+    {
+      "word": "dots",
+      "startSec": 12.586,
+      "endSec": 12.78,
+      "startFrame": 378,
+      "endFrame": 383
+    },
+    {
+      "word": "fade",
+      "startSec": 12.826,
+      "endSec": 13.003,
+      "startFrame": 385,
+      "endFrame": 390
+    },
+    {
+      "word": "away—2",
+      "startSec": 13.022,
+      "endSec": 13.886,
+      "startFrame": 391,
+      "endFrame": 417
+    },
+    {
+      "word": "are",
+      "startSec": 13.969,
+      "endSec": 14.118,
+      "startFrame": 419,
+      "endFrame": 424
+    },
+    {
+      "word": "red,",
+      "startSec": 14.164,
+      "endSec": 14.554,
+      "startFrame": 425,
+      "endFrame": 437
+    },
+    {
+      "word": "1",
+      "startSec": 14.674,
+      "endSec": 14.833,
+      "startFrame": 440,
+      "endFrame": 445
+    },
+    {
+      "word": "is",
+      "startSec": 14.888,
+      "endSec": 14.954,
+      "startFrame": 447,
+      "endFrame": 449
+    },
+    {
+      "word": "blue.",
+      "startSec": 15,
+      "endSec": 15.427,
+      "startFrame": 450,
+      "endFrame": 463
+    },
+    {
+      "word": "Red",
+      "startSec": 15.576,
+      "endSec": 15.752,
+      "startFrame": 467,
+      "endFrame": 473
+    },
+    {
+      "word": "wins",
+      "startSec": 15.79,
+      "endSec": 15.984,
+      "startFrame": 474,
+      "endFrame": 480
+    },
+    {
+      "word": "the",
+      "startSec": 16.012,
+      "endSec": 16.068,
+      "startFrame": 480,
+      "endFrame": 482
+    },
+    {
+      "word": "majority",
+      "startSec": 16.105,
+      "endSec": 16.495,
+      "startFrame": 483,
+      "endFrame": 495
+    },
+    {
+      "word": "vote!",
+      "startSec": 16.551,
+      "endSec": 16.894,
+      "startFrame": 497,
+      "endFrame": 507
+    },
+    {
+      "word": "So",
+      "startSec": 17.09,
+      "endSec": 17.238,
+      "startFrame": 513,
+      "endFrame": 517
+    },
+    {
+      "word": "KNN",
+      "startSec": 17.294,
+      "endSec": 17.758,
+      "startFrame": 519,
+      "endFrame": 533
+    },
+    {
+      "word": "predicts",
+      "startSec": 17.814,
+      "endSec": 18.167,
+      "startFrame": 534,
+      "endFrame": 545
+    },
+    {
+      "word": "red—and",
+      "startSec": 18.222,
+      "endSec": 18.715,
+      "startFrame": 547,
+      "endFrame": 561
+    },
+    {
+      "word": "works",
+      "startSec": 18.78,
+      "endSec": 18.994,
+      "startFrame": 563,
+      "endFrame": 570
+    },
+    {
+      "word": "the",
+      "startSec": 19.031,
+      "endSec": 19.105,
+      "startFrame": 571,
+      "endFrame": 573
+    },
+    {
+      "word": "exact",
+      "startSec": 19.161,
+      "endSec": 19.467,
+      "startFrame": 575,
+      "endFrame": 584
+    },
+    {
+      "word": "same",
+      "startSec": 19.505,
+      "endSec": 19.737,
+      "startFrame": 585,
+      "endFrame": 592
+    },
+    {
+      "word": "way",
+      "startSec": 19.793,
+      "endSec": 20.043,
+      "startFrame": 594,
+      "endFrame": 601
+    },
+    {
+      "word": "for",
+      "startSec": 20.108,
+      "endSec": 20.229,
+      "startFrame": 603,
+      "endFrame": 607
+    },
+    {
+      "word": "any",
+      "startSec": 20.285,
+      "endSec": 20.452,
+      "startFrame": 609,
+      "endFrame": 614
+    },
+    {
+      "word": "new",
+      "startSec": 20.517,
+      "endSec": 20.638,
+      "startFrame": 616,
+      "endFrame": 619
+    },
+    {
+      "word": "point.",
+      "startSec": 20.694,
+      "endSec": 21.214,
+      "startFrame": 621,
+      "endFrame": 636
+    }
+  ]
+}

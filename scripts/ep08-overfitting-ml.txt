@@ -1,0 +1,14 @@
+[[cue:s1_ask]] An interviewer asked: Your machine learning model has 99% training accuracy, but only 65% test accuracy. What's the problem?
+[[cue:s1_cand]] The candidate replied: Sir, the model is almost perfect on the training data!
+[[cue:s1_gap]] The interviewer said: Exactly—and that IS the problem.
+[[cue:s1_overfit]] This is called Overfitting.
+[[cue:s2_under_a]] Imagine you have a set of data points and you're trying to fit a prediction line through them.
+[[cue:s2_under_b]] If the model is too simple, it fails to capture even the important pattern in the data. This is called Underfitting.
+[[cue:s3_over]] Now, if the model becomes so complex that it zig-zags around every single training point, it starts learning the noise too. That is Overfitting.
+[[cue:s4_bal]] But a balanced model learns the overall pattern of the data without chasing unnecessary noise—giving you much better predictions on unseen data.
+[[cue:s5_under]] In underfitting, both training and test performance are poor.
+[[cue:s5_over]] In overfitting, training performance is excellent, but test performance is significantly worse.
+[[cue:s5_bal]] In a balanced model, both training and test performance are reasonably good.
+[[cue:s5_goal]] So remember: the goal of machine learning is not to memorize the training data—it's to generalize to new data.
+[[cue:s6_ask]] Now here's the interviewer's final question: If your model is overfitting, would you reduce model complexity, use regularization, or add more training data?
+[[cue:s6_cta]] Comment below which one you'd try first—and why! Follow mlexplainer for more.

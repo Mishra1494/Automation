@@ -1,0 +1,13 @@
+[[cue:s1_hook]] What is LangChain? Simple:
+[[cue:s1_not_ai]] LangChain is NOT an AI model.
+[[cue:s2_raw]] A standalone LLM only generates text—it doesn't have your private data, APIs, or memory.
+[[cue:s2_lc]] LangChain is an open-source framework that connects LLMs to data, tools, and memory,
+[[cue:s2_swap]] and lets you swap models easily.
+[[cue:s3_intro]] Take a quick example. Suppose you're building a chatbot on your company PDF,
+[[cue:s3_ask]] and a user asks: "What is the refund policy?"
+[[cue:s3_rag]] LangChain retrieves the relevant section from the PDF, injects it into the prompt, and the LLM gives a grounded answer.
+[[cue:s3_api]] It can even call an API to check order status.
+[[cue:s4_when]] Skip it for a single simple prompt—but for multi-step workflows, it's super useful.
+[[cue:s5_int_a]] In an interview, say: "LangChain is an open-source framework for building LLM apps and agents.
+[[cue:s5_int_b]] It connects models to external data, tools, and memory to orchestrate multi-step workflows."
+[[cue:s5_cta]] Follow mlexplainer for more AI engineering concepts!

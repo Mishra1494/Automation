@@ -1,0 +1,7 @@
+[[cue:s0_title]] What is KNN? Let's visualize it in 3D!
+[[cue:s1_hook]] A new white point drops in—should it be red or blue?
+[[cue:s2_setup]] KNN classifies by looking at its closest neighbours.
+[[cue:s3_find]] First, we measure distances and find the 3 nearest points.
+[[cue:s4_found]] Notice the other dots fade away—2 are red, 1 is blue.
+[[cue:s5_vote]] Red wins the majority vote!
+[[cue:s6_result]] So KNN predicts red—and works the exact same way for any new point.

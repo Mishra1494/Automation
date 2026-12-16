@@ -1,0 +1,18 @@
+[[cue:s1_google]] Google has asked this question for a 50 Lakh package job:
+[[cue:s1_question]] "What is Tokenization, and how does AI actually read your text?"
+[[cue:s1_simple]] Let's understand it in the simplest way possible.
+[[cue:s2_send]] When you message ChatGPT, AI cannot read raw words.
+[[cue:s2_numbers]] Computers only understand numbers.
+[[cue:s2_pieces]] That's why text must first be broken down into smaller pieces before an LLM can process it.
+[[cue:s3_def]] Breaking text into smaller chunks is called tokenization,
+[[cue:s3_tokens]] and those chunks are called tokens!
+[[cue:s4_myth]] Does 1 word always equal 1 token? No!
+[[cue:s4_example]] Look at "Tokenization is easy."
+[[cue:s4_common]] Common words like "is" and "easy" become single tokens.
+[[cue:s4_split]] But long words like "Tokenization" are split into "Token" and "ization",
+[[cue:s4_punct]] and punctuation like full stops count as tokens too! That's 3 words turning into 5 tokens.
+[[cue:s5_ids]] Next, every single token is mapped to a unique number, or Token ID.
+[[cue:s5_reads]] This numerical array is what the AI model actually reads and processes.
+[[cue:s6_predict]] Why does this matter? AI models predict the next token, not the next word.
+[[cue:s6_cards]] It's also why context limits and API billing are calculated in tokens, not words!
+[[cue:s7_outro]] Now challenge: Do you know how a tokenizer handles emojis? Drop your answer in the comments, and follow ML Explainer for more!
